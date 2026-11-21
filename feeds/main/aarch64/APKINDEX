@@ -20263,98 +20263,98 @@ c:5140a0d78c33a8d01a20a6568744726a5f381f8b
 D:gpg=2.4.9-r0 gpg-agent=2.4.9-r0 gnupg-dirmngr=2.4.9-r0 so:libassuan.so.0 so:libc.musl-aarch64.so.1 so:libgcrypt.so.20 so:libgpg-error.so.0
 p:cmd:gpg-wks-client=2.4.9-r0
 
-C:Q1xKKnx3kkp5lTMljjweR83SHv9rs=
+C:Q1eLWx4THr6v+j7SU4QGfvoIvDFAo=
 P:gnutls
-V:3.8.13-r0
+V:3.8.14-r0
 A:aarch64
-S:905079
-I:2109184
+S:907646
+I:2109312
 T:TLS protocol implementation
 U:https://www.gnutls.org/
 L:LGPL-2.1-or-later
 o:gnutls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1777708888
-c:cb905991a20764e2d4ccd3fa9a455683e8b4c8d5
+t:1795144170
+c:68f5263621243f7c9a73d72b0c74146e346fc30e
 D:so:libc.musl-aarch64.so.1 so:libgmp.so.10 so:libhogweed.so.6 so:libidn2.so.0 so:libnettle.so.8 so:libp11-kit.so.0 so:libtasn1.so.6 so:libunistring.so.5 so:libz.so.1
-p:so:libgnutls.so.30=30.42.0
+p:so:libgnutls.so.30=30.43.0
 
-C:Q1LjzHsT9M965p5uh/WD6PMBBgpZg=
+C:Q1CDCerpZzYk39CpeGejRZi0lz/78=
 P:gnutls-c++
-V:3.8.13-r0
+V:3.8.14-r0
 A:aarch64
-S:15959
+S:15961
 I:67576
 T:The C++ interface to GnuTLS
 U:https://www.gnutls.org/
 L:LGPL-2.1-or-later
 o:gnutls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1777708888
-c:cb905991a20764e2d4ccd3fa9a455683e8b4c8d5
+t:1795144170
+c:68f5263621243f7c9a73d72b0c74146e346fc30e
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libgnutls.so.30 so:libstdc++.so.6
 p:so:libgnutlsxx.so.30=30.0.0
 
-C:Q1j4j/1DH4AjQygsja//EpVOp6lJI=
+C:Q1Q+kv5nHILJ2uUi6Puzftem3XYks=
 P:gnutls-dbg
-V:3.8.13-r0
+V:3.8.14-r0
 A:aarch64
-S:3592493
-I:8768448
+S:3608261
+I:8812232
 T:TLS protocol implementation (debug symbols)
 U:https://www.gnutls.org/
 L:LGPL-2.1-or-later
 o:gnutls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1777708888
-c:cb905991a20764e2d4ccd3fa9a455683e8b4c8d5
+t:1795144170
+c:68f5263621243f7c9a73d72b0c74146e346fc30e
 
-C:Q1uD5K4uYEY0D/XpQBzlBfRSj3UQY=
+C:Q10lix2EXqvJt+2Nb2jW0DZ2jb5lQ=
 P:gnutls-dev
-V:3.8.13-r0
+V:3.8.14-r0
 A:aarch64
-S:74739
-I:372302
+S:74946
+I:373082
 T:TLS protocol implementation (development files)
 U:https://www.gnutls.org/
 L:LGPL-2.1-or-later
 o:gnutls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1777708888
-c:cb905991a20764e2d4ccd3fa9a455683e8b4c8d5
-D:gnutls-c++=3.8.13-r0 gnutls=3.8.13-r0 pc:hogweed pc:libidn2 pc:libtasn1 pc:nettle pc:p11-kit-1 pc:zlib pkgconfig
-p:pc:gnutls=3.8.13
+t:1795144170
+c:68f5263621243f7c9a73d72b0c74146e346fc30e
+D:gnutls-c++=3.8.14-r0 gnutls=3.8.14-r0 pc:hogweed pc:libidn2 pc:libtasn1 pc:nettle pc:p11-kit-1 pc:zlib pkgconfig
+p:pc:gnutls=3.8.14
 
-C:Q1fJ31IvOK0nRDXD7i0NAblo1Ivzo=
+C:Q1zd+dZG3ieM6JPC+a5V457Wra0rc=
 P:gnutls-doc
-V:3.8.13-r0
+V:3.8.14-r0
 A:aarch64
-S:1918450
-I:3498787
+S:1923611
+I:3507245
 T:TLS protocol implementation (documentation)
 U:https://www.gnutls.org/
 L:LGPL-2.1-or-later
 o:gnutls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1777708888
-c:cb905991a20764e2d4ccd3fa9a455683e8b4c8d5
-i:docs gnutls=3.8.13-r0
+t:1795144170
+c:68f5263621243f7c9a73d72b0c74146e346fc30e
+i:docs gnutls=3.8.14-r0
 
-C:Q1VdmXoO/5nbvczHvlPbgTFPXBs3o=
+C:Q1HqXCi6uM9cgqi34KIAqMD3dh7bE=
 P:gnutls-utils
-V:3.8.13-r0
+V:3.8.14-r0
 A:aarch64
-S:330911
+S:331227
 I:1140120
 T:Command line tools for TLS protocol
 U:https://www.gnutls.org/
 L:GPL-3.0-or-later
 o:gnutls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1777708888
-c:cb905991a20764e2d4ccd3fa9a455683e8b4c8d5
+t:1795144170
+c:68f5263621243f7c9a73d72b0c74146e346fc30e
 D:so:libc.musl-aarch64.so.1 so:libgnutls.so.30 so:libtasn1.so.6
-p:cmd:certtool=3.8.13-r0 cmd:gnutls-cli-debug=3.8.13-r0 cmd:gnutls-cli=3.8.13-r0 cmd:gnutls-serv=3.8.13-r0 cmd:ocsptool=3.8.13-r0 cmd:p11tool=3.8.13-r0 cmd:psktool=3.8.13-r0
+p:cmd:certtool=3.8.14-r0 cmd:gnutls-cli-debug=3.8.14-r0 cmd:gnutls-cli=3.8.14-r0 cmd:gnutls-serv=3.8.14-r0 cmd:ocsptool=3.8.14-r0 cmd:p11tool=3.8.14-r0 cmd:psktool=3.8.14-r0
 
 C:Q1wOf4G3H4WcpnRPeb+sbqhfijtBU=
 P:goaccess
@@ -21801,51 +21801,51 @@ t:1788121044
 c:bbf676b4e14ca8d8cb5614d16b2f7302d0016732
 i:docs gzip=1.13-r1
 
-C:Q1bjdkt/wDMLBmfkuXKIg6ijNk7oU=
+C:Q12cNcbJzvjcBjI9kuBizeGEJtUGA=
 P:haproxy
-V:3.0.30-r0
+V:3.0.31-r0
 A:aarch64
-S:1671425
+S:1673732
 I:3946022
 T:A TCP/HTTP reverse proxy for high availability environments
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1791997988
-c:0d2f7b44e232ab7c4b417575dd3810c23927ffdb
+t:1795038160
+c:615288143b8dfc19af206679c6c268506f4d3507
 D:/bin/sh so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:liblua-5.4.so.0 so:libpcre2-8.so.0 so:libssl.so.3 so:libz.so.1
-p:cmd:haproxy=3.0.30-r0
+p:cmd:haproxy=3.0.31-r0
 
-C:Q1nC6foPJ48S9B9AsDJ//9XbAVsdI=
+C:Q1bUDKGiPx34zJW///0VqFz79QM4U=
 P:haproxy-doc
-V:3.0.30-r0
+V:3.0.31-r0
 A:aarch64
-S:557647
-I:2070520
+S:558123
+I:2072201
 T:A TCP/HTTP reverse proxy for high availability environments (documentation)
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1791997988
-c:0d2f7b44e232ab7c4b417575dd3810c23927ffdb
-i:docs haproxy=3.0.30-r0
+t:1795038160
+c:615288143b8dfc19af206679c6c268506f4d3507
+i:docs haproxy=3.0.31-r0
 
-C:Q1Z3WxjI/dFFmgEDDKb6V6ZTQEixQ=
+C:Q14sRK6lEfoRQ7cSGErtOBzSu3G/E=
 P:haproxy-openrc
-V:3.0.30-r0
+V:3.0.31-r0
 A:aarch64
-S:2153
+S:2154
 I:1192
 T:A TCP/HTTP reverse proxy for high availability environments (OpenRC init scripts)
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1791997988
-c:0d2f7b44e232ab7c4b417575dd3810c23927ffdb
-i:openrc haproxy=3.0.30-r0
+t:1795038160
+c:615288143b8dfc19af206679c6c268506f4d3507
+i:openrc haproxy=3.0.31-r0
 
 C:Q1P844QOa+wIGjau7cdRzj2OgF150=
 P:harfbuzz
@@ -25181,52 +25181,52 @@ t:1727906384
 c:bdb366713fdc1eb5ffafdb1428bc542569c9cf83
 D:libjpeg-turbo-dev
 
-C:Q1Qmkb1SbzYlZ5c7aaflcbgyM3KAM=
+C:Q1c6acrWdX9za0oZoP30/4jgkrPrc=
 P:jq
-V:1.7.1-r0
+V:1.8.2-r0
 A:aarch64
-S:273311
-I:659144
+S:151812
+I:396912
 T:A lightweight and flexible command-line JSON processor
 U:https://jqlang.github.io/jq/
 L:MIT
 o:jq
 m:Patrycja Rosa <alpine@ptrcnull.me>
-t:1702563158
-c:00a093d5e8c6b4352d29735356b56d2aab2e9fdf
+t:1794784885
+c:a627381bddc6a81703bc6c112a8328735080c994
 D:so:libc.musl-aarch64.so.1 so:libonig.so.5
-p:so:libjq.so.1=1.0.4 cmd:jq=1.7.1-r0
+p:so:libjq.so.1=1.0.4 cmd:jq=1.8.2-r0
 
-C:Q1C1k1FGYXEE3hUjdlWqXOxlxSHMo=
+C:Q19pvk4FtDFZfDbYzebtz3L2PtiB0=
 P:jq-dev
-V:1.7.1-r0
+V:1.8.2-r0
 A:aarch64
-S:188312
-I:629385
+S:198084
+I:665833
 T:A lightweight and flexible command-line JSON processor (development files)
 U:https://jqlang.github.io/jq/
 L:MIT
 o:jq
 m:Patrycja Rosa <alpine@ptrcnull.me>
-t:1702563158
-c:00a093d5e8c6b4352d29735356b56d2aab2e9fdf
-D:jq=1.7.1-r0 pkgconfig
-p:pc:libjq=1.7.1
+t:1794784885
+c:a627381bddc6a81703bc6c112a8328735080c994
+D:jq=1.8.2-r0 pkgconfig
+p:pc:libjq=1.8.2
 
-C:Q1Yoj+zKvKXn8GrsRJBjUAhyEv7Fc=
+C:Q1alaaqLRzqgjF0dDvcx0rkddc/VI=
 P:jq-doc
-V:1.7.1-r0
+V:1.8.2-r0
 A:aarch64
-S:51833
-I:66361
+S:60922
+I:89896
 T:A lightweight and flexible command-line JSON processor (documentation)
 U:https://jqlang.github.io/jq/
 L:MIT
 o:jq
 m:Patrycja Rosa <alpine@ptrcnull.me>
-t:1702563158
-c:00a093d5e8c6b4352d29735356b56d2aab2e9fdf
-i:docs jq=1.7.1-r0
+t:1794784885
+c:a627381bddc6a81703bc6c112a8328735080c994
+i:docs jq=1.8.2-r0
 
 C:Q17muva0gwOpDuLnHQQId+SjaLw0g=
 P:json-c
@@ -37461,50 +37461,50 @@ m:Natanael Copa <ncopa@alpinelinux.org>
 t:1728932951
 c:ff05649790da27954fc672698b30aa984b772c01
 
-C:Q1mL+ZOkD15iBKGdVIHfVJrySIjH0=
+C:Q15Dc4Yy5TAapczvN9nCWxutov5Ec=
 P:linux-lts
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:105442158
-I:149870014
+S:105437111
+I:149866044
 T:Linux lts kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794368493
-c:4357b6949db2740333bc01be2e7e8fd16052b2ad
+t:1795049601
+c:4fc6b44e561632a5bc4e5cdfc940a3f619415420
 D:initramfs-generator linux-firmware-any
 
-C:Q1PhmQiu2NVW3GzOgMYqVD6l+kYu8=
+C:Q1A8wd1dSFTVV8ipJVZo9GHmrlFMg=
 P:linux-lts-dev
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:18805409
-I:72623416
+S:18807036
+I:72628839
 T:Headers and script for third party modules for lts kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794368493
-c:4357b6949db2740333bc01be2e7e8fd16052b2ad
+t:1795049601
+c:4fc6b44e561632a5bc4e5cdfc940a3f619415420
 D:perl gmp-dev mpc1-dev mpfr-dev elfutils-dev bash flex bison zstd so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libelf.so.1 so:libstdc++.so.6 so:libz.so.1
 
-C:Q1gibABD7ckv6A1XNcqwSpbZa5c6k=
+C:Q1EOjKdoMi+Z/gagXQy9sItbHkLKA=
 P:linux-lts-doc
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:13580665
-I:49527794
+S:13581242
+I:49528588
 T:Linux lts kernel (documentation)
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794368493
-c:4357b6949db2740333bc01be2e7e8fd16052b2ad
-i:docs linux-lts=6.12.117-r0
+t:1795049601
+c:4fc6b44e561632a5bc4e5cdfc940a3f619415420
+i:docs linux-lts=6.12.118-r0
 
 C:Q1hIEUwPlUUChLgAWXt36BNZBiuDs=
 P:linux-pam
@@ -37599,34 +37599,34 @@ c:b0f91ee332ff0bc6107e630085fd15070e0d7995
 D:perl gmp-dev elfutils-dev bash mpc1-dev mpfr-dev so:libc.musl-aarch64.so.1
 p:linux-rpi4-dev=6.12.13-r0
 
-C:Q1QFu137K9he+cHIuAr833NTJxZMU=
+C:Q1EFm8mrJXJrwPuHZYF58Mfqt31Uo=
 P:linux-virt
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:36472640
-I:57917514
+S:36486683
+I:57929909
 T:Linux lts kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794368493
-c:4357b6949db2740333bc01be2e7e8fd16052b2ad
+t:1795049601
+c:4fc6b44e561632a5bc4e5cdfc940a3f619415420
 D:initramfs-generator
 
-C:Q1CKBHd1hvVzDZTBnWiRpMmwdWODI=
+C:Q1Oij5cVYuHVOI8qyV/fkZMzGgfJE=
 P:linux-virt-dev
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:18475601
-I:71392337
+S:18476559
+I:71397759
 T:Headers and script for third party modules for virt kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794368493
-c:4357b6949db2740333bc01be2e7e8fd16052b2ad
+t:1795049601
+c:4fc6b44e561632a5bc4e5cdfc940a3f619415420
 D:perl gmp-dev mpc1-dev mpfr-dev elfutils-dev bash flex bison zstd so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libelf.so.1 so:libstdc++.so.6 so:libz.so.1
 
 C:Q1DDe5yXKvQ+HX83r72vuyTodY7kE=
@@ -45874,67 +45874,67 @@ t:1728854329
 c:ee8d2ea1b7ac493526a4e212cb33dc3149e51202
 i:docs mawk=1.3.4-r11
 
-C:Q1P4RXp7y6sq/rJumW7xBD/bUqfmU=
+C:Q1O6MJ+iddi4Yxh0ZGS9tRs2mA+q4=
 P:mbedtls
-V:3.6.7-r0
+V:3.6.8-r0
 A:aarch64
-S:415418
+S:418412
 I:1054312
 T:Light-weight cryptographic and SSL/TLS library
 U:https://www.trustedfirmware.org/projects/mbed-tls/
 L:Apache-2.0 OR GPL-2.0-or-later
 o:mbedtls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1784471639
-c:e6ed8726ca3424f24e46762f0bb403baf7603467
+t:1794872287
+c:2c90f3f4d3ac7c156fda02e63c8548b42c033ae2
 D:so:libc.musl-aarch64.so.1
-p:so:libmbedcrypto.so.16=3.6.7 so:libmbedtls.so.21=3.6.7 so:libmbedx509.so.7=3.6.7
+p:so:libmbedcrypto.so.16=3.6.8 so:libmbedtls.so.21=3.6.8 so:libmbedx509.so.7=3.6.8
 
-C:Q1Bhe+zWU5vMyBKCHorHTEGtuzgDY=
+C:Q1D9sZAjBEjfPm95+K6uyqbfCU45w=
 P:mbedtls-dev
-V:3.6.7-r0
+V:3.6.8-r0
 A:aarch64
-S:439781
-I:2377069
+S:444195
+I:2398755
 T:Light-weight cryptographic and SSL/TLS library (development files)
 U:https://www.trustedfirmware.org/projects/mbed-tls/
 L:Apache-2.0 OR GPL-2.0-or-later
 o:mbedtls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1784471639
-c:e6ed8726ca3424f24e46762f0bb403baf7603467
-D:mbedtls=3.6.7-r0 pkgconfig
-p:pc:mbedcrypto=3.6.7 pc:mbedtls=3.6.7 pc:mbedx509=3.6.7
+t:1794872287
+c:2c90f3f4d3ac7c156fda02e63c8548b42c033ae2
+D:mbedtls=3.6.8-r0 pkgconfig
+p:pc:mbedcrypto=3.6.8 pc:mbedtls=3.6.8 pc:mbedx509=3.6.8
 
-C:Q1N/6BHDktQo0aSHoKJ3PhZrxnCPQ=
+C:Q1VFsgp+mAWDsXWGe3vsNvTyefONE=
 P:mbedtls-static
-V:3.6.7-r0
+V:3.6.8-r0
 A:aarch64
-S:537294
-I:1632124
+S:541546
+I:1643370
 T:Static files for mbedtls
 U:https://www.trustedfirmware.org/projects/mbed-tls/
 L:Apache-2.0 OR GPL-2.0-or-later
 o:mbedtls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1784471639
-c:e6ed8726ca3424f24e46762f0bb403baf7603467
+t:1794872287
+c:2c90f3f4d3ac7c156fda02e63c8548b42c033ae2
 
-C:Q1uMJzKceRoL8BBIFGFkNQZwEBR7U=
+C:Q1qiApL/0yIAHp76eUPJPkNoPSyAU=
 P:mbedtls-utils
-V:3.6.7-r0
+V:3.6.8-r0
 A:aarch64
-S:2195862
-I:7981232
+S:2221915
+I:8112320
 T:Utilities for mbedtls (including gen_key / cert_write)
 U:https://www.trustedfirmware.org/projects/mbed-tls/
 L:Apache-2.0 OR GPL-2.0-or-later
 o:mbedtls
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1784471639
-c:e6ed8726ca3424f24e46762f0bb403baf7603467
+t:1794872287
+c:2c90f3f4d3ac7c156fda02e63c8548b42c033ae2
 D:so:libc.musl-aarch64.so.1 so:libmbedcrypto.so.16 so:libmbedtls.so.21 so:libmbedx509.so.7
-p:cmd:aead_demo=3.6.7-r0 cmd:benchmark=3.6.7-r0 cmd:cert_app=3.6.7-r0 cmd:cert_req=3.6.7-r0 cmd:cert_write=3.6.7-r0 cmd:cipher_aead_demo=3.6.7-r0 cmd:crl_app=3.6.7-r0 cmd:crypt_and_hash=3.6.7-r0 cmd:crypto_examples=3.6.7-r0 cmd:dh_client=3.6.7-r0 cmd:dh_genprime=3.6.7-r0 cmd:dh_server=3.6.7-r0 cmd:dtls_client=3.6.7-r0 cmd:dtls_server=3.6.7-r0 cmd:ecdh_curve25519=3.6.7-r0 cmd:ecdsa=3.6.7-r0 cmd:gen_entropy=3.6.7-r0 cmd:gen_key=3.6.7-r0 cmd:gen_random_ctr_drbg=3.6.7-r0 cmd:generic_sum=3.6.7-r0 cmd:hello=3.6.7-r0 cmd:hmac_demo=3.6.7-r0 cmd:key_app=3.6.7-r0 cmd:key_app_writer=3.6.7-r0 cmd:key_ladder_demo.sh=3.6.7-r0 cmd:key_ladder_demo=3.6.7-r0 cmd:load_roots=3.6.7-r0 cmd:md_hmac_demo=3.6.7-r0 cmd:metatest=3.6.7-r0 cmd:mini_client=3.6.7-r0 cmd:mpi_demo=3.6.7-r0 cmd:pem2der=3.6.7-r0 cmd:pk_decrypt=3.6.7-r0 cmd:pk_encrypt=3.6.7-r0 cmd:pk_sign=3.6.7-r0 cmd:pk_verify=3.6.7-r0 cmd:psa_constant_names=3.6.7-r0 cmd:psa_hash=3.6.7-r0 cmd:query_compile_time_config=3.6.7-r0 cmd:query_included_headers=3.6.7-r0 cmd:req_app=3.6.7-r0 cmd:rsa_decrypt=3.6.7-r0 cmd:rsa_encrypt=3.6.7-r0 cmd:rsa_genkey=3.6.7-r0 cmd:rsa_sign=3.6.7-r0 cmd:rsa_sign_pss=3.6.7-r0 cmd:rsa_verify=3.6.7-r0 cmd:rsa_verify_pss=3.6.7-r0 cmd:selftest=3.6.7-r0 cmd:ssl_client1=3.6.7-r0 cmd:ssl_client2=3.6.7-r0 cmd:ssl_context_info=3.6.7-r0 cmd:ssl_fork_server=3.6.7-r0 cmd:ssl_mail_client=3.6.7-r0 cmd:ssl_pthread_server=3.6.7-r0 cmd:ssl_server2=3.6.7-r0 cmd:ssl_server=3.6.7-r0 cmd:strerror=3.6.7-r0 cmd:udp_proxy=3.6.7-r0 cmd:zeroize=3.6.7-r0
+p:cmd:aead_demo=3.6.8-r0 cmd:benchmark=3.6.8-r0 cmd:cert_app=3.6.8-r0 cmd:cert_req=3.6.8-r0 cmd:cert_write=3.6.8-r0 cmd:cipher_aead_demo=3.6.8-r0 cmd:crl_app=3.6.8-r0 cmd:crypt_and_hash=3.6.8-r0 cmd:crypto_examples=3.6.8-r0 cmd:dh_client=3.6.8-r0 cmd:dh_genprime=3.6.8-r0 cmd:dh_server=3.6.8-r0 cmd:dtls_client=3.6.8-r0 cmd:dtls_server=3.6.8-r0 cmd:ecdh_curve25519=3.6.8-r0 cmd:ecdsa=3.6.8-r0 cmd:gen_entropy=3.6.8-r0 cmd:gen_key=3.6.8-r0 cmd:gen_random_ctr_drbg=3.6.8-r0 cmd:generic_sum=3.6.8-r0 cmd:hello=3.6.8-r0 cmd:hmac_demo=3.6.8-r0 cmd:key_app=3.6.8-r0 cmd:key_app_writer=3.6.8-r0 cmd:key_ladder_demo.sh=3.6.8-r0 cmd:key_ladder_demo=3.6.8-r0 cmd:load_roots=3.6.8-r0 cmd:md_hmac_demo=3.6.8-r0 cmd:metatest=3.6.8-r0 cmd:mini_client=3.6.8-r0 cmd:mpi_demo=3.6.8-r0 cmd:pem2der=3.6.8-r0 cmd:pk_decrypt=3.6.8-r0 cmd:pk_encrypt=3.6.8-r0 cmd:pk_sign=3.6.8-r0 cmd:pk_verify=3.6.8-r0 cmd:psa_constant_names=3.6.8-r0 cmd:psa_hash=3.6.8-r0 cmd:query_compile_time_config=3.6.8-r0 cmd:query_included_headers=3.6.8-r0 cmd:req_app=3.6.8-r0 cmd:rsa_decrypt=3.6.8-r0 cmd:rsa_encrypt=3.6.8-r0 cmd:rsa_genkey=3.6.8-r0 cmd:rsa_sign=3.6.8-r0 cmd:rsa_sign_pss=3.6.8-r0 cmd:rsa_verify=3.6.8-r0 cmd:rsa_verify_pss=3.6.8-r0 cmd:selftest=3.6.8-r0 cmd:ssl_client1=3.6.8-r0 cmd:ssl_client2=3.6.8-r0 cmd:ssl_context_info=3.6.8-r0 cmd:ssl_fork_server=3.6.8-r0 cmd:ssl_mail_client=3.6.8-r0 cmd:ssl_pthread_server=3.6.8-r0 cmd:ssl_server2=3.6.8-r0 cmd:ssl_server=3.6.8-r0 cmd:strerror=3.6.8-r0 cmd:udp_proxy=3.6.8-r0 cmd:zeroize=3.6.8-r0
 
 C:Q1mYQSh7tPlAoZ8ix0zsoEWbTBMvg=
 P:mc
@@ -50109,825 +50109,825 @@ m:Francesco Colista <fcolista@alpinelinux.org>
 t:1777914922
 c:f5865f848b702c52c657060adbe80706265984ec
 
-C:Q1T19fNniwnpSJoDZ9zrGf3kr2a8A=
+C:Q1MPbrbQ0SqM2knQyyNog/NKJSZpU=
 P:nginx
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:450531
-I:1089059
+S:451062
+I:1089427
 T:HTTP and reverse proxy server (stable version)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:/bin/sh so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libpcre.so.1 so:libssl.so.3 so:libz.so.1
-p:cmd:nginx=1.26.3-r3
+p:cmd:nginx=1.26.3-r4
 
-C:Q1N2jzFaY0WFCjQ0GffOt334HgnjU=
+C:Q1ispf/uybKN4goiXBnldlYk0zKf4=
 P:nginx-debug
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:515519
-I:1299520
+S:516255
+I:1300360
 T:nginx built with support for debugging log
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
-D:nginx=1.26.3-r3 so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libpcre.so.1 so:libssl.so.3 so:libz.so.1
-p:cmd:nginx-debug=1.26.3-r3
+D:nginx=1.26.3-r4 so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libpcre.so.1 so:libssl.so.3 so:libz.so.1
+p:cmd:nginx-debug=1.26.3-r4
 
-C:Q1UcIEWeb0E8XtqdgfBrcRA5fVbQw=
+C:Q1cphhMZysG4yzj84D9VBD4Ck7RXw=
 P:nginx-doc
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:200835
+S:200826
 I:545229
 T:HTTP and reverse proxy server (stable version) (documentation)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
-i:docs nginx=1.26.3-r3
+i:docs nginx=1.26.3-r4
 
-C:Q1QLGS+8P4/qNP9/oHBbyz/DUW0Fw=
+C:Q1QTAT+ioBVncXY6/5aKjM5egVv0c=
 P:nginx-mod-devel-kit
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:7316
+S:7305
 I:67618
 T:Nginx third-party module devel-kit (version v0.3.5)
 U:https://github.com/dvershinin/ngx_devel_kit
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1YqoYRKnfsCl5zJ514i8Lqk87nSw=
+C:Q1UXEmkG//F8FosVlZkVF+adtYGKs=
 P:nginx-mod-dynamic-healthcheck
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:37721
+S:37708
 I:136062
 T:Nginx third-party module dynamic-healthcheck (version 1.3.7)
 U:https://github.com/ZigzagAK/ngx_dynamic_healthcheck
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-stream so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6
 
-C:Q1F8ReSAcn9VkiDzdN87eoieEn5Ao=
+C:Q1gztzNe9Q0UckITkhQqq0qwcJ258=
 P:nginx-mod-dynamic-upstream
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:20003
+S:19993
 I:68771
 T:Nginx third-party module dynamic-upstream (version 2.3.3)
 U:https://github.com/ZigzagAK/ngx_dynamic_upstream
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-stream so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6
 
-C:Q1pqzfh/tfzZr8bL6GrkLr++WC22k=
+C:Q1sLDniRTR8BLDjjUmjfcr2friptE=
 P:nginx-mod-http-accounting
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:8288
+S:8285
 I:68237
 T:Nginx third-party module http-accounting (version v2.0)
 U:https://github.com/Lax/traffic-accounting-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1pRTOIP5MzGcLtOuRhJg3kKaYtMk=
+C:Q10zKs7dtLtw90/w203lFMHVyVGJo=
 P:nginx-mod-http-array-var
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:6995
+S:6984
 I:67748
 T:Nginx third-party module http-array-var (version v0.06)
 U:https://github.com/openresty/array-var-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-devel-kit so:libc.musl-aarch64.so.1
 
-C:Q1CgPQ9z/SzegimUpFXeBxqcKLXfE=
+C:Q1R7oBCesIOqLzmcDj8VR7fb1ChIQ=
 P:nginx-mod-http-auth-jwt
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:30979
+S:30976
 I:134531
 T:Nginx third-party module kjdev/nginx-auth-jwt (version 0.9.0)
 U:https://github.com/kjdev/nginx-auth-jwt
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libjansson.so.4
 
-C:Q1v3qZxv3WUtwAkhC6HG2JA1vOzXM=
+C:Q1dSiGLfNIeqDFjW6Lj8oA2GQcplo=
 P:nginx-mod-http-brotli
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:10941
+S:10939
 I:135840
 T:Nginx third-party module http-brotli (version v1.0.0rc)
 U:https://github.com/google/ngx_brotli
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libbrotlienc.so.1 so:libc.musl-aarch64.so.1
 
-C:Q1XSV/Awei7NhtRlJQALRbcGZUujk=
+C:Q1aIn+Mg8wXz1lyPh/8up+GdOfxWg=
 P:nginx-mod-http-cache-purge
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:10482
+S:10473
 I:67854
 T:Nginx third-party module http-cache-purge (version 2.5.3)
 U:https://github.com/nginx-modules/ngx_cache_purge
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1tSUfzk97yxWunlQ06t/MdylxVLc=
+C:Q142D2+BvqQo5CPEoEfaxAka4rMoI=
 P:nginx-mod-http-cookie-flag
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:5665
+S:5657
 I:67661
 T:Nginx third-party module http-cookie-flag (version v1.1.0)
 U:https://github.com/AirisX/nginx_cookie_flag_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1GnHjkwePjwpkqFIvjVaZeFl3tN8=
+C:Q1oPK2lvnM4qlyqpk0MYfBKa+hetE=
 P:nginx-mod-http-dav-ext
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:13612
+S:13600
 I:68562
 T:Nginx third-party module http-dav-ext (version v3.0.0)
 U:https://github.com/arut/nginx-dav-ext-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libxml2.so.2
 
-C:Q1BODgLNpNVvXilWPj1GQCBN4kJSs=
+C:Q1aQZbl5+hTJLj7bi4w6DopEKbk5A=
 P:nginx-mod-http-echo
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:17940
+S:17933
 I:69519
 T:Nginx third-party module http-echo (version v0.63)
 U:https://github.com/openresty/echo-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1b4Unwa/LpHRpqpEFJBRKccPq2ms=
+C:Q1ZhHeSLvc2QmKIKfFrtM7a4GtKEY=
 P:nginx-mod-http-encrypted-session
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:6464
+S:6465
 I:67924
 T:Nginx third-party module http-encrypted-session (version v0.09)
 U:https://github.com/openresty/encrypted-session-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-devel-kit so:libc.musl-aarch64.so.1
 
-C:Q1CyxF4JRlBl9Dz0FKEIcFiJALe9g=
+C:Q1AZ2tO9TdL2hAQvz3VHjU4Jy6GuM=
 P:nginx-mod-http-fancyindex
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:12148
+S:12132
 I:68685
 T:Nginx third-party module http-fancyindex (version v0.5.2)
 U:https://github.com/aperezdc/ngx-fancyindex
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1C+Mynp0PRM+INfZfqk+r20nijHU=
+C:Q1L32zMDJbwUszZtAeaVeRaSDmE8Y=
 P:nginx-mod-http-geoip
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:7582
+S:7577
 I:69088
 T:Nginx module http-geoip
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libGeoIP.so.1 so:libc.musl-aarch64.so.1
 
-C:Q14jT6mYWB5Lw7XGP/wPJSwY4Wx4w=
+C:Q1SXpak/XqKS1BNmF6P9P5MMcfD7Q=
 P:nginx-mod-http-geoip2
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:7727
+S:7719
 I:67737
 T:Nginx third-party module http-geoip2 (version 3.4)
 U:https://github.com/leev/ngx_http_geoip2_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libmaxminddb.so.0
 
-C:Q1Ji4/HmGKQ0zKk4DkQmfOOutRIl0=
+C:Q1HtLgRJvHDmKVEe1mkzwEiTm6DpI=
 P:nginx-mod-http-headers-more
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:11643
+S:11623
 I:69174
 T:Nginx third-party module http-headers-more (version v0.38)
 U:https://github.com/openresty/headers-more-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1ijJl3T2z2aOIByZON4GreFzgFo4=
+C:Q1kw1tWZBDd3sK/WrjcPLpm4IgeTE=
 P:nginx-mod-http-image-filter
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:10254
+S:10248
 I:68287
 T:Nginx module http-image-filter
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libgd.so.3
 
-C:Q1l3vt3ERiO11pftO7tu71X3hBthY=
+C:Q1UxGmTj/0H74Oy6ZroaUmWMepQps=
 P:nginx-mod-http-js
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:337120
+S:337090
 I:918437
 T:Nginx module http-js
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libxml2.so.2
 
-C:Q1kYMEg3Zx0zyD3IfYN6tHV7JyKII=
+C:Q1b63ruuKUbKpadz3JPnIehCXoN1E=
 P:nginx-mod-http-keyval
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:10751
+S:10747
 I:67737
 T:Nginx third-party module http-keyval (version 0.3.0)
 U:https://github.com/kjdev/nginx-keyval
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libhiredis.so.1.1.0
 
-C:Q1kh4o57suALcD7nFKU76RmqU+JGU=
+C:Q1a5sBY9L0tf8/EEZrnZ2mAXgdPL4=
 P:nginx-mod-http-log-zmq
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:9167
+S:9156
 I:67794
 T:Nginx third-party module http-log-zmq (version v1.0.0)
 U:https://github.com/danifbento/nginx-log-zmq
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1M+PfCG99pQ0yvFybKxeQ2cyfaho=
+C:Q1sPCJtx76PeuiwZ5oPKzhmrV98J4=
 P:nginx-mod-http-lua
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:159034
+S:159025
 I:401886
 T:Nginx third-party module http-lua (version v0.10.28)
 U:https://github.com/openresty/lua-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-devel-kit lua-resty-core so:libc.musl-aarch64.so.1 so:libluajit-5.1.so.2
 p:nginx-lua
 
-C:Q1g0urlfzknk1rAbulGfq4JZgG9e8=
+C:Q1Z6alRp9ZN1lX4Zb/RvIj4OmI1UI=
 P:nginx-mod-http-lua-upstream
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:6567
+S:6558
 I:67519
 T:Nginx third-party module http-lua-upstream (version v0.07)
 U:https://github.com/openresty/lua-upstream-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-http-lua so:libc.musl-aarch64.so.1
 
-C:Q1vvALgFeVD+eTAHVOlwKeNYvv4T0=
+C:Q11GOQHVtOKztvV++yq3qgOvHZLA0=
 P:nginx-mod-http-naxsi
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:123876
+S:123864
 I:600797
 T:Nginx third-party module http-naxsi (version 1.3)
 U:https://github.com/nbs-system/naxsi
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1NWaZ2biRwjIuw082Kzup9NYw+v4=
+C:Q1hYkmJuyuXE+tKX2338I8AtNUqCI=
 P:nginx-mod-http-nchan
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:250796
+S:250773
 I:669363
 T:Nginx third-party module http-nchan (version v1.3.7)
 U:https://github.com/slact/nchan
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q19hYG6Btx5rN11M3IPJGc71vDVfE=
+C:Q1p0WQA5vS9UorRCHaWuyuq+TYvaY=
 P:nginx-mod-http-perl
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:23156
+S:23899
 I:141276
 T:Nginx module http-perl
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libperl.so
 
-C:Q1jRPuusvLeF4Wut+8IpQAchVKlA4=
+C:Q1QMjsQ45yyD8334uk3uMDHMeRfNE=
 P:nginx-mod-http-redis2
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:9994
+S:9989
 I:68329
 T:Nginx third-party module http-redis2 (version v0.15)
 U:https://github.com/openresty/redis2-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1j0nWndzebKOS/agr9Rq3r44W4jg=
+C:Q1UIA6rMOSLuACF++KUS4mc30a4uA=
 P:nginx-mod-http-set-misc
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:12308
+S:12305
 I:69987
 T:Nginx third-party module http-set-misc (version v0.33)
 U:https://github.com/openresty/set-misc-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-devel-kit so:libc.musl-aarch64.so.1
 
-C:Q1+8wT6puS8ttDDfxZ4YLRJxc4UIc=
+C:Q1b7Kt4SyeDmmwx0pltS6m/zw4eRo=
 P:nginx-mod-http-shibboleth
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:6749
+S:6735
 I:68221
 T:Nginx third-party module http-shibboleth (version v2.0.2)
 U:https://github.com/nginx-shib/nginx-http-shibboleth
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q10+J5HwE2UphV0koe4QQX7585+UQ=
+C:Q1EMphpi8hKuTk39ZNS/N5BzReAsQ=
 P:nginx-mod-http-slowfs-cache
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:9627
+S:9612
 I:68353
 T:Nginx third-party module http-slowfs-cache (version 1.11)
 U:https://github.com/dvershinin/ngx_slowfs_cache
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1ncL2lJheYrygevmEHXHu4g77fEc=
+C:Q1bUXmdWoXgZiT/+aEp1ghHF9cys4=
 P:nginx-mod-http-untar
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:6624
+S:6621
 I:67736
 T:Nginx third-party module http-untar (version v1.1)
 U:https://github.com/ajax16384/ngx_http_untar_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1cH/SbOi9DFP6viZ8CapQEJnPGDA=
+C:Q1kxSNdRcEGIQWXjCrrIOyc4AsiDE=
 P:nginx-mod-http-upload
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:19453
+S:19440
 I:69809
 T:Nginx third-party module http-upload (version 2.3.0)
 U:https://github.com/fdintino/nginx-upload-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q10Jy+Ga6Z6I3RZ+OpyZ94uJDnHEs=
+C:Q14IW/SrgPdElGKAXPF1nDozSBrdw=
 P:nginx-mod-http-upload-progress
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:10547
+S:10534
 I:68809
 T:Nginx third-party module http-upload-progress (version v0.9.3)
 U:https://github.com/masterzen/nginx-upload-progress-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1FG1MprEVE3lC+PqxrKxTCSLbb0Q=
+C:Q1UI67hsJMXWD7ApryBYOYR38I4Jc=
 P:nginx-mod-http-upstream-fair
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:8325
+S:8313
 I:67624
 T:Nginx third-party module http-upstream-fair (version 0.1.3)
 U:https://github.com/itoffshore/nginx-upstream-fair
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1Omfeos5x5tE6Ol0dOwmC6ASP6Q8=
+C:Q1kud3QkAikuZ6TgOd7PuTgaUxXlM=
 P:nginx-mod-http-upstream-jdomain
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:7312
+S:7304
 I:67635
 T:Nginx third-party module http-upstream-jdomain (version 1.5.2)
 U:https://github.com/nicholaschiasson/ngx_upstream_jdomain
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1ngrXu/BMdNdQhw+fWGUfrAUspyo=
+C:Q1QEbN/FuCn54v3irxr+f8ZP/UM28=
 P:nginx-mod-http-vod
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:224381
+S:224380
 I:541374
 T:Nginx third-party module http-vod (version 1.33)
-U:https://github.com/kaltura/nginx-vod-module
+U:https://dev.alpinelinux.org/archive/nginx-vod-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libxml2.so.2 so:libz.so.1
 
-C:Q16ZYmVMwStapYZP9aMwrRE8vaKpY=
+C:Q12Z/ukxXDwTPMuH8R9nOfX6pywug=
 P:nginx-mod-http-vts
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:66355
+S:66337
 I:201095
 T:Nginx third-party module http-vts (version v0.2.3)
 U:https://github.com/vozlt/nginx-module-vts
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1xPqt9fQ5+KNgYZzTgoqIw3LuyMU=
+C:Q1KRhP/gIz7eu/D4vGTgQAXagMsAs=
 P:nginx-mod-http-xslt-filter
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:9024
+S:9009
 I:68334
 T:Nginx module http-xslt-filter
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libexslt.so.0 so:libxml2.so.2 so:libxslt.so.1
 
-C:Q1jQFg7xwm8nbZzCk+FqqxRzza8LQ=
+C:Q1Vefad3NTvw3yIjbISeAKewpp9hw=
 P:nginx-mod-http-zip
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:13778
+S:13772
 I:67574
 T:Nginx third-party module http-zip (version 1.3.0)
 U:https://github.com/evanmiller/mod_zip
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q11S90eJNI7u5EgItRlepOFTCUjMg=
+C:Q1L0TpstZx05XxRDFoPN3tx3Fc3FA=
 P:nginx-mod-http-zstd
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:11860
+S:11848
 I:135660
 T:Nginx third-party module http-zstd (version 0.1.1)
 U:https://github.com/tokers/zstd-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1 so:libzstd.so.1
 
-C:Q1Gt8AWKjV6a5Vqm0T5qFyPyx8zDM=
+C:Q1HCxhUAJcAALMmE/xZ/crxzqRNaE=
 P:nginx-mod-mail
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:40316
+S:40697
 I:140250
 T:Nginx module mail
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q19l4uHZJgZwSRyrZOFUlVe/w7B3c=
+C:Q1b2ULqxP/xKLDHbtCzTWGxapTuKc=
 P:nginx-mod-rtmp
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:106024
+S:106019
 I:287490
 T:Nginx third-party module rtmp (version v1.2.2)
 U:https://github.com/arut/nginx-rtmp-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 p:nginx-rtmp
 
-C:Q1u9PhQh8eyS/4tJNTidYzPH8xZCk=
+C:Q1AZidNA+ojrQswKTjrtMSTPjphHQ=
 P:nginx-mod-stream
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:68798
+S:68898
 I:214512
 T:Nginx module stream
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libc.musl-aarch64.so.1
 
-C:Q1w3H199XgPuTliA2Y++VyH4rFTMw=
+C:Q1bSDV8g9uRz8JP9D1r3ctqppl80U=
 P:nginx-mod-stream-geoip
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:6617
+S:6612
 I:68722
 T:Nginx module stream-geoip
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx so:libGeoIP.so.1 so:libc.musl-aarch64.so.1
 
-C:Q1pVdxXyq1619Dkv3y39rRsFjJL+E=
+C:Q1wsoM5OEPN1N3220Jy5NXlE3fRPQ=
 P:nginx-mod-stream-geoip2
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:7281
+S:7273
 I:67611
 T:Nginx third-party module stream-geoip2 (version 3.4)
 U:https://github.com/leev/ngx_http_geoip2_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-stream so:libc.musl-aarch64.so.1 so:libmaxminddb.so.0
 
-C:Q1y+He71uyv4IeyVtM5Eiik5mbmO8=
+C:Q1RdPF32g2A6G6t2/nouxx4O+Vk4k=
 P:nginx-mod-stream-js
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:331586
+S:331559
 I:916903
 T:Nginx module stream-js
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-stream so:libc.musl-aarch64.so.1 so:libxml2.so.2
 
-C:Q1WiK14gI5GN4JYKXXre55SUlTHbI=
+C:Q1/NG0yMzFGWsmj7Sy5vEfM3j/Pig=
 P:nginx-mod-stream-keyval
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:10734
+S:10727
 I:67723
 T:Nginx third-party module stream-keyval (version 0.3.0)
 U:https://github.com/kjdev/nginx-keyval
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
 D:nginx nginx-mod-stream so:libc.musl-aarch64.so.1 so:libhiredis.so.1.1.0
 
-C:Q1PR9MPLnzIdb3/5Sqng74z2YXVXk=
+C:Q1JS2EffqopS8ZIGtSsak8/5BMxcI=
 P:nginx-openrc
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:2418
+S:2413
 I:1756
 T:HTTP and reverse proxy server (stable version) (OpenRC init scripts)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
-i:openrc nginx=1.26.3-r3
+i:openrc nginx=1.26.3-r4
 
-C:Q1QK+kqQo02vbbtDcSNFr79b70wMU=
+C:Q17yxF+tkK6KCmCO3N99GnoR32l4Q=
 P:nginx-vim
-V:1.26.3-r3
+V:1.26.3-r4
 A:aarch64
-S:15076
+S:15070
 I:114020
 T:HTTP and reverse proxy server (stable version) (vim syntax)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1784813677
-c:164e277e844d9e38fcdf51c38298c6f497241adb
+t:1795135596
+c:a3223802c9b70ef9681eabb569f26bf65230a514
 k:100
-i:vim nginx=1.26.3-r3
+i:vim nginx=1.26.3-r4
 
 C:Q1zfccAlEdqjFSfrGTNhkFmsWIVdE=
 P:ngircd
@@ -56067,35 +56067,35 @@ t:1708501655
 c:2b6fb4a9f7c0eace2a014f4649d37304190f0a4e
 i:docs perl-control-x10=2.09-r5
 
-C:Q1GK+w508p02xvQCjm6P/duR4fenY=
+C:Q1LT33leLG8EEKs+/Zjx+yVuBZ7l4=
 P:perl-convert-asn1
-V:0.34-r0
+V:0.37-r0
 A:aarch64
-S:25545
-I:83571
+S:28207
+I:92211
 T:Convert between perl data structures and ASN.1 encoded packets
 U:https://metacpan.org/release/Convert-ASN1/
 L:GPL-1.0-or-later OR Artistic-1.0-Perl
 o:perl-convert-asn1
 m:Francesco Colista <fcolista@alpinelinux.org>
-t:1691461054
-c:69a51d5cb058b09414f0992f95b4bf6044d6fcb9
+t:1795178964
+c:562480ab8c4c51c91a3e66e5c79666304994cdd2
 D:perl
 
-C:Q1js585yuwUw6ykEhC61WnM6Hjg3U=
+C:Q1bsAZ1UAbwDIJUsZdRAKkDxHTNsc=
 P:perl-convert-asn1-doc
-V:0.34-r0
+V:0.37-r0
 A:aarch64
-S:7299
-I:5528
+S:8543
+I:6778
 T:Convert between perl data structures and ASN.1 encoded packets (documentation)
 U:https://metacpan.org/release/Convert-ASN1/
 L:GPL-1.0-or-later OR Artistic-1.0-Perl
 o:perl-convert-asn1
 m:Francesco Colista <fcolista@alpinelinux.org>
-t:1691461054
-c:69a51d5cb058b09414f0992f95b4bf6044d6fcb9
-i:docs perl-convert-asn1=0.34-r0
+t:1795178964
+c:562480ab8c4c51c91a3e66e5c79666304994cdd2
+i:docs perl-convert-asn1=0.37-r0
 
 C:Q1dcxhz2/sVJx+hJ5ry0zRhY4s9Mg=
 P:perl-convert-binhex
@@ -73254,21 +73254,21 @@ c:9024026ee6838388f8b87e52a17495786ed85d4e
 D:so:libc.musl-aarch64.so.1 so:libsndfile.so.1
 p:cmd:extractaudio=2.1.1-r3 cmd:makeann=2.1.1-r3
 
-C:Q1Qxv1thYrt4WRW8gysyNJuoHmXr8=
+C:Q1/mgj9UTDPsLhuZK+Tr5Chx2N3KE=
 P:ruby
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:5436
+S:5439
 I:69182
 T:An object-oriented language for quick and easy programming
 U:https://www.ruby-lang.org/
 L:Ruby AND BSD-2-Clause AND MIT
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
 D:ca-certificates /bin/sh so:libc.musl-aarch64.so.1 so:libgmp.so.10 so:libruby.so.3.3 so:libucontext.so.1 so:libz.so.1
-p:ruby-bigdecimal=3.3.13-r0 ruby-etc=3.3.13-r0 ruby-fiddle=3.3.13-r0 ruby-gdbm=3.3.13-r0 ruby-io-console=3.3.13-r0 ruby-irb=3.3.13-r0 ruby-json=3.3.13-r0 cmd:erb=3.3.13-r0 cmd:gem=3.3.13-r0 cmd:irb=3.3.13-r0 cmd:ruby=3.3.13-r0 cmd:syntax_suggest=3.3.13-r0
+p:ruby-bigdecimal=3.3.14-r0 ruby-etc=3.3.14-r0 ruby-fiddle=3.3.14-r0 ruby-gdbm=3.3.14-r0 ruby-io-console=3.3.14-r0 ruby-irb=3.3.14-r0 ruby-json=3.3.14-r0 cmd:erb=3.3.14-r0 cmd:gem=3.3.14-r0 cmd:irb=3.3.14-r0 cmd:ruby=3.3.14-r0 cmd:syntax_suggest=3.3.14-r0
 
 C:Q1D7C96AspemAYMjDiSzxEy0PaP9c=
 P:ruby-augeas
@@ -73331,19 +73331,19 @@ t:1731279079
 c:9e906d774848bcb62daeb1e554007ff5ef316c51
 i:docs ruby-bundler=2.5.23-r0
 
-C:Q14F0q3d9+VRQtRDpY7L11wDVCZIU=
+C:Q1FA7l7JThjciPMHyq0/RtYz3oxYU=
 P:ruby-dbg
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:12237614
-I:13774120
+S:12252177
+I:13788008
 T:An object-oriented language for quick and easy programming (debug symbols)
 U:https://www.ruby-lang.org/
 L:Ruby AND BSD-2-Clause AND MIT
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
 D:ca-certificates
 
 C:Q1WBuM5Neekc61rmzy/0d1+OWjKvc=
@@ -73377,50 +73377,50 @@ t:1712076970
 c:5933cd1b7a373b374db8fdce36aee9ba67ac7808
 D:ruby
 
-C:Q1HFDssiRitFMKNICccL0H5/vWHWM=
+C:Q1Uuww3k2DsxNqvW9HtsRvaXScD/I=
 P:ruby-dev
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:335077
-I:1582774
+S:335176
+I:1582967
 T:An object-oriented language for quick and easy programming (development files)
 U:https://www.ruby-lang.org/
 L:Ruby AND BSD-2-Clause AND MIT
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
-D:ruby=3.3.13-r0 ruby-rdoc=3.3.13-r0 gmp-dev libucontext-dev pkgconfig ruby-libs=3.3.13-r0
-p:pc:ruby-3.3=3.3.13
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
+D:ruby=3.3.14-r0 ruby-rdoc=3.3.14-r0 gmp-dev libucontext-dev pkgconfig ruby-libs=3.3.14-r0
+p:pc:ruby-3.3=3.3.14
 
-C:Q1AizEE4AFLxvnzO8oDKB28Y8tUMY=
+C:Q18m+ZAbcf3yDDcSCbnAmBVcIAn4s=
 P:ruby-doc
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:3565279
+S:3565290
 I:11838957
 T:An object-oriented language for quick and easy programming (documentation)
 U:https://www.ruby-lang.org/
 L:Ruby AND BSD-2-Clause AND MIT
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
-i:docs ruby=3.3.13-r0
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
+i:docs ruby=3.3.14-r0
 
-C:Q1YBPJs6uSTZz0ZiAwCVBt2n3xlWo=
+C:Q1+thQ4j9Z1eEibQdwCZFJJrLOZWc=
 P:ruby-full
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:1382
+S:1381
 I:0
 T:Ruby with all bundled gems
 U:https://www.ruby-lang.org/
 L:Ruby AND BSD-2-Clause AND MIT
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
 D:ruby ruby-rdoc ruby-bundler ruby-minitest>=5.20.0 ruby-power_assert>=2.0.3 ruby-rake>=13.1.0 ruby-test-unit>=3.6.1 ruby-rexml>=3.4.4 ruby-rss>=0.3.1 ruby-net-ftp>=0.3.4 ruby-net-imap>=0.4.25 ruby-net-pop>=0.1.2 ruby-net-smtp>=0.5.1 ruby-matrix>=0.4.2 ruby-prime>=0.1.2 ruby-rbs>=3.4.0 ruby-typeprof>=0.21.9 ruby-debug>=1.9.2 ruby-racc>=1.7.3
 
 C:Q12PAZQtxCtVq6131S7YXgw52BsEc=
@@ -73438,21 +73438,21 @@ t:1731336877
 c:cde9e8ca145f8e21c045c5f8b451090be8325562
 D:so:libc.musl-aarch64.so.1 so:libruby.so.3.3
 
-C:Q121pgOD7yjZGM7mGQoP3dyhNkb4A=
+C:Q18nXiNr6OscL2IJ0c8zOF3x7ALqs=
 P:ruby-libs
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:5832896
+S:5837496
 I:21085117
 T:Libraries necessary to run Ruby
 U:https://www.ruby-lang.org/
 L:Ruby AND BSD-2-Clause AND MIT
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
 D:so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libffi.so.8 so:libgcc_s.so.1 so:libgmp.so.10 so:libssl.so.3 so:libyaml-0.so.2 so:libz.so.1
-p:so:libruby.so.3.3=3.3.13
+p:so:libruby.so.3.3=3.3.14
 
 C:Q1e7j6DdxUJ7tkIGtp7+g0Okj/WCA=
 P:ruby-matrix
@@ -73802,21 +73802,21 @@ t:1716490120
 c:2a4b8733452f8fade20c1b73e7cbe430863d0a4d
 D:ruby ruby-bundler
 
-C:Q1Wmv6bJa/av75QKY938E/GgX+bDk=
+C:Q12UFK2yPbyisDKkqvWBP5c9xhJa8=
 P:ruby-rdoc
-V:3.3.13-r0
+V:3.3.14-r0
 A:aarch64
-S:612817
+S:612834
 I:1892442
 T:Ruby documentation tool
 U:https://www.ruby-lang.org/
 L:Ruby
 o:ruby
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1793102371
-c:be2a67792127f70554dda8f000701206fb75bba4
+t:1795060166
+c:69edfd58e3e407c5a2733bd8914028da750cfde5
 D:ruby
-p:cmd:rdoc=3.3.13-r0 cmd:ri=3.3.13-r0
+p:cmd:rdoc=3.3.14-r0 cmd:ri=3.3.14-r0
 
 C:Q1Fs/otptzNlndYn1DOQgZB1Nl4N4=
 P:ruby-rexml
@@ -84903,21 +84903,21 @@ t:1711411161
 c:9066659fc140312ce844504fc8311d5eff5a2423
 i:docs xtables-addons=3.26-r0
 
-C:Q1Zmos1A1JNVjJL2w/Hw/ZEwk6PbM=
+C:Q1p5mHzU5d/rWJJGNJK6Rijk/eAnM=
 P:xtables-addons-lts
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:4623011
-I:4659396
+S:4623649
+I:4659706
 T:Iptables extensions kernel modules
 U:https://inai.de/projects/xtables-addons/
 L:GPL-2.0-or-later
 o:xtables-addons-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794366815
-c:10d88112125eeb129aa1d93f3659d5ae0854b73f
-D:linux-lts=6.12.117-r0
-i:linux-lts=6.12.117-r0 xtables-addons
+t:1795049601
+c:b80ec483e31844cb9eb35fe41800b39ebbfb5f23
+D:linux-lts=6.12.118-r0
+i:linux-lts=6.12.118-r0 xtables-addons
 
 C:Q1vkfF3uMaub613FTNVsoDRwr4K18=
 P:xtables-addons-rpi
@@ -85431,37 +85431,37 @@ c:665e866a6e9f603bef368f822c3a9a78fd807a3d
 D:so:libblkid.so.1 so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libintl.so.8 so:libtirpc.so.3 so:libuuid.so.1 so:libz.so.1
 p:so:libnvpair.so.3=3.0.0 so:libuutil.so.3=3.0.0 so:libzfs.so.4=4.1.0 so:libzfs_core.so.3=3.0.0 so:libzfsbootenv.so.1=1.0.0 so:libzpool.so.5=5.0.0
 
-C:Q1Dk0/mAJHhHhuFWQbIqpCXR9HS5A=
+C:Q1FLldRW2NM4MEtkJzODpw43G+Sh8=
 P:zfs-lts
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:29088484
-I:29408694
+S:29092153
+I:29410782
 T:ZFS Linux kernel modules
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794366815
-c:b6dbc814701c12f25a2f094604ae2be5b0f9d751
-D:linux-lts=6.12.117-r0
-p:spl-vanilla=6.12.117-r0
-i:zfs linux-lts=6.12.117-r0
+t:1795049601
+c:10d905b9f9fec54c2b2041ba4ea28340cf1c762c
+D:linux-lts=6.12.118-r0
+p:spl-vanilla=6.12.118-r0
+i:zfs linux-lts=6.12.118-r0
 
-C:Q1hAgP0L5RssWUuWztZ8xb/tvfHo4=
+C:Q1/45YMODAEqEIHGXLa2OuIzGWMHc=
 P:zfs-lts-dev
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:487990
+S:487987
 I:3226071
 T:ZFS Linux kernel modules (development files)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794366815
-c:b6dbc814701c12f25a2f094604ae2be5b0f9d751
-D:glib-dev e2fsprogs-dev util-linux-dev libtirpc-dev linux-lts-dev=6.12.117-r0
+t:1795049601
+c:10d905b9f9fec54c2b2041ba4ea28340cf1c762c
+D:glib-dev e2fsprogs-dev util-linux-dev libtirpc-dev linux-lts-dev=6.12.118-r0
 
 C:Q1P5MNmh8v3ZtxzEPAEfeam6CLFUs=
 P:zfs-openrc
@@ -85555,21 +85555,21 @@ c:665e866a6e9f603bef368f822c3a9a78fd807a3d
 D:python3
 p:cmd:arc_summary=2.2.11-r0 cmd:arcstat=2.2.11-r0 cmd:dbufstat=2.2.11-r0 cmd:zilstat=2.2.11-r0
 
-C:Q1aqMs5Iy2tE3jDsK7sK32hkDCgck=
+C:Q1bekRwmj92+fmkef4G9DUbPCu/J8=
 P:zfs-virt
-V:6.12.117-r0
+V:6.12.118-r0
 A:aarch64
-S:28424095
-I:28733278
+S:28423822
+I:28733024
 T:ZFS Linux kernel modules for virt
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1794366815
-c:b6dbc814701c12f25a2f094604ae2be5b0f9d751
-D:linux-virt=6.12.117-r0
-i:zfs linux-virt=6.12.117-r0
+t:1795049601
+c:10d905b9f9fec54c2b2041ba4ea28340cf1c762c
+D:linux-virt=6.12.118-r0
+i:zfs linux-virt=6.12.118-r0
 
 C:Q1nXsvgm7HS6Q5j7+t+WKmlNMN6Lo=
 P:zfs-zsh-completion
