@@ -87890,37 +87890,37 @@ c:154ef628b64267a3a64c748f0026c15b45ab56c4
 D:so:libc.musl-x86_64.so.1
 p:cmd:joker=1.4.0-r5
 
-C:Q1akpbLb7HEZrCJzUCjaMNChL58rA=
+C:Q10p2SXISIq+t93wJTSBvFUYNeoyQ=
 P:jool-modules-lts
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:8108507
-I:8198889
+S:8109062
+I:8199359
 T:SIIT and NAT64 for Linux (kernel modules for linux-lts)
 U:https://nicmx.github.io/Jool/
 L:GPL-2.0-or-later
 o:jool-modules-lts
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795049601
-c:7c4761ea5102d49829bb1234a596dcba739a8d3f
-D:linux-lts=6.12.118-r0
-i:linux-lts=6.12.118-r0 jool-tools
+t:1795501048
+c:b96e80a5911cce51f0e7991055313f715378b90b
+D:linux-lts=6.12.119-r0
+i:linux-lts=6.12.119-r0 jool-tools
 
-C:Q1k/DrxIUB53O3UUpeJY4grSjYwXo=
+C:Q1Icja9JXAYWBL0YHmx1Xf2uuCrsg=
 P:jool-modules-virt
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:7941525
-I:8030047
+S:7944517
+I:8031662
 T:SIIT and NAT64 for Linux (kernel modules for linux-virt)
 U:https://nicmx.github.io/Jool/
 L:GPL-2.0-or-later
 o:jool-modules-lts
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795049601
-c:7c4761ea5102d49829bb1234a596dcba739a8d3f
-D:linux-virt=6.12.118-r0
-i:linux-virt=6.12.118-r0 jool-tools
+t:1795501048
+c:b96e80a5911cce51f0e7991055313f715378b90b
+D:linux-virt=6.12.119-r0
+i:linux-virt=6.12.119-r0 jool-tools
 
 C:Q1D9iheVhrgx/1jgNYE6ufHkAZHiM=
 P:jool-tools
@@ -258476,20 +258476,20 @@ t:1726270425
 c:a0917a02212a5a8b8d361fa8c24fe491c9f08aa7
 i:docs rtpengine=12.2.1.4-r0
 
-C:Q1vdsrwfb5wFZFuTGNXoBUyptZNQU=
+C:Q18nXw+JS7+uzUigToO6Oe87GmBsc=
 P:rtpengine-lts
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:456617
-I:1632384
+S:456529
+I:1632136
 T:Kernel module for rtpengine
 U:https://github.com/sipwise/rtpengine
 L:GPL-3.0-only
 o:rtpengine-lts
 m:Leonardo Arena <rnalrd@alpinelinux.org>
-t:1795049601
-c:266eefc2d58c22e894440f6b1bd3b1503f9af64d
-i:rtpengine linux-lts=6.12.118-r0
+t:1795501048
+c:bdde8be265bcc3f846fa2e9600d5de48a26550c3
+i:rtpengine linux-lts=6.12.119-r0
 
 C:Q1l0hr36sWQV9n0L89fqTnOKlRc54=
 P:rtpengine-openrc
@@ -258522,21 +258522,21 @@ c:a0917a02212a5a8b8d361fa8c24fe491c9f08aa7
 D:rtpengine so:libavcodec.so.60 so:libavfilter.so.9 so:libavformat.so.60 so:libavutil.so.58 so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libcurl.so.4 so:libglib-2.0.so.0 so:libmariadb.so.3 so:libopus.so.0 so:libssl.so.3 so:libswresample.so.4
 p:cmd:rtpengine-recording=12.2.1.4-r0
 
-C:Q1ydIEXqym07rprZ68gdShG9NZLYY=
+C:Q1+D+5tDCUHN9XBNE90H5W9ZSs+Uw=
 P:rtpengine-virt
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:401008
-I:1398160
+S:401052
+I:1398168
 T:virt kernel modules for rtpengine
 U:https://github.com/sipwise/rtpengine
 L:GPL-3.0-only
 o:rtpengine-lts
 m:Leonardo Arena <rnalrd@alpinelinux.org>
-t:1795049601
-c:266eefc2d58c22e894440f6b1bd3b1503f9af64d
-D:linux-virt=6.12.118-r0
-i:rtpengine linux-virt=6.12.118-r0
+t:1795501048
+c:bdde8be265bcc3f846fa2e9600d5de48a26550c3
+D:linux-virt=6.12.119-r0
+i:rtpengine linux-virt=6.12.119-r0
 
 C:Q1M0SQoXdzWMuB1//XcASW0x1eWTg=
 P:rtrlib
@@ -291630,35 +291630,35 @@ t:1725370171
 c:b2448f1d5cd12e05ea3d0c66dcb0dfb55771fe9b
 i:docs virt-what=1.27-r0
 
-C:Q1fQTSrug2pY4EqXFkqH/6TRhzQm8=
+C:Q13LDROmflINtIW2QMmgdDH7MXswQ=
 P:virtio_vmmci-lts
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:322130
+S:322080
 I:1010725
 T:VirtIO driver for OpenBSD VMM Control Interface
 U:https://github.com/voutilad/virtio_vmmci
 L:GPL-2.0-only
 o:virtio_vmmci-lts
 m:Klemens Nanni <kn@openbsd.org>
-t:1795049601
-c:7681fff3f9e8941a520c42a5ec3ccd9b1db46b87
-D:linux-lts=6.12.118-r0
+t:1795501048
+c:d23ec495efab17090810fa5890d1177fc3e56a0c
+D:linux-lts=6.12.119-r0
 
-C:Q1ezv8kQzGD5KPMy+MjB407rpDeO8=
+C:Q1WMqr25H8V+jhSPu+Wc0dLiGHBCs=
 P:virtio_vmmci-virt
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:315867
+S:315814
 I:988853
 T:VirtIO driver for OpenBSD VMM Control Interface for virt kernel
 U:https://github.com/voutilad/virtio_vmmci
 L:GPL-2.0-only
 o:virtio_vmmci-lts
 m:Klemens Nanni <kn@openbsd.org>
-t:1795049601
-c:7681fff3f9e8941a520c42a5ec3ccd9b1db46b87
-D:linux-virt=6.12.118-r0
+t:1795501048
+c:d23ec495efab17090810fa5890d1177fc3e56a0c
+D:linux-virt=6.12.119-r0
 
 C:Q1yrF2hdoYDkm5U1DssDewarIDD+A=
 P:virtiofsd
@@ -291941,35 +291941,35 @@ c:c3a8f25ff5d09f9d07818098edebfcd4e8be2d12
 D:vlc=3.0.21-r3 so:libQt5Core.so.5 so:libQt5Gui.so.5 so:libQt5Svg.so.5 so:libQt5Widgets.so.5 so:libQt5X11Extras.so.5 so:libX11.so.6 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6 so:libvlccore.so.9
 p:cmd:qvlc=3.0.21-r3
 
-C:Q14GSLxIbf51MXt/Qa/yJUSg9tWYg=
+C:Q1UraI8Yx1b/jEW+AEuHG+LmlufL0=
 P:vmm_clock-lts
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:120480
+S:120391
 I:374034
 T:clocksource under OpenBSD VMM
 U:https://github.com/voutilad/vmm_clock
 L:GPL-2.0-only
 o:vmm_clock-lts
 m:Klemens Nanni <kn@openbsd.org>
-t:1795049601
-c:9cbcb21ca438b4048f5c3d804757337729c9c6b3
-D:linux-lts=6.12.118-r0
+t:1795501048
+c:72d2805164cf61109ebfc1777b6aa75c9c502a5d
+D:linux-lts=6.12.119-r0
 
-C:Q1c/rQUtK/KY/6oFALf+uuNJUp3gg=
+C:Q1ycKW2VP0z8x0NR3FXybu33Mo6wI=
 P:vmm_clock-virt
-V:6.12.118-r0
+V:6.12.119-r0
 A:x86_64
-S:117895
+S:117801
 I:369514
 T:clocksource under OpenBSD VMM for virt kernel
 U:https://github.com/voutilad/vmm_clock
 L:GPL-2.0-only
 o:vmm_clock-lts
 m:Klemens Nanni <kn@openbsd.org>
-t:1795049601
-c:9cbcb21ca438b4048f5c3d804757337729c9c6b3
-D:linux-virt=6.12.118-r0
+t:1795501048
+c:72d2805164cf61109ebfc1777b6aa75c9c502a5d
+D:linux-virt=6.12.119-r0
 
 C:Q1/8quxpTP0z7yz1KxRjWuRpf3rSI=
 P:vnstat
