@@ -8373,163 +8373,163 @@ t:1720102284
 c:2d1f9f414de2521837a7a9c7068217b76e3452ca
 D:binutils file gcc g++ make libc-dev fortify-headers patch
 
-C:Q1p/ydDCbqw8aB8uA/M5rzEgEeRD4=
+C:Q1965UZpMU/PFgFeSbdObps7fVSS0=
 P:busybox
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:506055
+S:506066
 I:817257
 T:Size optimized toolbox of many common UNIX utilities
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 D:so:libc.musl-x86_64.so.1
-p:cmd:busybox=1.37.0-r14
+p:cmd:busybox=1.37.0-r15
 
-C:Q16bbKwS9UCFha5Ij3fKbKXWqmJZ0=
+C:Q1QZUeAiRN4eCkt0EQdnwgCLRVz3w=
 P:busybox-binsh
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:1511
+S:1512
 I:1
 T:busybox ash /bin/sh
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 k:100
-D:busybox=1.37.0-r14
-p:/bin/sh cmd:sh=1.37.0-r14
+D:busybox=1.37.0-r15
+p:/bin/sh cmd:sh=1.37.0-r15
 
-C:Q132LUmIhuFXhMTN0RUz12KgUJYIQ=
+C:Q1mOOIgWcwGQbHzs/WogOCS58AmVo=
 P:busybox-doc
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:43193
+S:43209
 I:41394
 T:Size optimized toolbox of many common UNIX utilities (documentation)
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
-i:docs busybox=1.37.0-r14
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
+i:docs busybox=1.37.0-r15
 
-C:Q1CeeqnC5FrIuvPHcDLpPL7/s2uOY=
+C:Q1mZXwxtBepgeR5OtMCRpEZXh9PGE=
 P:busybox-extras
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:63556
+S:63566
 I:110061
 T:Additional binaries of Busybox
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
-D:busybox=1.37.0-r14 so:libc.musl-x86_64.so.1
-p:cmd:busybox-extras=1.37.0-r14
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
+D:busybox=1.37.0-r15 so:libc.musl-x86_64.so.1
+p:cmd:busybox-extras=1.37.0-r15
 
-C:Q13BdJsn+AWxReI2wDFuVCMt154xU=
+C:Q1U1g4gXptA9bUq4Fyur6c8K/I5LE=
 P:busybox-extras-openrc
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:1972
-I:826
+S:2306
+I:1241
 T:Size optimized toolbox of many common UNIX utilities
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 D:openrc>=0.24.1-r6 busybox-extras
 
-C:Q1xn6DU8rcMHXMBqdPrAACZb9iDzQ=
+C:Q1BKdm7ALcNsBcpheGcBOPtll/2Gk=
 P:busybox-ifupdown
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:1266
+S:1270
 I:0
 T:placeholder package for busybox ifupdown
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 k:200
 p:ifupdown-any
 
-C:Q1ThJ32BpqYkj6tJFRBGlVssS9xoc=
+C:Q1qyxnUq5I/+7Bau950iWrHTx/7u8=
 P:busybox-mdev-openrc
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:1976
+S:1977
 I:745
 T:Size optimized toolbox of many common UNIX utilities
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 k:30
 D:openrc>=0.24.1-r6 mdev-conf
 p:dev-openrc
 
-C:Q1IOS3n32/bQGlZRIjopaUw2LcIYA=
+C:Q1FihmrNio1e97lorsYLWIYQNUJi0=
 P:busybox-openrc
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:3694
+S:3699
 I:2615
 T:Size optimized toolbox of many common UNIX utilities
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 D:openrc>=0.24.1-r6
 
-C:Q1DSck0bVbXBO1iDGX4EvZ6+vH1Ss=
+C:Q1ELMAAwQ+f7HIEFlyOIKd83Y6WJ8=
 P:busybox-static
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:639939
+S:640197
 I:1034152
 T:Statically linked Busybox
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
-p:cmd:busybox.static=1.37.0-r14
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
+p:cmd:busybox.static=1.37.0-r15
 
-C:Q1UMzyyx1Ra1yNYpm6cT0lI7h7l7Y=
+C:Q1RpF4BG1uj0MxsH0fo+UFd+9JrDY=
 P:busybox-suid
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:3873
+S:3880
 I:14224
 T:suid binaries of Busybox
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
-D:busybox=1.37.0-r14 so:libc.musl-x86_64.so.1
-p:cmd:bbsuid=1.37.0-r14
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
+D:busybox=1.37.0-r15 so:libc.musl-x86_64.so.1
+p:cmd:bbsuid=1.37.0-r15
 
 C:Q1bth7ryg+NfEd85wyifNTGMHAojY=
 P:bwm-ng
@@ -32124,51 +32124,51 @@ c:1a03a2a9c9e77f1a07d48b6f6805e72c8c63c03f
 D:so:libc.musl-x86_64.so.1
 p:so:libquadmath.so.0=0.0.0
 
-C:Q1M6qXQOgFgyZV3nUESs3GvZZrf10=
+C:Q1IXdXDDhCxJFc0rr/94+oPUdE8sI=
 P:librelp
-V:1.11.0-r2
+V:1.15.0-r0
 A:x86_64
-S:35929
-I:83728
+S:38393
+I:87824
 T:The Reliable Event Logging Protocol library
 U:https://www.rsyslog.com
-L:GPL-3.0-or-later
+L:Apache-2.0
 o:librelp
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1710257622
-c:fc95c59998285564fbcb0bfb2443898c62e10171
+t:1796314974
+c:e3f16b91d32a5bb9c7140294a7507606fb644798
 D:so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libgnutls.so.30 so:libssl.so.3
-p:so:librelp.so.0=0.5.1
+p:so:librelp.so.0=0.6.0
 
-C:Q1zQtcsQpH8mQPSDmZ4Z9ADfuuxV8=
+C:Q1i0LJVuRScXu1R8Mte4ju3mIJ4JM=
 P:librelp-dev
-V:1.11.0-r2
+V:1.15.0-r0
 A:x86_64
-S:6548
-I:14801
+S:6929
+I:17216
 T:The Reliable Event Logging Protocol library (development files)
 U:https://www.rsyslog.com
-L:GPL-3.0-or-later
+L:Apache-2.0
 o:librelp
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1710257622
-c:fc95c59998285564fbcb0bfb2443898c62e10171
-D:librelp=1.11.0-r2 pkgconfig
-p:pc:relp=1.11.0
+t:1796314974
+c:e3f16b91d32a5bb9c7140294a7507606fb644798
+D:librelp=1.15.0-r0 pkgconfig
+p:pc:relp=1.15.0
 
-C:Q1Myn5dM6O7PzK1mb7ZcPmFjIeQWk=
+C:Q1Zz7BDJJdM17QffQsKDy1M2om0Ms=
 P:librelp-static
-V:1.11.0-r2
+V:1.15.0-r0
 A:x86_64
-S:46205
-I:151044
+S:48911
+I:156752
 T:The Reliable Event Logging Protocol library (static library)
 U:https://www.rsyslog.com
-L:GPL-3.0-or-later
+L:Apache-2.0
 o:librelp
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1710257622
-c:fc95c59998285564fbcb0bfb2443898c62e10171
+t:1796314974
+c:e3f16b91d32a5bb9c7140294a7507606fb644798
 
 C:Q16sZV4dvnOYRcHk2QeVbYBoug2h0=
 P:libresample
@@ -37524,50 +37524,50 @@ m:Natanael Copa <ncopa@alpinelinux.org>
 t:1728932951
 c:ff05649790da27954fc672698b30aa984b772c01
 
-C:Q1cvSPFA40269mgX1rGlW3nwIWAZ8=
+C:Q1koz2Gs1Wypf8Tf0VGPlZTGsNl28=
 P:linux-lts
-V:6.12.119-r0
+V:6.12.120-r0
 A:x86_64
-S:127796327
-I:140330811
+S:127820876
+I:140351666
 T:Linux lts kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:57065ebfcfe8409ad1d40faedf30b449de8ca377
+t:1796112688
+c:9fe55c54fec4763c910734dfc05180bcde9a740c
 D:initramfs-generator linux-firmware-any
 
-C:Q17+hQ5JWo04qru4/BtZgUlkC0JdA=
+C:Q1LV7eNfAjaZhDBxHg4Q8QfXheXuY=
 P:linux-lts-dev
-V:6.12.119-r0
+V:6.12.120-r0
 A:x86_64
-S:19506888
-I:74170457
+S:19509858
+I:74179784
 T:Headers and script for third party modules for lts kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:57065ebfcfe8409ad1d40faedf30b449de8ca377
+t:1796112688
+c:9fe55c54fec4763c910734dfc05180bcde9a740c
 D:perl gmp-dev mpc1-dev mpfr-dev elfutils-dev bash flex bison zstd so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libelf.so.1 so:libstdc++.so.6 so:libz.so.1
 
-C:Q1JMGf9wrpWWlZv4MMBOEzyncgvPU=
+C:Q1nKu+H94n5cxGDw56C3U6JgSvST0=
 P:linux-lts-doc
-V:6.12.119-r0
+V:6.12.120-r0
 A:x86_64
-S:13580704
-I:49531786
+S:13580784
+I:49532922
 T:Linux lts kernel (documentation)
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:57065ebfcfe8409ad1d40faedf30b449de8ca377
-i:docs linux-lts=6.12.119-r0
+t:1796112688
+c:9fe55c54fec4763c910734dfc05180bcde9a740c
+i:docs linux-lts=6.12.120-r0
 
 C:Q1yAV3rbo1m3CAgRFazYbDF9FdpvU=
 P:linux-pam
@@ -37630,34 +37630,34 @@ m:Natanael Copa <ncopa@alpinelinux.org>
 t:1725877397
 c:390b824324986cc9f4a8cca5e13d9c09b8e88855
 
-C:Q1s7NJ9dIeNurxBL1xPmqXt/g9ALA=
+C:Q1uylHCtKE+i6Y+NdrFC0Bmu6Al8o=
 P:linux-virt
-V:6.12.119-r0
+V:6.12.120-r0
 A:x86_64
-S:40483826
-I:47172887
+S:40494692
+I:47183721
 T:Linux lts kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:57065ebfcfe8409ad1d40faedf30b449de8ca377
+t:1796112688
+c:9fe55c54fec4763c910734dfc05180bcde9a740c
 D:initramfs-generator
 
-C:Q1Yy2czHWvwTfXBPzi8Q6wBX3EqMI=
+C:Q11Y02EOb9ohoSLvyVEpO5wZWRvLE=
 P:linux-virt-dev
-V:6.12.119-r0
+V:6.12.120-r0
 A:x86_64
-S:19153874
-I:72811957
+S:19157894
+I:72821201
 T:Headers and script for third party modules for virt kernel
 U:https://www.kernel.org
 L:GPL-2.0-only
 o:linux-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:57065ebfcfe8409ad1d40faedf30b449de8ca377
+t:1796112688
+c:9fe55c54fec4763c910734dfc05180bcde9a740c
 D:perl gmp-dev mpc1-dev mpfr-dev elfutils-dev bash flex bison zstd so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libelf.so.1 so:libstdc++.so.6 so:libz.so.1
 
 C:Q1xt/TuKKae/l2KP2khBIK91K9TvA=
@@ -50106,43 +50106,43 @@ m:Francesco Colista <fcolista@alpinelinux.org>
 t:1777914922
 c:f5865f848b702c52c657060adbe80706265984ec
 
-C:Q1MuOSZo+d7YeEVkVOxyYnNK0+OSA=
+C:Q1qCFn2+UTaPhK6DMDYQKJGyzcbgE=
 P:nginx
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:450245
+S:450030
 I:1028659
 T:HTTP and reverse proxy server (stable version)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:/bin/sh so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libpcre.so.1 so:libssl.so.3 so:libz.so.1
-p:cmd:nginx=1.26.3-r5
+p:cmd:nginx=1.26.3-r6
 
-C:Q1SRDPTAAiGPJ3miiYCWjQLHbsyXU=
+C:Q15fbVGGbL7rNpP2+8Kzlerx96laY=
 P:nginx-debug
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:512379
+S:512378
 I:1245848
 T:nginx built with support for debugging log
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
-D:nginx=1.26.3-r5 so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libpcre.so.1 so:libssl.so.3 so:libz.so.1
-p:cmd:nginx-debug=1.26.3-r5
+D:nginx=1.26.3-r6 so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libpcre.so.1 so:libssl.so.3 so:libz.so.1
+p:cmd:nginx-debug=1.26.3-r6
 
-C:Q1FNj8IDuo6R2FZRORcqeX3RBgaiU=
+C:Q1pQnW+DCRAzuuv9eJ7KJaJUSIUAY=
 P:nginx-doc
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
 S:200845
 I:545229
@@ -50151,479 +50151,479 @@ U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
-i:docs nginx=1.26.3-r5
+i:docs nginx=1.26.3-r6
 
-C:Q1BKwt5vBqRS0NSOT9kYpkN2+L47I=
+C:Q1dtLiDgZEff/CYhG4LQAS0mawJGA=
 P:nginx-mod-devel-kit
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:6786
+S:6785
 I:18458
 T:Nginx third-party module devel-kit (version v0.3.5)
 U:https://github.com/dvershinin/ngx_devel_kit
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1jJ6cTf7LlG41ABcMqq0L2+3I04E=
+C:Q1ahA8CYnNm11KAeAihq6ADxhYEDU=
 P:nginx-mod-dynamic-healthcheck
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:37843
+S:37848
 I:107502
 T:Nginx third-party module dynamic-healthcheck (version 1.3.7)
 U:https://github.com/ZigzagAK/ngx_dynamic_healthcheck
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-stream so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6
 
-C:Q1WRbVrXh2ruKnX15MR3fCjh/tW5E=
+C:Q1jh8N4JA9iwyu07pWudmL/dbwHt4=
 P:nginx-mod-dynamic-upstream
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:19878
+S:19872
 I:60667
 T:Nginx third-party module dynamic-upstream (version 2.3.3)
 U:https://github.com/ZigzagAK/ngx_dynamic_upstream
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-stream so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6
 
-C:Q1cK53HarkLtQl/dyTrWsiNblefCA=
+C:Q1WJ5hrvx+ZlD0HaRuYZc8kn9yHR4=
 P:nginx-mod-http-accounting
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:7919
+S:7916
 I:19109
 T:Nginx third-party module http-accounting (version v2.0)
 U:https://github.com/Lax/traffic-accounting-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1v4dtRb4XKzoTSvaQqEYarbh8x+k=
+C:Q1oVLDZ44lYnD9lohWCgUpOLmX/F4=
 P:nginx-mod-http-array-var
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:6356
+S:6353
 I:14500
 T:Nginx third-party module http-array-var (version v0.06)
 U:https://github.com/openresty/array-var-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-devel-kit so:libc.musl-x86_64.so.1
 
-C:Q1SXATIb6eoF43N3M70x63K4ejb+s=
+C:Q1xUUVjyTfd+9NninyXpEt3wvd11Q=
 P:nginx-mod-http-auth-jwt
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:29994
+S:29995
 I:73115
 T:Nginx third-party module kjdev/nginx-auth-jwt (version 0.9.0)
 U:https://github.com/kjdev/nginx-auth-jwt
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libjansson.so.4
 
-C:Q1EX2/WuKHr/BP8s09pTMHabpB3/o=
+C:Q1jxCQYpGnuVOzPKsX6c7O5dM8ogY=
 P:nginx-mod-http-brotli
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:8867
+S:8869
 I:33488
 T:Nginx third-party module http-brotli (version v1.0.0rc)
 U:https://github.com/google/ngx_brotli
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libbrotlienc.so.1 so:libc.musl-x86_64.so.1
 
-C:Q1JCR+IL/GdPXuI1bk5tfFVSsQ9oI=
+C:Q1ENkQn07JkPj/XsI0R+GIvLFyxAc=
 P:nginx-mod-http-cache-purge
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:10064
+S:10070
 I:30982
 T:Nginx third-party module http-cache-purge (version 2.5.3)
 U:https://github.com/nginx-modules/ngx_cache_purge
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q178YsThoEFaknuLi1ArGfPuzxLrQ=
+C:Q1Kcy5ZQWkh6YPIT2BWTIasKXpbf0=
 P:nginx-mod-http-cookie-flag
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:5192
+S:5189
 I:14413
 T:Nginx third-party module http-cookie-flag (version v1.1.0)
 U:https://github.com/AirisX/nginx_cookie_flag_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1vu8CibRvQKUjCVbAFOYreMR7ynI=
+C:Q1mO8GRgNiSqcWfWBJdrauhh/6cx8=
 P:nginx-mod-http-dav-ext
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:12895
+S:12893
 I:27794
 T:Nginx third-party module http-dav-ext (version v3.0.0)
 U:https://github.com/arut/nginx-dav-ext-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libxml2.so.2
 
-C:Q13xnMNCmFr4Hi+oXY1fiq5Jo6XrQ=
+C:Q1Zgj9wVjw1XcXfUIHDOxreABJa8E=
 P:nginx-mod-http-echo
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:17196
+S:17199
 I:44943
 T:Nginx third-party module http-echo (version v0.63)
 U:https://github.com/openresty/echo-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1m83Fy1KvQi8atlRPo6EaksKjCN4=
+C:Q1WEzruSD4ozyes1hZf33gbJYtTf0=
 P:nginx-mod-http-encrypted-session
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:6037
+S:6036
 I:14668
 T:Nginx third-party module http-encrypted-session (version v0.09)
 U:https://github.com/openresty/encrypted-session-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-devel-kit so:libc.musl-x86_64.so.1
 
-C:Q1CZ2/vzAQWd5/bx78oalLbMnEE+s=
+C:Q14oeWIezpb1zndj0q3TTz2DKSRkE=
 P:nginx-mod-http-fancyindex
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:11754
+S:11758
 I:31845
 T:Nginx third-party module http-fancyindex (version v0.5.2)
 U:https://github.com/aperezdc/ngx-fancyindex
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1PiAi77FA3a+564T3ELr1LWr5uxM=
+C:Q1xmCypdazDWUh51rPYUVenU4mKlk=
 P:nginx-mod-http-geoip
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:7021
+S:7019
 I:19968
 T:Nginx module http-geoip
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libGeoIP.so.1 so:libc.musl-x86_64.so.1
 
-C:Q1vmEnHysHXX3Rbdvaw89AS/mnvpI=
+C:Q19f/pg1jfYfl8mzozRzUuj1k5bqc=
 P:nginx-mod-http-geoip2
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:7206
+S:7205
 I:18577
 T:Nginx third-party module http-geoip2 (version 3.4)
 U:https://github.com/leev/ngx_http_geoip2_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libmaxminddb.so.0
 
-C:Q1sSI7kDvhefxivZEnfu2qoCILB4A=
+C:Q1WnRTFvw21ky2y69JNbSMomKzLbM=
 P:nginx-mod-http-headers-more
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:11020
+S:11013
 I:24126
 T:Nginx third-party module http-headers-more (version v0.38)
 U:https://github.com/openresty/headers-more-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1D6PR5ExxsLS7UcNwkO/RdRyIUFM=
+C:Q14mzfxs96JO3RHjJIZqyTO9SWO3A=
 P:nginx-mod-http-image-filter
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:9711
+S:9707
 I:23223
 T:Nginx module http-image-filter
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libgd.so.3
 
-C:Q1kDE3LNfeJvuzeKxXUYUMT+mri6A=
+C:Q1NCT2n7I/SICRzO3DQzin/sGjXiU=
 P:nginx-mod-http-js
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:332555
+S:332552
 I:880125
 T:Nginx module http-js
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libxml2.so.2
 
-C:Q1mSYbQeKziUHFGUh95ss7y2GIEuE=
+C:Q1et0o/X4LujmI+gJ2/OpfhsaGoJA=
 P:nginx-mod-http-keyval
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:10187
+S:10185
 I:26769
 T:Nginx third-party module http-keyval (version 0.3.0)
 U:https://github.com/kjdev/nginx-keyval
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libhiredis.so.1.1.0
 
-C:Q1FvIdIEU28dPnGaTlu/X+4pW4ULA=
+C:Q1zjvO5c6l7+LuucIq/sVPNYXuMrQ=
 P:nginx-mod-http-log-zmq
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:8640
+S:8641
 I:22738
 T:Nginx third-party module http-log-zmq (version v1.0.0)
 U:https://github.com/danifbento/nginx-log-zmq
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1uJGQ2iV7/tZrbhijpFQ238VYns8=
+C:Q1vannj/ffk7AeqXyGuodY8DCCCmg=
 P:nginx-mod-http-lua
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:154708
+S:154706
 I:356878
 T:Nginx third-party module http-lua (version v0.10.28)
 U:https://github.com/openresty/lua-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-devel-kit lua-resty-core so:libc.musl-x86_64.so.1 so:libluajit-5.1.so.2
 p:nginx-lua
 
-C:Q1QVPeNmQdsK4ysKAvsZS+ahCpXdc=
+C:Q1L05XJjLz4IRko37CroOG+knEG74=
 P:nginx-mod-http-lua-upstream
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:6117
+S:6120
 I:14247
 T:Nginx third-party module http-lua-upstream (version v0.07)
 U:https://github.com/openresty/lua-upstream-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-http-lua so:libc.musl-x86_64.so.1
 
-C:Q11Gg9bcG3+OEqOx8QTu6jVkOwUCQ=
+C:Q1HWjOAX/R9l1mWC71oEuekREioBc=
 P:nginx-mod-http-naxsi
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:124050
+S:124045
 I:543757
 T:Nginx third-party module http-naxsi (version 1.3)
 U:https://github.com/nbs-system/naxsi
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1bRIW82al/1Gqz6pzaph8ZekFJAw=
+C:Q1BTYVI3P1nvEermYKnevJapEKOEM=
 P:nginx-mod-http-nchan
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:248550
+S:248549
 I:600027
 T:Nginx third-party module http-nchan (version v1.3.7)
 U:https://github.com/slact/nchan
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1uFg4nTPfK/D34dgbshd9xZRoW8s=
+C:Q1Q9yB6xSUy6xxBdv64Rpxq+w5DZA=
 P:nginx-mod-http-perl
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:23544
+S:23537
 I:63554
 T:Nginx module http-perl
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libperl.so
 
-C:Q1jkdWMJKm9KFoEettAbguMkI5s7c=
+C:Q1HPeSa/xUu+/Xm/NUE7wUK09sWxE=
 P:nginx-mod-http-redis2
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:9472
+S:9474
 I:27377
 T:Nginx third-party module http-redis2 (version v0.15)
 U:https://github.com/openresty/redis2-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q15bkgQBr92W1v8HxC6er6V1qYy+s=
+C:Q1bKTefQcfJuux6K5kC9foOAs4VaU=
 P:nginx-mod-http-set-misc
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:11786
+S:11784
 I:37235
 T:Nginx third-party module http-set-misc (version v0.33)
 U:https://github.com/openresty/set-misc-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-devel-kit so:libc.musl-x86_64.so.1
 
-C:Q1b0QgfJ9VvzmBPnW/Sm65qh/8jNM=
+C:Q1Sgo+vhbn3mW/EnDyBsdqJiQFr6I=
 P:nginx-mod-http-shibboleth
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:6323
+S:6321
 I:14965
 T:Nginx third-party module http-shibboleth (version v2.0.2)
 U:https://github.com/nginx-shib/nginx-http-shibboleth
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1bQtYiRypMq1tfymituB84DUWYk4=
+C:Q1kSj7wi0rNCUWUj44dzAAdbZb6XY=
 P:nginx-mod-http-slowfs-cache
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:9022
+S:9020
 I:23361
 T:Nginx third-party module http-slowfs-cache (version 1.11)
 U:https://github.com/dvershinin/ngx_slowfs_cache
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1gDsrB3NzvQEPtyQpdi4/+aCBtlk=
+C:Q1WpDr3FzNnqSit4ZsI7Eoy5OTm5U=
 P:nginx-mod-http-untar
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
 S:6243
 I:14480
@@ -50632,62 +50632,62 @@ U:https://github.com/ajax16384/ngx_http_untar_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1q469njWiSvz2tKNGs6+eaIvKQiQ=
+C:Q1LWJj+Rx4hSM6AkUv0kZcbdkiQ6s=
 P:nginx-mod-http-upload
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:18999
+S:18998
 I:45281
 T:Nginx third-party module http-upload (version 2.3.0)
 U:https://github.com/fdintino/nginx-upload-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1w1Dh66fW1tJ7HBTps+qTh5Q3p5o=
+C:Q1tmJQv3qGmtr79SbPzZ425za5cIk=
 P:nginx-mod-http-upload-progress
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:10135
+S:10130
 I:27881
 T:Nginx third-party module http-upload-progress (version v0.9.3)
 U:https://github.com/masterzen/nginx-upload-progress-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1sNyK2mbNmruORzHS+pRkzKH0IeU=
+C:Q1MMNKH8ucqGFzsN0YUDybgjlM+0A=
 P:nginx-mod-http-upstream-fair
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:7621
+S:7623
 I:18472
 T:Nginx third-party module http-upstream-fair (version 0.1.3)
 U:https://github.com/itoffshore/nginx-upstream-fair
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1fJsR8MqPOszCQ2/P4NZiumP3dbg=
+C:Q1n1eY6ChTb/Vjsfvnw4nzoaImbpY=
 P:nginx-mod-http-upstream-jdomain
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
 S:6960
 I:18475
@@ -50696,159 +50696,159 @@ U:https://github.com/nicholaschiasson/ngx_upstream_jdomain
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1bw1ygcjwQqoXQm7aioaqeaA+E9A=
+C:Q18ej8LzaW3MzCvSkQB9Rw2Xojf3k=
 P:nginx-mod-http-vod
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:221325
+S:221321
 I:517814
 T:Nginx third-party module http-vod (version 1.33)
 U:https://dev.alpinelinux.org/archive/nginx-vod-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libxml2.so.2 so:libz.so.1
 
-C:Q1awkcTEMDsCrL9f8IkCqyZyb4ty0=
+C:Q1MIfFFECmyQ86sS1EbM+ILzrsj8k=
 P:nginx-mod-http-vts
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:65692
+S:65696
 I:164271
 T:Nginx third-party module http-vts (version v0.2.3)
 U:https://github.com/vozlt/nginx-module-vts
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1V5ABqJUIR5+c9Ae02C8ppwWBxpM=
+C:Q1+/l0L8XIglpBseh5+HpbhCM3FeM=
 P:nginx-mod-http-xslt-filter
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:8417
+S:8414
 I:23302
 T:Nginx module http-xslt-filter
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libexslt.so.0 so:libxml2.so.2 so:libxslt.so.1
 
-C:Q1iPhNRCgsVqpMwoAhZTY9FxAjRiw=
+C:Q1lvc+GpldGpEH5FYaJdaGJJbvD2A=
 P:nginx-mod-http-zip
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:12690
+S:12685
 I:26606
 T:Nginx third-party module http-zip (version 1.3.0)
 U:https://github.com/evanmiller/mod_zip
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1W5lwVRabc0Ah3ZR8/JnOad0o0K0=
+C:Q1suxnxYkC3ad1aswRmGZtVBOfhY8=
 P:nginx-mod-http-zstd
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:9893
+S:9887
 I:37388
 T:Nginx third-party module http-zstd (version 0.1.1)
 U:https://github.com/tokers/zstd-nginx-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1 so:libzstd.so.1
 
-C:Q1V/LSBkEnbbKZHRBa79choyU2FRo=
+C:Q1KA/h/lghLDlkbugGLph0u77wlvU=
 P:nginx-mod-mail
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:39249
+S:39250
 I:95946
 T:Nginx module mail
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1D6zrhongxSCGbDF+dCKiSlM9UDg=
+C:Q1ayahWg7IoQy3VMAbYCmGvY5HkgA=
 P:nginx-mod-rtmp
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:104476
+S:104475
 I:248050
 T:Nginx third-party module rtmp (version v1.2.2)
 U:https://github.com/arut/nginx-rtmp-module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 p:nginx-rtmp
 
-C:Q1eLH/EecaPpVbhdEwSfTI6OXuIcE=
+C:Q15E7sOHWBYZhXRCq7hhkZsrOjoFo=
 P:nginx-mod-stream
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:67560
+S:67561
 I:166520
 T:Nginx module stream
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libc.musl-x86_64.so.1
 
-C:Q1HFpDQr4qmtiRPFqY2iBZuBsBOss=
+C:Q17Adclj+21enrXGmEuddLKZOtwYU=
 P:nginx-mod-stream-geoip
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:6101
+S:6106
 I:19602
 T:Nginx module stream-geoip
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx so:libGeoIP.so.1 so:libc.musl-x86_64.so.1
 
-C:Q1m8Cw4lZtggReHBCdaJXvp0P6Rl4=
+C:Q1A0JU4HfoHFMB/iuDoZTI9uW2Wfg=
 P:nginx-mod-stream-geoip2
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
 S:6700
 I:14371
@@ -50857,74 +50857,74 @@ U:https://github.com/leev/ngx_http_geoip2_module
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-stream so:libc.musl-x86_64.so.1 so:libmaxminddb.so.0
 
-C:Q1GnP3mPvAyIiC1KyneNALxD6dhyg=
+C:Q1hYyEBRg/49Tkgcz5IUCrNK7b8Dk=
 P:nginx-mod-stream-js
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:326217
+S:326216
 I:866399
 T:Nginx module stream-js
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-stream so:libc.musl-x86_64.so.1 so:libxml2.so.2
 
-C:Q1yQr75pWfWxG/imvzvC8tcAraOeE=
+C:Q1cqSTqy40PeKJbYBuTEBjqRr7cQ4=
 P:nginx-mod-stream-keyval
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:10208
+S:10207
 I:26755
 T:Nginx third-party module stream-keyval (version 0.3.0)
 U:https://github.com/kjdev/nginx-keyval
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
 D:nginx nginx-mod-stream so:libc.musl-x86_64.so.1 so:libhiredis.so.1.1.0
 
-C:Q1HuAv6dgg3scGKzUMFFJdNvLoha4=
+C:Q1/K1WSDdFqmvbQBkMRanQkMfUrUc=
 P:nginx-openrc
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:2437
+S:2438
 I:1756
 T:HTTP and reverse proxy server (stable version) (OpenRC init scripts)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
-i:openrc nginx=1.26.3-r5
+i:openrc nginx=1.26.3-r6
 
-C:Q11BZV3buM/jipXa9O+Z3n0YMVZqA=
+C:Q16fb03NUVMdhDTyGJ1pyv9hsabXo=
 P:nginx-vim
-V:1.26.3-r5
+V:1.26.3-r6
 A:x86_64
-S:15097
+S:15099
 I:114020
 T:HTTP and reverse proxy server (stable version) (vim syntax)
 U:https://www.nginx.org/
 L:BSD-2-Clause
 o:nginx
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795624425
-c:7bee3cb890eecb2a238187599eb2c69088842cfb
+t:1796131422
+c:da102c0b7b84314660d4d22ca7df12ccdb7846c3
 k:100
-i:vim nginx=1.26.3-r5
+i:vim nginx=1.26.3-r6
 
 C:Q1JGeqVakT6iVgx+q98bmuhMBML9M=
 P:ngircd
@@ -69973,37 +69973,37 @@ c:bdeb5ac39445d803f7d97bb9b3cf9171d9a35f52
 D:py3-pytest python3~3.12
 i:py3-pytest-timeout=2.3.1-r1 pyc
 
-C:Q1chDWQLGqsrkNfl2duA9SwVco3GU=
+C:Q1iAZ/o2zV6tEfgjfkClJFxc1/S3c=
 P:py3-pyzfs
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:55319
+S:55302
 I:354163
 T:Advanced filesystem and volume manager (Python lib to interact with ZFS)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:python3 zfs python3~3.12
-p:py3.12:libzfs_core=2.2.11-r0
+p:py3.12:libzfs_core=2.2.12-r0
 
-C:Q1lbamABa86K1clQ+cVtYP1bb1p50=
+C:Q1npbgRcYpDy2jagkXx2OHwU9rRtY=
 P:py3-pyzfs-pyc
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:128517
+S:128510
 I:548556
 T:Precompiled Python bytecode for py3-pyzfs
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:python3~3.12
-i:py3-pyzfs=2.2.11-r0 pyc
+i:py3-pyzfs=2.2.12-r0 pyc
 
 C:Q17q1Bhb42DaY5rnduUEH6U5++0v0=
 P:py3-requests
@@ -78292,22 +78292,22 @@ t:1701958496
 c:9024026ee6838388f8b87e52a17495786ed85d4e
 i:docs sshpass=1.10-r0
 
-C:Q1B/iHSkKtMb9AgzUcjCNrGIFelhQ=
+C:Q1UBbSN7EMBKdyi/tVAnIqj9g1zIU=
 P:ssl_client
-V:1.37.0-r14
+V:1.37.0-r15
 A:x86_64
-S:4636
+S:4642
 I:14384
 T:External ssl_client for busybox wget
 U:https://busybox.net/
 L:GPL-2.0-only
 o:busybox
 m:Sören Tempel <soeren+alpine@soeren-tempel.net>
-t:1763903404
-c:284d827a2793963e6dcf88324bd1eb81adff579c
+t:1796118834
+c:d1223d17de732dfaa0df73a31ae56537ccc42f2d
 D:so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libssl.so.3
-p:cmd:ssl_client=1.37.0-r14
-i:busybox=1.37.0-r14 libssl3
+p:cmd:ssl_client=1.37.0-r15
+i:busybox=1.37.0-r15 libssl3
 
 C:Q1todnNjvdXf0vJcYzzxJOajHuacY=
 P:ssmtp
@@ -79005,291 +79005,291 @@ t:1733524516
 c:a1b82930ae48b5aeee126d7496e64bbbcf7a8c81
 i:docs syslinux=6.04_pre1-r16
 
-C:Q12Ml5I/b8mp0c5fCPKozOThaJReo=
+C:Q1LxaH+w6sWNok6AvChU6FtXuzTU0=
 P:syslog-ng
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:1006806
+S:1006845
 I:3002718
 T:Next generation logging daemon
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:/bin/sh so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libcurl.so.4 so:libgcc_s.so.1 so:libglib-2.0.so.0 so:libgmodule-2.0.so.0 so:libivykis.so.0 so:libjson-c.so.5 so:libpcre2-8.so.0 so:libssl.so.3 so:libstdc++.so.6
-p:so:libevtlog-4.8.so.0=0.0.0 so:libloggen_helper-4.8.so.0=0.0.0 so:libloggen_plugin-4.8.so.0=0.0.0 so:libsecret-storage.so.0=0.0.0 so:libsyslog-ng-4.8.so.0=0.0.0 cmd:dqtool=4.8.3-r1 cmd:loggen=4.8.3-r1 cmd:pdbtool=4.8.3-r1 cmd:persist-tool=4.8.3-r1 cmd:slogencrypt=4.8.3-r1 cmd:slogkey=4.8.3-r1 cmd:slogverify=4.8.3-r1 cmd:syslog-ng-ctl=4.8.3-r1 cmd:syslog-ng-debun=4.8.3-r1 cmd:syslog-ng-update-virtualenv=4.8.3-r1 cmd:syslog-ng=4.8.3-r1 cmd:update-patterndb=4.8.3-r1
+p:so:libevtlog-4.8.so.0=0.0.0 so:libloggen_helper-4.8.so.0=0.0.0 so:libloggen_plugin-4.8.so.0=0.0.0 so:libsecret-storage.so.0=0.0.0 so:libsyslog-ng-4.8.so.0=0.0.0 cmd:dqtool=4.8.3-r2 cmd:loggen=4.8.3-r2 cmd:pdbtool=4.8.3-r2 cmd:persist-tool=4.8.3-r2 cmd:slogencrypt=4.8.3-r2 cmd:slogkey=4.8.3-r2 cmd:slogverify=4.8.3-r2 cmd:syslog-ng-ctl=4.8.3-r2 cmd:syslog-ng-debun=4.8.3-r2 cmd:syslog-ng-update-virtualenv=4.8.3-r2 cmd:syslog-ng=4.8.3-r2 cmd:update-patterndb=4.8.3-r2
 
-C:Q16UZunn4DyvG4UCJJ6axr9LXuCKE=
+C:Q1wFToRdWMms8/Mych3sQJDQBAuQI=
 P:syslog-ng-add-contextual-data
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:18200
+S:18210
 I:51240
 T:Next generation logging daemon (add contextual data module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1CVB/DqqTCJJWvLbp+QU9GtS8HeM=
+C:Q1m1EpQMuRIi1chHi1QV6zF5eUqGE=
 P:syslog-ng-amqp
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:18927
+S:18934
 I:59904
 T:Next generation logging daemon (amqp module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libivykis.so.0 so:librabbitmq.so.4 so:libsyslog-ng-4.8.so.0
 
-C:Q1Sq//OkWazZHTuEy5+S3sUIXMe+A=
+C:Q1NVEikjzVGvPdKPeKReFpp6Re+pk=
 P:syslog-ng-dev
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:175434
+S:175445
 I:987318
 T:Next generation logging daemon (development files)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
-D:pc:glib-2.0 pkgconfig syslog-ng=4.8.3-r1
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
+D:pc:glib-2.0 pkgconfig syslog-ng=4.8.3-r2
 p:pc:syslog-ng-native-connector=0.1.0 pc:syslog-ng=4.8.3
 
-C:Q16FwjU0KtGQ/aX4h9HXzBUDgPLkA=
+C:Q17p2+s8/sXPMvfieuXvP2CD8dtjA=
 P:syslog-ng-doc
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:40940
+S:40939
 I:37994
 T:Next generation logging daemon (documentation)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
-i:docs syslog-ng=4.8.3-r1
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
+i:docs syslog-ng=4.8.3-r2
 
-C:Q1BrWUjPdpAdScC+WLsK7Rqzd600U=
+C:Q1MzLOvLofRXhbfZz3lBSMIfXlcPI=
 P:syslog-ng-examples
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:55620
+S:55630
 I:179728
 T:Next generation logging daemon (examples module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libevtlog-4.8.so.0 so:libgcc_s.so.1 so:libglib-2.0.so.0 so:libivykis.so.0 so:libstdc++.so.6 so:libsyslog-ng-4.8.so.0
 
-C:Q1UeBVKnztKbojMpBfud6iwGFeMJI=
+C:Q1hqUcwI3XiPOMVNIQrOFHF2oS8mY=
 P:syslog-ng-graphite
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:5040
+S:5046
 I:14152
 T:Next generation logging daemon (graphite module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1f0ccoCvJRFb2PissJ//0cGXMB5s=
+C:Q1VlG0WIowF/X07jmF2MtLfu6eB+o=
 P:syslog-ng-http
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:30933
+S:30966
 I:97312
 T:Next generation logging daemon (http module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libcurl.so.4 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libivykis.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1kKTJNClvv5RENhm9Z+PVGFy+Y9Q=
+C:Q1n0lNHAMRL7wzQhcloWpo6uu3aoo=
 P:syslog-ng-json
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:20512
+S:20518
 I:63936
 T:Next generation logging daemon (json module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libjson-c.so.5 so:libsyslog-ng-4.8.so.0
 
-C:Q1AfEX0a0X9ERjqTVyph6m9bXv5KU=
+C:Q1EmVHoLRixQk8uFrUFZOvlSplNLo=
 P:syslog-ng-map-value-pairs
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:10971
+S:10970
 I:38792
 T:Next generation logging daemon (map value pairs module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q12qsB80+3S+B0VZfuBm7DQgoz+Uo=
+C:Q1fcNg4oewKmm8ymJp2v8y/zQY9pQ=
 P:syslog-ng-openrc
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:2044
+S:2045
 I:1041
 T:Next generation logging daemon (OpenRC init scripts)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
-i:openrc syslog-ng=4.8.3-r1
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
+i:openrc syslog-ng=4.8.3-r2
 
-C:Q1uwIA5N9+0EvWeUbUdwwOIuY+PYE=
+C:Q1zjyRV+VG2auDEAHSuaXB22QAxWA=
 P:syslog-ng-python
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:119805
+S:119790
 I:379577
 T:Next generation logging daemon (python module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libpython3.12.so.1.0 so:libsyslog-ng-4.8.so.0
 
-C:Q14eqVgwVHBKMWoae5LbkXjQ4+kcM=
+C:Q1Y2KV5nCS1tyV2lUbicmyHsgaJpQ=
 P:syslog-ng-redis
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:15590
+S:15594
 I:51208
 T:Next generation logging daemon (redis module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libhiredis.so.1.1.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1zlaYePQwvD6sXtcpLK/Qnu5I94E=
+C:Q1/rG0GzORnMmbFynbn5WKhguNH40=
 P:syslog-ng-scl
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:40228
+S:40227
 I:163253
 T:Next generation logging daemon (configuration library)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
-D:syslog-ng=4.8.3-r1
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
+D:syslog-ng=4.8.3-r2
 
-C:Q1PO7ZhvK2v4jtNoY3fDoq8Xg47Tw=
+C:Q1I2mFPzCg9QUUG7D3A9KYrhLmcLY=
 P:syslog-ng-sql
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:21997
+S:22182
 I:64160
 T:Next generation logging daemon (sql module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libdbi.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1VkRyaXG1E59+Gb+rfM0hMSABuOo=
+C:Q1hdO8BDuWF06j603EMfumRxi5/40=
 P:syslog-ng-stardate
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:4441
+S:4446
 I:14160
 T:Next generation logging daemon (stardate module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1NK6hTt7E/Cz/9GXyX9DH5kL+lHI=
+C:Q10wWKP4fG2w8wvBCLMOLW4cgFecU=
 P:syslog-ng-stomp
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:17715
+S:17726
 I:51272
 T:Next generation logging daemon (stomp module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1mHAhFYfc3oMzFiQKVVkrGRad690=
+C:Q1rM/TNk1bqblO26tJlTFDT2EOxEI=
 P:syslog-ng-tags-parser
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:9886
+S:9891
 I:38792
 T:Next generation logging daemon (tags parser module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
-C:Q1+M/qEUeSPXlaWyZ4Ps0820AnV8Y=
+C:Q14KxTWP5r/dObmp1QyFbJPicc1F4=
 P:syslog-ng-xml
-V:4.8.3-r1
+V:4.8.3-r2
 A:x86_64
-S:13319
+S:13321
 I:38968
 T:Next generation logging daemon (xml module)
 U:https://www.syslog-ng.com/products/open-source-log-management/
 L:GPL-2.0-or-later
 o:syslog-ng
 m:Celeste <cielesti@protonmail.com>
-t:1748379483
-c:a67941e5368b8f680e11339b8c19690a13c5999b
+t:1796059467
+c:eafb5a71eb1db86f564a7614c4f998626dd51fc5
 D:so:libc.musl-x86_64.so.1 so:libevtlog-4.8.so.0 so:libglib-2.0.so.0 so:libsyslog-ng-4.8.so.0
 
 C:Q13s5jljjgqbnfEXswye4LfrQp9GY=
@@ -83955,173 +83955,173 @@ c:33283848034c9885d984c8e8697c645c57324938
 D:libxcb-dev util-macros pkgconfig xcb-util=0.4.1-r3
 p:pc:xcb-atom=0.4.1 pc:xcb-aux=0.4.1 pc:xcb-event=0.4.1 pc:xcb-util=0.4.1
 
-C:Q1TU5OqS3/epahoCC4owH12bcyatQ=
+C:Q1q9un7JINTDVcgIMmNEcg7rtumjw=
 P:xen
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:4639266
+S:4639408
 I:22890623
 T:Xen hypervisor
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
 D:bash iproute2 logrotate python3~3.12 so:libc.musl-x86_64.so.1 so:libcap-ng.so.0 so:libcurl.so.4 so:libglib-2.0.so.0 so:libncursesw.so.6 so:libxencall.so.1 so:libxenctrl.so.4.19 so:libxendevicemodel.so.1 so:libxenevtchn.so.1 so:libxenforeignmemory.so.1 so:libxenfsimage.so.4.19 so:libxengnttab.so.1 so:libxenguest.so.4.19 so:libxenhypfs.so.1 so:libxenlight.so.4.19 so:libxenstat.so.4.19 so:libxenstore.so.4 so:libxentoollog.so.1 so:libxenvchan.so.4.19 so:libxlutil.so.4.19 so:libyajl.so.2
-p:cmd:flask-get-bool=4.19.6-r5 cmd:flask-getenforce=4.19.6-r5 cmd:flask-label-pci=4.19.6-r5 cmd:flask-loadpolicy=4.19.6-r5 cmd:flask-set-bool=4.19.6-r5 cmd:flask-setenforce=4.19.6-r5 cmd:gdbsx=4.19.6-r5 cmd:vchan-socket-proxy=4.19.6-r5 cmd:xen-access=4.19.6-r5 cmd:xen-cpuid=4.19.6-r5 cmd:xen-detect=4.19.6-r5 cmd:xen-diag=4.19.6-r5 cmd:xen-hptool=4.19.6-r5 cmd:xen-hvmcrash=4.19.6-r5 cmd:xen-hvmctx=4.19.6-r5 cmd:xen-kdd=4.19.6-r5 cmd:xen-livepatch=4.19.6-r5 cmd:xen-lowmemd=4.19.6-r5 cmd:xen-mceinj=4.19.6-r5 cmd:xen-memshare=4.19.6-r5 cmd:xen-mfndump=4.19.6-r5 cmd:xen-ucode=4.19.6-r5 cmd:xen-vmtrace=4.19.6-r5 cmd:xenalyze=4.19.6-r5 cmd:xenbaked=4.19.6-r5 cmd:xenconsoled=4.19.6-r5 cmd:xencov=4.19.6-r5 cmd:xencov_split=4.19.6-r5 cmd:xenhypfs=4.19.6-r5 cmd:xenlockprof=4.19.6-r5 cmd:xenmon=4.19.6-r5 cmd:xenperf=4.19.6-r5 cmd:xenpm=4.19.6-r5 cmd:xenpmd=4.19.6-r5 cmd:xenstore-chmod=4.19.6-r5 cmd:xenstore-control=4.19.6-r5 cmd:xenstore-exists=4.19.6-r5 cmd:xenstore-list=4.19.6-r5 cmd:xenstore-ls=4.19.6-r5 cmd:xenstore-read=4.19.6-r5 cmd:xenstore-rm=4.19.6-r5 cmd:xenstore-watch=4.19.6-r5 cmd:xenstore-write=4.19.6-r5 cmd:xenstore=4.19.6-r5 cmd:xenstored=4.19.6-r5 cmd:xentop=4.19.6-r5 cmd:xentrace=4.19.6-r5 cmd:xentrace_setmask=4.19.6-r5 cmd:xentrace_setsize=4.19.6-r5 cmd:xenwatchdogd=4.19.6-r5 cmd:xl=4.19.6-r5 py3.12:grub=4.19.6-r5 py3.12:xen=4.19.6-r5
+p:cmd:flask-get-bool=4.19.6-r6 cmd:flask-getenforce=4.19.6-r6 cmd:flask-label-pci=4.19.6-r6 cmd:flask-loadpolicy=4.19.6-r6 cmd:flask-set-bool=4.19.6-r6 cmd:flask-setenforce=4.19.6-r6 cmd:gdbsx=4.19.6-r6 cmd:vchan-socket-proxy=4.19.6-r6 cmd:xen-access=4.19.6-r6 cmd:xen-cpuid=4.19.6-r6 cmd:xen-detect=4.19.6-r6 cmd:xen-diag=4.19.6-r6 cmd:xen-hptool=4.19.6-r6 cmd:xen-hvmcrash=4.19.6-r6 cmd:xen-hvmctx=4.19.6-r6 cmd:xen-kdd=4.19.6-r6 cmd:xen-livepatch=4.19.6-r6 cmd:xen-lowmemd=4.19.6-r6 cmd:xen-mceinj=4.19.6-r6 cmd:xen-memshare=4.19.6-r6 cmd:xen-mfndump=4.19.6-r6 cmd:xen-ucode=4.19.6-r6 cmd:xen-vmtrace=4.19.6-r6 cmd:xenalyze=4.19.6-r6 cmd:xenbaked=4.19.6-r6 cmd:xenconsoled=4.19.6-r6 cmd:xencov=4.19.6-r6 cmd:xencov_split=4.19.6-r6 cmd:xenhypfs=4.19.6-r6 cmd:xenlockprof=4.19.6-r6 cmd:xenmon=4.19.6-r6 cmd:xenperf=4.19.6-r6 cmd:xenpm=4.19.6-r6 cmd:xenpmd=4.19.6-r6 cmd:xenstore-chmod=4.19.6-r6 cmd:xenstore-control=4.19.6-r6 cmd:xenstore-exists=4.19.6-r6 cmd:xenstore-list=4.19.6-r6 cmd:xenstore-ls=4.19.6-r6 cmd:xenstore-read=4.19.6-r6 cmd:xenstore-rm=4.19.6-r6 cmd:xenstore-watch=4.19.6-r6 cmd:xenstore-write=4.19.6-r6 cmd:xenstore=4.19.6-r6 cmd:xenstored=4.19.6-r6 cmd:xentop=4.19.6-r6 cmd:xentrace=4.19.6-r6 cmd:xentrace_setmask=4.19.6-r6 cmd:xentrace_setsize=4.19.6-r6 cmd:xenwatchdogd=4.19.6-r6 cmd:xl=4.19.6-r6 py3.12:grub=4.19.6-r6 py3.12:xen=4.19.6-r6
 
-C:Q12SkQAMXRmwUcn5yFLBUmmRHSrgk=
+C:Q1HWnXhuDf3uXxoelFbFTqOuinjXI=
 P:xen-bash-completion
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:1843
+S:1846
 I:393
 T:Bash completions for xen
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
-i:xen=4.19.6-r5 bash-completion
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
+i:xen=4.19.6-r6 bash-completion
 
-C:Q1OPJGhiQAXseCpkH+gIXF6hox2EY=
+C:Q1fu6M1vasVU9toTd+rzZ/npimJCk=
 P:xen-bridge
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:1536
+S:1537
 I:63
 T:Bridge interface for XEN with dhcp
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
 D:dnsmasq
 
-C:Q12PMQCQvrIU5drpXFsRw2BimBONY=
+C:Q1PKIlEc6OofCD/cH1zELDTcdCkTY=
 P:xen-bridge-openrc
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:1750
+S:1752
 I:231
 T:Bridge interface for XEN with dhcp (OpenRC init scripts)
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
-i:openrc xen-bridge=4.19.6-r5
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
+i:openrc xen-bridge=4.19.6-r6
 
-C:Q1xjjRgF4hRsgmsohJDlw0hVD6Py0=
+C:Q12fpF/ugeot00t13smS5HKrFBtKE=
 P:xen-dev
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:1185805
+S:1185831
 I:4440898
 T:Xen hypervisor (development files)
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
-D:argp-standalone attr-dev bison curl-dev dev86 e2fsprogs-dev flex gnutls-dev libaio-dev libcap-ng-dev libnl3-dev linux-headers lzo-dev ncurses-dev openssl-dev>3 pciutils-dev perl perl-dev py3-setuptools python3-dev spice-dev texinfo util-linux-dev xz-dev yajl-dev zlib-dev zstd-dev pkgconfig xen-libs=4.19.6-r5
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
+D:argp-standalone attr-dev bison curl-dev dev86 e2fsprogs-dev flex gnutls-dev libaio-dev libcap-ng-dev libnl3-dev linux-headers lzo-dev ncurses-dev openssl-dev>3 pciutils-dev perl perl-dev py3-setuptools python3-dev spice-dev texinfo util-linux-dev xz-dev yajl-dev zlib-dev zstd-dev pkgconfig xen-libs=4.19.6-r6
 p:pc:xencall=1.3 pc:xencontrol=4.19.0 pc:xendevicemodel=1.4 pc:xenevtchn=1.2 pc:xenforeignmemory=1.4 pc:xengnttab=1.2 pc:xenguest=4.19.0 pc:xenhypfs=1.0 pc:xenlight=4.19.0 pc:xenstat=4.19.0 pc:xenstore=4.0 pc:xentoolcore=1.0 pc:xentoollog=1.0 pc:xenvchan=4.19.0 pc:xlutil=4.19.0
 
-C:Q1kP+7z5qqikumUCtw4vnJFrDNN/A=
+C:Q1eEGBodYyPCvneTdwZJu6NJbmerw=
 P:xen-doc
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:983541
-I:3942198
+S:983552
+I:3942304
 T:Xen hypervisor (documentation)
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
-i:docs xen=4.19.6-r5
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
+i:docs xen=4.19.6-r6
 
-C:Q13xi9um4p5N1EHGQUJ6L813B2Umw=
+C:Q1vP0G79jfh1OXH2iQk0w/T3B/Pcg=
 P:xen-hypervisor
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:13531886
-I:30000409
+S:13531903
+I:30000805
 T:Xen hypervisor
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
 
-C:Q1XnF8mzOcr5imVDAGwpzkF9StaRw=
+C:Q1bHqeRC/dLOeYejwDvyi/NvE/BwM=
 P:xen-libs
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:692304
+S:692326
 I:1826216
 T:Libraries for Xen tools
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
 D:so:libbz2.so.1 so:libc.musl-x86_64.so.1 so:libext2fs.so.2 so:liblzma.so.5 so:liblzo2.so.2 so:libnl-3.so.200 so:libnl-route-3.so.200 so:libuuid.so.1 so:libyajl.so.2 so:libz.so.1 so:libzstd.so.1
 p:so:libxencall.so.1=1.3 so:libxenctrl.so.4.19=4.19.0 so:libxendevicemodel.so.1=1.4 so:libxenevtchn.so.1=1.2 so:libxenforeignmemory.so.1=1.4 so:libxenfsimage.so.4.19=4.19.0 so:libxengnttab.so.1=1.2 so:libxenguest.so.4.19=4.19.0 so:libxenhypfs.so.1=1.0 so:libxenlight.so.4.19=4.19.0 so:libxenstat.so.4.19=4.19.0 so:libxenstore.so.4=4.0 so:libxentoolcore.so.1=1.0 so:libxentoollog.so.1=1.0 so:libxenvchan.so.4.19=4.19.0 so:libxlutil.so.4.19=4.19.0
 
-C:Q1YSgGiK/Sdvg43UYUAaxw8gYy2ms=
+C:Q15aqcsPe0VHP5DJ2ZMYMY1iIcxJg=
 P:xen-pyc
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:29651
+S:29646
 I:73326
 T:Precompiled Python bytecode for xen
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
 D:bash iproute2 logrotate python3~3.12
-i:xen=4.19.6-r5 pyc
+i:xen=4.19.6-r6 pyc
 
-C:Q1xzW1uUhf3R6lZUVEyR5SHXgu5C8=
+C:Q1uo52NBGjF3fiOkALFevGykEME5E=
 P:xen-qemu
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:23787317
+S:23787416
 I:258450368
 T:QEMU for XEN
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
 D:bash iproute2 logrotate seabios-bin so:libaio.so.1 so:libbz2.so.1 so:libc.musl-x86_64.so.1 so:libcap-ng.so.0 so:libcurl.so.4 so:libgcc_s.so.1 so:libgio-2.0.so.0 so:libglib-2.0.so.0 so:libgmodule-2.0.so.0 so:libgnutls.so.30 so:libgobject-2.0.so.0 so:libjpeg.so.8 so:liblzo2.so.2 so:libncursesw.so.6 so:libpixman-1.so.0 so:libsasl2.so.3 so:libspice-server.so.1 so:libxenctrl.so.4.19 so:libxendevicemodel.so.1 so:libxenevtchn.so.1 so:libxenforeignmemory.so.1 so:libxengnttab.so.1 so:libxenstore.so.4 so:libxentoolcore.so.1 so:libz.so.1 so:libzstd.so.1
 
-C:Q1mBu+Ap4DUM1u8hoslMXwb2+dYDs=
+C:Q1ee17sHsihsXJg8Prjm1tgt4mQZI=
 P:xen-qemu-openrc
-V:4.19.6-r5
+V:4.19.6-r6
 A:x86_64
-S:2002
+S:2003
 I:759
 T:QEMU for XEN (OpenRC init scripts)
 U:https://www.xenproject.org/
 L:GPL-2.0-only
 o:xen
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795741686
-c:173f7b92869e5f21a5f80cbbae8d453b73e5fd17
-i:openrc xen-qemu=4.19.6-r5
+t:1796347017
+c:3305a2da79832242ba91d550a8b0829293a0d61f
+i:openrc xen-qemu=4.19.6-r6
 
 C:Q1+Qjl81gqMQmkIdFXS1c9Hsu5QWU=
 P:xfsprogs
@@ -84652,21 +84652,21 @@ t:1711411161
 c:9066659fc140312ce844504fc8311d5eff5a2423
 i:docs xtables-addons=3.26-r0
 
-C:Q1c3Fus9jP5gh52HKx6t6bbhLoN20=
+C:Q15nRiA5XqERAc4h3D12gV8IEbpiQ=
 P:xtables-addons-lts
-V:6.12.119-r0
+V:6.12.120-r0
 A:x86_64
-S:4726839
-I:4764312
+S:4729014
+I:4766166
 T:Iptables extensions kernel modules
 U:https://inai.de/projects/xtables-addons/
 L:GPL-2.0-or-later
 o:xtables-addons-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:64f8f23a622fc0c46c42687dd132c8ab8e4c1304
-D:linux-lts=6.12.119-r0
-i:linux-lts=6.12.119-r0 xtables-addons
+t:1796112704
+c:66b0f2abe8fd96cf40dfa74ea68e5081e50cd913
+D:linux-lts=6.12.120-r0
+i:linux-lts=6.12.120-r0 xtables-addons
 
 C:Q1+yx0b1KbxByPusiBmqZnkKofL2Y=
 P:xtrans
@@ -84747,82 +84747,82 @@ t:1690804334
 c:7c4c974879799dc7b151855390e42e18e0be2e08
 i:docs xxhash=0.8.2-r2
 
-C:Q1j/LlBob6VwAzoMHmfaUjXhCcQCA=
+C:Q1o8O86F2C7Bo1LF8zHKz7wPQ4sO4=
 P:xz
-V:5.8.4-r0
+V:5.8.5-r0
 A:x86_64
-S:64535
-I:166417
+S:64568
+I:166506
 T:Library and CLI tools for XZ and LZMA compressed files
 U:https://tukaani.org/xz/
 L:GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
 o:xz
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1788989312
-c:703710896c49375655df7c22d0a523aa02544f2c
+t:1796456756
+c:72d3c0c786a88a31a62cecf20379a47242a4dbf3
 D:so:libc.musl-x86_64.so.1 so:liblzma.so.5
-p:cmd:lzcat=5.8.4-r0 cmd:lzcmp=5.8.4-r0 cmd:lzdiff=5.8.4-r0 cmd:lzegrep=5.8.4-r0 cmd:lzfgrep=5.8.4-r0 cmd:lzgrep=5.8.4-r0 cmd:lzless=5.8.4-r0 cmd:lzma=5.8.4-r0 cmd:lzmadec=5.8.4-r0 cmd:lzmainfo=5.8.4-r0 cmd:lzmore=5.8.4-r0 cmd:unlzma=5.8.4-r0 cmd:unxz=5.8.4-r0 cmd:xz=5.8.4-r0 cmd:xzcat=5.8.4-r0 cmd:xzcmp=5.8.4-r0 cmd:xzdec=5.8.4-r0 cmd:xzdiff=5.8.4-r0 cmd:xzegrep=5.8.4-r0 cmd:xzfgrep=5.8.4-r0 cmd:xzgrep=5.8.4-r0 cmd:xzless=5.8.4-r0 cmd:xzmore=5.8.4-r0
+p:cmd:lzcat=5.8.5-r0 cmd:lzcmp=5.8.5-r0 cmd:lzdiff=5.8.5-r0 cmd:lzegrep=5.8.5-r0 cmd:lzfgrep=5.8.5-r0 cmd:lzgrep=5.8.5-r0 cmd:lzless=5.8.5-r0 cmd:lzma=5.8.5-r0 cmd:lzmadec=5.8.5-r0 cmd:lzmainfo=5.8.5-r0 cmd:lzmore=5.8.5-r0 cmd:unlzma=5.8.5-r0 cmd:unxz=5.8.5-r0 cmd:xz=5.8.5-r0 cmd:xzcat=5.8.5-r0 cmd:xzcmp=5.8.5-r0 cmd:xzdec=5.8.5-r0 cmd:xzdiff=5.8.5-r0 cmd:xzegrep=5.8.5-r0 cmd:xzfgrep=5.8.5-r0 cmd:xzgrep=5.8.5-r0 cmd:xzless=5.8.5-r0 cmd:xzmore=5.8.5-r0
 
-C:Q1gCloceI/okOUE8gfVTCQmURT40o=
+C:Q1TaTla53FHf9KXLvoSm4v5aPbnTE=
 P:xz-dev
-V:5.8.4-r0
+V:5.8.5-r0
 A:x86_64
-S:56136
-I:229955
+S:56579
+I:231487
 T:Library and CLI tools for XZ and LZMA compressed files (development files)
 U:https://tukaani.org/xz/
 L:GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
 o:xz
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1788989312
-c:703710896c49375655df7c22d0a523aa02544f2c
-D:xz=5.8.4-r0 pkgconfig xz-libs=5.8.4-r0
-p:pc:liblzma=5.8.4
+t:1796456756
+c:72d3c0c786a88a31a62cecf20379a47242a4dbf3
+D:xz=5.8.5-r0 pkgconfig xz-libs=5.8.5-r0
+p:pc:liblzma=5.8.5
 
-C:Q1t8JpOBU+Acbgtko77Ywl1NOXW20=
+C:Q1ye5lPI8udTO8cAl4mNcS2fFe9+0=
 P:xz-doc
-V:5.8.4-r0
+V:5.8.5-r0
 A:x86_64
-S:32484
+S:32478
 I:29195
 T:Library and CLI tools for XZ and LZMA compressed files (documentation)
 U:https://tukaani.org/xz/
 L:GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
 o:xz
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1788989312
-c:703710896c49375655df7c22d0a523aa02544f2c
-i:docs xz=5.8.4-r0
+t:1796456756
+c:72d3c0c786a88a31a62cecf20379a47242a4dbf3
+i:docs xz=5.8.5-r0
 
-C:Q1njRMHlmJy1dN2V+LZbj8/p4+9Wg=
+C:Q1MuHJCkIKkw4ePJ5qR/NRAsn8Bn4=
 P:xz-libs
-V:5.8.4-r0
+V:5.8.5-r0
 A:x86_64
-S:118236
-I:231288
+S:120125
+I:235384
 T:Library and CLI tools for XZ and LZMA compressed files (libraries)
 U:https://tukaani.org/xz/
 L:GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
 o:xz
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1788989312
-c:703710896c49375655df7c22d0a523aa02544f2c
+t:1796456756
+c:72d3c0c786a88a31a62cecf20379a47242a4dbf3
 D:so:libc.musl-x86_64.so.1
-p:so:liblzma.so.5=5.8.4
+p:so:liblzma.so.5=5.8.5
 
-C:Q1SncidIGRyy8rv05lPXF2uOXVV8M=
+C:Q1N/L4f898FPIzNgGQer5xy+6ch/g=
 P:xz-static
-V:5.8.4-r0
+V:5.8.5-r0
 A:x86_64
-S:146327
-I:434020
+S:148488
+I:441126
 T:Library and CLI tools for XZ and LZMA compressed files (static library)
 U:https://tukaani.org/xz/
 L:GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
 o:xz
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1788989312
-c:703710896c49375655df7c22d0a523aa02544f2c
+t:1796456756
+c:72d3c0c786a88a31a62cecf20379a47242a4dbf3
 
 C:Q13u67nybe6UomjHeUscmZm6jPfSw=
 P:yajl
@@ -85071,164 +85071,164 @@ c:f87ef4d699c4aab6b2d2b8b67d86e6006a18be07
 D:libzmq=4.3.5-r2 pc:libsodium pkgconfig
 p:pc:libzmq=4.3.5
 
-C:Q1Zvc2Gn4QK680gc03n7ZciirAqrU=
+C:Q1UnWO/hpnX+NFJDkufwil85B0gk0=
 P:zfs
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:398638
-I:1212441
+S:403924
+I:1247099
 T:Advanced filesystem and volume manager
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:so:libblkid.so.1 so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libintl.so.8 so:libnvpair.so.3 so:libuuid.so.1 so:libuutil.so.3 so:libzfs.so.4 so:libzfs_core.so.3 so:libzpool.so.5
-p:spl=2.2.11-r0 cmd:fsck.zfs=2.2.11-r0 cmd:mount.zfs=2.2.11-r0 cmd:raidz_test=2.2.11-r0 cmd:zdb=2.2.11-r0 cmd:zed=2.2.11-r0 cmd:zfs=2.2.11-r0 cmd:zfs_ids_to_path=2.2.11-r0 cmd:zgenhostid=2.2.11-r0 cmd:zhack=2.2.11-r0 cmd:zinject=2.2.11-r0 cmd:zpool=2.2.11-r0 cmd:zstream=2.2.11-r0 cmd:zstreamdump=2.2.11-r0 cmd:ztest=2.2.11-r0 cmd:zvol_wait=2.2.11-r0
+p:spl=2.2.12-r0 cmd:fsck.zfs=2.2.12-r0 cmd:mount.zfs=2.2.12-r0 cmd:raidz_test=2.2.12-r0 cmd:zdb=2.2.12-r0 cmd:zed=2.2.12-r0 cmd:zfs=2.2.12-r0 cmd:zfs_ids_to_path=2.2.12-r0 cmd:zgenhostid=2.2.12-r0 cmd:zhack=2.2.12-r0 cmd:zinject=2.2.12-r0 cmd:zpool=2.2.12-r0 cmd:zstream=2.2.12-r0 cmd:zstreamdump=2.2.12-r0 cmd:ztest=2.2.12-r0 cmd:zvol_wait=2.2.12-r0
 
-C:Q1odNmEgzvil3wNuhDLQeZLmceNaw=
+C:Q1oBjp+85/03sXsSth21hamZqQ+rA=
 P:zfs-bash-completion
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:5165
+S:5159
 I:30300
 T:Bash completions for zfs
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
-i:zfs=2.2.11-r0 bash-completion
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
+i:zfs=2.2.12-r0 bash-completion
 
-C:Q15I2/+q7lpsMEiojfvS9oJ9rTjbY=
+C:Q1vf/ykzBkOTMWYV3qaH3atpUyMO8=
 P:zfs-dev
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:462026
+S:462000
 I:2919479
 T:Advanced filesystem and volume manager (development files)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
-D:attr-dev e2fsprogs-dev glib-dev libtirpc-dev openssl-dev>3 pc:blkid pc:libcrypto pc:libtirpc pc:uuid pc:zlib pkgconfig zfs-libs=2.2.11-r0
-p:pc:libzfs=2.2.11 pc:libzfs_core=2.2.11 pc:libzfsbootenv=2.2.11
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
+D:attr-dev e2fsprogs-dev glib-dev libtirpc-dev openssl-dev>3 pc:blkid pc:libcrypto pc:libtirpc pc:uuid pc:zlib pkgconfig zfs-libs=2.2.12-r0
+p:pc:libzfs=2.2.12 pc:libzfs_core=2.2.12 pc:libzfsbootenv=2.2.12
 
-C:Q1olZpMVl+6oSh2gvG6LrVyyaIcjY=
+C:Q1qWysHVOTgndX6DPRHixd2iQyLFI=
 P:zfs-doc
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:278156
+S:278157
 I:287932
 T:Advanced filesystem and volume manager (documentation)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
-i:docs zfs=2.2.11-r0
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
+i:docs zfs=2.2.12-r0
 
-C:Q1ESbmZq6NTcbkcyWLsvpSiWNs5HY=
+C:Q1UQRZSmQnsmnpOgld6ubVvCVrKIw=
 P:zfs-dracut
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:9671
+S:9679
 I:23280
 T:Advanced filesystem and volume manager (dracut)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
-i:zfs=2.2.11-r0 dracut-modules
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
+i:zfs=2.2.12-r0 dracut-modules
 
-C:Q1gdM6iZckpHJZiALzsTJaY04IxAk=
+C:Q1Ch/85YGZQkludSX4aWBrS3xQZ0M=
 P:zfs-libs
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:1552358
+S:1552618
 I:4195688
 T:Advanced filesystem and volume manager (libraries)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:so:libblkid.so.1 so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libintl.so.8 so:libtirpc.so.3 so:libuuid.so.1 so:libz.so.1
 p:so:libnvpair.so.3=3.0.0 so:libuutil.so.3=3.0.0 so:libzfs.so.4=4.1.0 so:libzfs_core.so.3=3.0.0 so:libzfsbootenv.so.1=1.0.0 so:libzpool.so.5=5.0.0
 
-C:Q1+5Wgl+RbHt7yf0MF+a11gzNjVUk=
+C:Q1EDSlNPUoTvhGy0pUjQyLOA/gic0=
 P:zfs-lts
-V:6.12.119-r0
+V:6.12.120-r1
 A:x86_64
-S:31147858
-I:31548826
+S:31161144
+I:31560644
 T:ZFS Linux kernel modules
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:fc4ad31ecd78adbc098005d8f4fd1f6f06aab0eb
-D:linux-lts=6.12.119-r0
-p:spl-vanilla=6.12.119-r0
-i:zfs linux-lts=6.12.119-r0
+t:1796373224
+c:1ad1527d5136d15eefc14b99b7fe8520e1797e60
+D:linux-lts=6.12.120-r0
+p:spl-vanilla=6.12.120-r1
+i:zfs linux-lts=6.12.120-r0
 
-C:Q1wWU0P5R5vXxfx+sMvg8dylOUh5w=
+C:Q1C/ZqaZW4j3hRovzBTPfFcM7hvUU=
 P:zfs-lts-dev
-V:6.12.119-r0
+V:6.12.120-r1
 A:x86_64
-S:487970
-I:3225909
+S:488077
+I:3226304
 T:ZFS Linux kernel modules (development files)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:fc4ad31ecd78adbc098005d8f4fd1f6f06aab0eb
-D:glib-dev e2fsprogs-dev util-linux-dev libtirpc-dev linux-lts-dev=6.12.119-r0
+t:1796373224
+c:1ad1527d5136d15eefc14b99b7fe8520e1797e60
+D:glib-dev e2fsprogs-dev util-linux-dev libtirpc-dev linux-lts-dev=6.12.120-r0
 
-C:Q1SOt5vAuYb4g/rBAQuhEVbhQx/eg=
+C:Q1+HwV5+1I/o4jTAvJTeGdUVw4YIw=
 P:zfs-openrc
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:8719
+S:8717
 I:23678
 T:Advanced filesystem and volume manager (OpenRC init scripts)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
-i:openrc zfs=2.2.11-r0
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
+i:openrc zfs=2.2.12-r0
 
-C:Q1YXkI/9VnfxE8QelZzAWAul889vs=
+C:Q1yct0aN31MFlGXrXKkdE72SsEjAo=
 P:zfs-scripts
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:28795978
-I:33786331
+S:28799064
+I:33793377
 T:Advanced filesystem and volume manager (scripts)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:so:libc.musl-x86_64.so.1 so:libintl.so.8 so:libnvpair.so.3 so:libz.so.1 so:libzfs.so.4 so:libzfs_core.so.3 so:libzpool.so.5
 
-C:Q1vA5acSoWvlBo9Hb9hvqr3hiiNqQ=
+C:Q1ClWuQ6nytQ5vfRc5Zj8cfbshXQ8=
 P:zfs-udev
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
 S:11485
 I:36836
@@ -85237,41 +85237,41 @@ U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:so:libc.musl-x86_64.so.1
 
-C:Q10MVopcNUBlDg5VWy331uZu8y0mM=
+C:Q1CfKH5kOouJGXPJWRgd3dGKEpV8Y=
 P:zfs-utils-py
-V:2.2.11-r0
+V:2.2.12-r0
 A:x86_64
-S:25294
+S:25292
 I:100118
 T:Advanced filesystem and volume manager (python utils)
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1787653538
-c:665e866a6e9f603bef368f822c3a9a78fd807a3d
+t:1796373224
+c:450a313aa736b3efc4a852d97403a8c85e45a14f
 D:python3
-p:cmd:arc_summary=2.2.11-r0 cmd:arcstat=2.2.11-r0 cmd:dbufstat=2.2.11-r0 cmd:zilstat=2.2.11-r0
+p:cmd:arc_summary=2.2.12-r0 cmd:arcstat=2.2.12-r0 cmd:dbufstat=2.2.12-r0 cmd:zilstat=2.2.12-r0
 
-C:Q1IeK12xOq2mjpRPczRbio5AjNM/M=
+C:Q1TR6GEmKeWJFVz4+CjXHFY9EvDrE=
 P:zfs-virt
-V:6.12.119-r0
+V:6.12.120-r1
 A:x86_64
-S:30711492
-I:31102971
+S:30724447
+I:31113546
 T:ZFS Linux kernel modules for virt
 U:https://openzfs.org
 L:CDDL-1.0
 o:zfs-lts
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1795501048
-c:fc4ad31ecd78adbc098005d8f4fd1f6f06aab0eb
-D:linux-virt=6.12.119-r0
-i:zfs linux-virt=6.12.119-r0
+t:1796373224
+c:1ad1527d5136d15eefc14b99b7fe8520e1797e60
+D:linux-virt=6.12.120-r0
+i:zfs linux-virt=6.12.120-r0
 
 C:Q18LDiAk9TJ1zEvmhwLxZIgOsrITs=
 P:zfs-zsh-completion

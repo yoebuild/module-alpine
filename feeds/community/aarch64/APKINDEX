@@ -87034,21 +87034,21 @@ c:154ef628b64267a3a64c748f0026c15b45ab56c4
 D:so:libc.musl-aarch64.so.1
 p:cmd:joker=1.4.0-r5
 
-C:Q1NlLay8b38ekmtVK7q7hj+HIlh4E=
+C:Q1PRUcI+XCWVmALtKIC7j57M1+evk=
 P:jool-modules-lts
-V:6.12.119-r0
+V:6.12.120-r0
 A:aarch64
-S:8088233
-I:8172444
+S:8093159
+I:8178757
 T:SIIT and NAT64 for Linux (kernel modules for linux-lts)
 U:https://nicmx.github.io/Jool/
 L:GPL-2.0-or-later
 o:jool-modules-lts
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1795501048
-c:b96e80a5911cce51f0e7991055313f715378b90b
-D:linux-lts=6.12.119-r0
-i:linux-lts=6.12.119-r0 jool-tools
+t:1796112866
+c:143278416e607fbfabb97f157395e6b59ad4fe76
+D:linux-lts=6.12.120-r0
+i:linux-lts=6.12.120-r0 jool-tools
 
 C:Q1r7ZHN+/5oIk2qxPyRun9E/nyabk=
 P:jool-modules-rpi
@@ -256874,20 +256874,20 @@ t:1726270425
 c:a0917a02212a5a8b8d361fa8c24fe491c9f08aa7
 i:docs rtpengine=12.2.1.4-r0
 
-C:Q17nNu6t18tL43puC1hoa2lC7mdrM=
+C:Q1TwxKcU45aH9w+6OVq1COgUDQkSc=
 P:rtpengine-lts
-V:6.12.119-r0
+V:6.12.120-r0
 A:aarch64
-S:460526
-I:1673712
+S:460655
+I:1674112
 T:Kernel module for rtpengine
 U:https://github.com/sipwise/rtpengine
 L:GPL-3.0-only
 o:rtpengine-lts
 m:Leonardo Arena <rnalrd@alpinelinux.org>
-t:1795501048
-c:bdde8be265bcc3f846fa2e9600d5de48a26550c3
-i:rtpengine linux-lts=6.12.119-r0
+t:1796112876
+c:01d0269f5f3db6f314d17537c28d8116926b5413
+i:rtpengine linux-lts=6.12.120-r0
 
 C:Q1h+TMWZcxH+AhtzxWWbV4LWR1vi4=
 P:rtpengine-openrc
@@ -256920,21 +256920,21 @@ c:a0917a02212a5a8b8d361fa8c24fe491c9f08aa7
 D:rtpengine so:libavcodec.so.60 so:libavfilter.so.9 so:libavformat.so.60 so:libavutil.so.58 so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libcurl.so.4 so:libglib-2.0.so.0 so:libmariadb.so.3 so:libopus.so.0 so:libssl.so.3 so:libswresample.so.4
 p:cmd:rtpengine-recording=12.2.1.4-r0
 
-C:Q18KGKtrtRgj8+H7sf+ywAEOLe5mc=
+C:Q1DMjkI8ZGDSJdOkYmV/Fn47J9rdA=
 P:rtpengine-virt
-V:6.12.119-r0
+V:6.12.120-r0
 A:aarch64
-S:388967
-I:1361104
+S:389073
+I:1361528
 T:virt kernel modules for rtpengine
 U:https://github.com/sipwise/rtpengine
 L:GPL-3.0-only
 o:rtpengine-lts
 m:Leonardo Arena <rnalrd@alpinelinux.org>
-t:1795501048
-c:bdde8be265bcc3f846fa2e9600d5de48a26550c3
-D:linux-virt=6.12.119-r0
-i:rtpengine linux-virt=6.12.119-r0
+t:1796112876
+c:01d0269f5f3db6f314d17537c28d8116926b5413
+D:linux-virt=6.12.120-r0
+i:rtpengine linux-virt=6.12.120-r0
 
 C:Q1qdQZ3LXAqrhEPNlx5bZwyUUmUE0=
 P:rtrlib
@@ -281595,51 +281595,51 @@ t:1701486185
 c:7e7a685467b3ef6bf1215d0580aef9edde209076
 i:docs toppler=1.1.6-r2
 
-C:Q1m/5+e1Fp+pjl1n+maJpgsUEBjjI=
+C:Q1VrOz8G+A+WFpFldUUJhQh2rceKg=
 P:tor
-V:0.4.9.17-r0
+V:0.4.9.18-r0
 A:aarch64
-S:6611418
-I:30826624
+S:6681620
+I:31329020
 T:Anonymous network connectivity
 U:https://www.torproject.org/
 L:BSD-3-Clause AND GPL-3.0-only
 o:tor
 m:omni <omni+alpine@hack.org>
-t:1794603972
-c:4da2ca182d6d9c6bcaa7cb5a7e3347788180ede9
+t:1796247786
+c:cfcd27a9df3b74a886929ad0a8a2a44a11b63db9
 D:/bin/sh so:libc.musl-aarch64.so.1 so:libcap.so.2 so:libcrypto.so.3 so:libevent-2.1.so.7 so:liblzma.so.5 so:libseccomp.so.2 so:libssl.so.3 so:libz.so.1 so:libzstd.so.1
-p:cmd:tor-gencert=0.4.9.17-r0 cmd:tor-print-ed-signing-cert=0.4.9.17-r0 cmd:tor-resolve=0.4.9.17-r0 cmd:tor=0.4.9.17-r0 cmd:torify=0.4.9.17-r0
+p:cmd:tor-gencert=0.4.9.18-r0 cmd:tor-print-ed-signing-cert=0.4.9.18-r0 cmd:tor-resolve=0.4.9.18-r0 cmd:tor=0.4.9.18-r0 cmd:torify=0.4.9.18-r0
 
-C:Q1+E3MUMyFn46sGpE7/r/ZFc8OFpc=
+C:Q1IjBHDAmyJ17+6iS9lmjnFeXO2fs=
 P:tor-doc
-V:0.4.9.17-r0
+V:0.4.9.18-r0
 A:aarch64
-S:65165
-I:62898
+S:65366
+I:63090
 T:Anonymous network connectivity (documentation)
 U:https://www.torproject.org/
 L:BSD-3-Clause AND GPL-3.0-only
 o:tor
 m:omni <omni+alpine@hack.org>
-t:1794603972
-c:4da2ca182d6d9c6bcaa7cb5a7e3347788180ede9
-i:docs tor=0.4.9.17-r0
+t:1796247786
+c:cfcd27a9df3b74a886929ad0a8a2a44a11b63db9
+i:docs tor=0.4.9.18-r0
 
-C:Q1J6duH6gpcL53hIAt/jwdorYZecI=
+C:Q1OW8CK07R/qc+aOFiTMLRoIW/SqU=
 P:tor-openrc
-V:0.4.9.17-r0
+V:0.4.9.18-r0
 A:aarch64
-S:2898
+S:2907
 I:2742
 T:Anonymous network connectivity (OpenRC init scripts)
 U:https://www.torproject.org/
 L:BSD-3-Clause AND GPL-3.0-only
 o:tor
 m:omni <omni+alpine@hack.org>
-t:1794603972
-c:4da2ca182d6d9c6bcaa7cb5a7e3347788180ede9
-i:openrc tor=0.4.9.17-r0
+t:1796247786
+c:cfcd27a9df3b74a886929ad0a8a2a44a11b63db9
+i:openrc tor=0.4.9.18-r0
 
 C:Q1VjM5IvmIUECQ0I9Mf+7hzYW13T0=
 P:torsocks
