@@ -4025,97 +4025,97 @@ t:1720102284
 c:2d1f9f414de2521837a7a9c7068217b76e3452ca
 D:apk-tools
 
-C:Q1SoTlW/yrFi9HDIwOgX5IozN6v7I=
+C:Q1wAwPe1JvXrvNY1fLDjyVuGoHz9Q=
 P:apk-tools
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:125485
+S:125996
 I:269592
 T:Alpine Package Keeper - package manager for alpine
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libssl.so.3 so:libz.so.1
-p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.13-r0
+p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.14-r0
 
-C:Q1NwFCQykuE8QGK+0RSgZMCn0YxaM=
+C:Q1sl5IRCAJcbasqXZMDQwYK5zs9tQ=
 P:apk-tools-dbg
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:370387
-I:829176
+S:371841
+I:832760
 T:Alpine Package Keeper - package manager for alpine (debug symbols)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
 D:musl>=1.2.3_git20230424 ca-certificates-bundle
 
-C:Q1MBuhLTjuTdHEb4WIG6bpajA5tfM=
+C:Q14ZoNLyKajK/6RsApxrUQQitJ8mc=
 P:apk-tools-dev
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:336764
-I:1025276
+S:338582
+I:1031325
 T:Alpine Package Keeper - package manager for alpine (development files)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-D:apk-tools=2.14.13-r0 pc:openssl pc:zlib pkgconfig
-p:pc:apk=2.14.13
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+D:apk-tools=2.14.14-r0 pc:openssl pc:zlib pkgconfig
+p:pc:apk=2.14.14
 
-C:Q1HigpnzorksrgkpFdar6g7fNPj/o=
+C:Q1hmvdW5Ep9F6ZiZgyPO15rVpUvTM=
 P:apk-tools-doc
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:24526
-I:21068
+S:24518
+I:21056
 T:Alpine Package Keeper - package manager for alpine (documentation)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-i:docs apk-tools=2.14.13-r0
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+i:docs apk-tools=2.14.14-r0
 
-C:Q136VOBBJB49hxxo7QW2Uf6ODWfVQ=
+C:Q1yLTOkvXJDPorTqsCwreKlb/BXEs=
 P:apk-tools-static
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:2301387
+S:2302084
 I:4419872
 T:Alpine Package Keeper - static binary
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-p:cmd:apk.static=2.14.13-r0
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+p:cmd:apk.static=2.14.14-r0
 
-C:Q1uyeIp5+x3GlMWwNDzGko4Xsvxf4=
+C:Q1WbvsFOkG60IlAM/kTArmkutgX8k=
 P:apk-tools-zsh-completion
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:5352
+S:5355
 I:11681
 T:Zsh completions for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-i:apk-tools=2.14.13-r0 zsh
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+i:apk-tools=2.14.14-r0 zsh
 
 C:Q13bYzbDGJwHMQ9DI/eXfOZVd0XR0=
 P:apkbuild-cpan
@@ -42430,19 +42430,19 @@ t:1725865883
 c:4d20c56bcf59a8707457a6a74f6adb88a367fc8e
 i:lua5.3 lua-alt-getopt=0.8.0-r1
 
-C:Q1E7fL3q2GgW6GwGHmwhV+c01fxfY=
+C:Q1/s3bp8qPUsPassOjfSnYu98zeEI=
 P:lua5.3-apk
-V:2.14.13-r0
+V:2.14.14-r0
 A:aarch64
-S:6022
+S:6033
 I:67528
 T:Lua module for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libapk.so.2.14.0 so:libc.musl-aarch64.so.1
 
 C:Q122tj13JSvKtFAgXn8i7ndtayaIY=
@@ -66433,35 +66433,36 @@ c:6fe8118a04c6005e28cd93b7eece8c69bbd8bb83
 D:so:libc.musl-aarch64.so.1 so:libpostfix-global.so so:libpostfix-util.so
 p:cmd:fsstone=3.9.16-r0 cmd:qmqp-sink=3.9.16-r0 cmd:qmqp-source=3.9.16-r0 cmd:smtp-sink=3.9.16-r0 cmd:smtp-source=3.9.16-r0
 
-C:Q1sPs+FarvygOas47kGmxIjd/eES0=
+C:Q1CLrenEc5X/CEGzh27wk3Ia0+2U0=
 P:postgresql-common
-V:1.2-r1
+V:1.2-r2
 A:aarch64
-S:4548
-I:4577
+S:4612
+I:4609
 T:Common files for PostgreSQL
 U:https://www.postgresql.org/
 L:MIT
 o:postgresql-common
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1712015312
-c:eac02ac6ffc154b8013147963cadbeb1e2822e83
+t:1797186873
+c:e8ba29e006d12c47767a2ba6d528561de185970d
 D:/bin/sh
-p:cmd:pg_versions=1.2-r1
+p:cmd:pg_versions=1.2-r2
 
-C:Q13gLJvgGY+CzNfn07d/3uzO2pJoc=
+C:Q1UPjEqG46iGUDJaflb8daBC/ArEA=
 P:postgresql-common-openrc
-V:1.2-r1
+V:1.2-r2
 A:aarch64
-S:5977
-I:12223
+S:6807
+I:13677
 T:OpenRC init scripts for PostgreSQL
 U:https://www.postgresql.org/
 L:MIT
 o:postgresql-common
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1712015312
-c:eac02ac6ffc154b8013147963cadbeb1e2822e83
+t:1797186873
+c:e8ba29e006d12c47767a2ba6d528561de185970d
+D:/bin/sh
 
 C:Q1CE4M81QozUC8pNX+eZgp//MBp58=
 P:postgresql-zsh-completion

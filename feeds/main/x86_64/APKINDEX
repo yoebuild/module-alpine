@@ -3995,97 +3995,97 @@ t:1720102284
 c:2d1f9f414de2521837a7a9c7068217b76e3452ca
 D:apk-tools
 
-C:Q13UN4HDEdMcnaiBq2PMDKUAYdlgM=
+C:Q14k5ixhmvFmh8iXByIk6EiOQ1lmg=
 P:apk-tools
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:122100
+S:122604
 I:253640
 T:Alpine Package Keeper - package manager for alpine
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libssl.so.3 so:libz.so.1
-p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.13-r0
+p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.14-r0
 
-C:Q1+0vbjjhQTgNCOgqef7ExFtDrklM=
+C:Q1CRwxC2wPKQImm87BmxyP+/1Nr0U=
 P:apk-tools-dbg
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:370088
-I:806040
+S:371684
+I:809528
 T:Alpine Package Keeper - package manager for alpine (debug symbols)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
 D:musl>=1.2.3_git20230424 ca-certificates-bundle
 
-C:Q1C/VUQAD0azRkB9gjxn7d7pEFAOw=
+C:Q1D2EW+oImZ6+dz0CvrW2KxPsJjbw=
 P:apk-tools-dev
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:342281
-I:789540
+S:344322
+I:793773
 T:Alpine Package Keeper - package manager for alpine (development files)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-D:apk-tools=2.14.13-r0 pc:openssl pc:zlib pkgconfig
-p:pc:apk=2.14.13
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+D:apk-tools=2.14.14-r0 pc:openssl pc:zlib pkgconfig
+p:pc:apk=2.14.14
 
-C:Q1V+OCPAlTCjG+7mZPUQphsKbqMsA=
+C:Q1FkAV8miOqNkRZ0MHZTCOj5vfq68=
 P:apk-tools-doc
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:24538
-I:21068
+S:24530
+I:21056
 T:Alpine Package Keeper - package manager for alpine (documentation)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-i:docs apk-tools=2.14.13-r0
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+i:docs apk-tools=2.14.14-r0
 
-C:Q1LuumkHV4Ng2Wo8bIwNZZd7KgvuM=
+C:Q1mDYingvafolWWG0ngCyrZG5BgNE=
 P:apk-tools-static
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:1966777
-I:4763744
+S:1967730
+I:4767840
 T:Alpine Package Keeper - static binary
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-p:cmd:apk.static=2.14.13-r0
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+p:cmd:apk.static=2.14.14-r0
 
-C:Q1Yvpp7x4Tz2jfnk6BuxOq0MiehZE=
+C:Q1g0vk4ptnpzzj8nxxMu9cUa3TivM=
 P:apk-tools-zsh-completion
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:5366
+S:5365
 I:11681
 T:Zsh completions for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
-i:apk-tools=2.14.13-r0 zsh
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
+i:apk-tools=2.14.14-r0 zsh
 
 C:Q1LfTe/+dNNKAnWtX2wBaqmntPqvE=
 P:apkbuild-cpan
@@ -42461,19 +42461,19 @@ t:1725865883
 c:4d20c56bcf59a8707457a6a74f6adb88a367fc8e
 i:lua5.3 lua-alt-getopt=0.8.0-r1
 
-C:Q1BcbneUyXdBii1rU9fPb7bTnShZI=
+C:Q1lsvIoH5rMd0s5xUvdP2idVVIriI=
 P:lua5.3-apk
-V:2.14.13-r0
+V:2.14.14-r0
 A:x86_64
-S:5531
+S:5537
 I:18344
 T:Lua module for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1793790520
-c:359c1bd4ec4812088e00fcd2490b45787efa81a5
+t:1796984674
+c:c635cdced846f4adf5c414ff5a991d19153783eb
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libapk.so.2.14.0 so:libc.musl-x86_64.so.1
 
 C:Q1ra9r3lDr6UesexJ2Pcc2vdLKM70=
