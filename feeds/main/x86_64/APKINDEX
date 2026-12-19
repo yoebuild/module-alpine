@@ -66430,35 +66430,36 @@ c:6fe8118a04c6005e28cd93b7eece8c69bbd8bb83
 D:so:libc.musl-x86_64.so.1 so:libpostfix-global.so so:libpostfix-util.so
 p:cmd:fsstone=3.9.16-r0 cmd:qmqp-sink=3.9.16-r0 cmd:qmqp-source=3.9.16-r0 cmd:smtp-sink=3.9.16-r0 cmd:smtp-source=3.9.16-r0
 
-C:Q1KGmIhFGRTNdLJFBOe2yBwxqerKU=
+C:Q1lD71+HFDg38n2PftNJ9uOgpW28I=
 P:postgresql-common
-V:1.2-r1
+V:1.2-r2
 A:x86_64
-S:4570
-I:4577
+S:4629
+I:4609
 T:Common files for PostgreSQL
 U:https://www.postgresql.org/
 L:MIT
 o:postgresql-common
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1712015312
-c:eac02ac6ffc154b8013147963cadbeb1e2822e83
+t:1797186873
+c:e8ba29e006d12c47767a2ba6d528561de185970d
 D:/bin/sh
-p:cmd:pg_versions=1.2-r1
+p:cmd:pg_versions=1.2-r2
 
-C:Q1ls+2vAEz4+TeAnuP0y0CKRgEJwE=
+C:Q17rlcX9lZ1EK1nmKiH7zu/ZaUKDQ=
 P:postgresql-common-openrc
-V:1.2-r1
+V:1.2-r2
 A:x86_64
-S:6001
-I:12223
+S:6832
+I:13677
 T:OpenRC init scripts for PostgreSQL
 U:https://www.postgresql.org/
 L:MIT
 o:postgresql-common
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1712015312
-c:eac02ac6ffc154b8013147963cadbeb1e2822e83
+t:1797186873
+c:e8ba29e006d12c47767a2ba6d528561de185970d
+D:/bin/sh
 
 C:Q1pAxi9ZId9kWGdMe/nOEzaPb/fFQ=
 P:postgresql-zsh-completion
