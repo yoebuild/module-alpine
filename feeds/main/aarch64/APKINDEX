@@ -21801,51 +21801,51 @@ t:1788121044
 c:bbf676b4e14ca8d8cb5614d16b2f7302d0016732
 i:docs gzip=1.13-r1
 
-C:Q12cNcbJzvjcBjI9kuBizeGEJtUGA=
+C:Q1v96bhdKQZfOs1j3Ypx67+JYNcSE=
 P:haproxy
-V:3.0.31-r0
+V:3.0.33-r0
 A:aarch64
-S:1673732
-I:3946022
+S:1680778
+I:3946278
 T:A TCP/HTTP reverse proxy for high availability environments
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1795038160
-c:615288143b8dfc19af206679c6c268506f4d3507
+t:1797581498
+c:43467cea11dbafc4a3a6f82bed2335592f0134f4
 D:/bin/sh so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:liblua-5.4.so.0 so:libpcre2-8.so.0 so:libssl.so.3 so:libz.so.1
-p:cmd:haproxy=3.0.31-r0
+p:cmd:haproxy=3.0.33-r0
 
-C:Q1bUDKGiPx34zJW///0VqFz79QM4U=
+C:Q17zjLVx8MzwJmT+loKAaf/CSxmgY=
 P:haproxy-doc
-V:3.0.31-r0
+V:3.0.33-r0
 A:aarch64
-S:558123
-I:2072201
+S:559148
+I:2075462
 T:A TCP/HTTP reverse proxy for high availability environments (documentation)
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1795038160
-c:615288143b8dfc19af206679c6c268506f4d3507
-i:docs haproxy=3.0.31-r0
+t:1797581498
+c:43467cea11dbafc4a3a6f82bed2335592f0134f4
+i:docs haproxy=3.0.33-r0
 
-C:Q14sRK6lEfoRQ7cSGErtOBzSu3G/E=
+C:Q1f0ATsMAVY2veymT3ionrCClJ7UY=
 P:haproxy-openrc
-V:3.0.31-r0
+V:3.0.33-r0
 A:aarch64
-S:2154
+S:2157
 I:1192
 T:A TCP/HTTP reverse proxy for high availability environments (OpenRC init scripts)
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1795038160
-c:615288143b8dfc19af206679c6c268506f4d3507
-i:openrc haproxy=3.0.31-r0
+t:1797581498
+c:43467cea11dbafc4a3a6f82bed2335592f0134f4
+i:openrc haproxy=3.0.33-r0
 
 C:Q1P844QOa+wIGjau7cdRzj2OgF150=
 P:harfbuzz
