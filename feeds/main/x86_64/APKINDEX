@@ -3995,97 +3995,97 @@ t:1720102284
 c:2d1f9f414de2521837a7a9c7068217b76e3452ca
 D:apk-tools
 
-C:Q14k5ixhmvFmh8iXByIk6EiOQ1lmg=
+C:Q1gLc3W2VS2JN1Qf9ZtbRm4iZtq9o=
 P:apk-tools
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:122604
+S:122634
 I:253640
 T:Alpine Package Keeper - package manager for alpine
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libssl.so.3 so:libz.so.1
-p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.14-r0
+p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.15-r0
 
-C:Q1CRwxC2wPKQImm87BmxyP+/1Nr0U=
+C:Q1jEqQg0UwzXAwg9cE70BWTVqm70I=
 P:apk-tools-dbg
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:371684
-I:809528
+S:371649
+I:809488
 T:Alpine Package Keeper - package manager for alpine (debug symbols)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
 D:musl>=1.2.3_git20230424 ca-certificates-bundle
 
-C:Q1D2EW+oImZ6+dz0CvrW2KxPsJjbw=
+C:Q12rT63u+AHt/1zYivMBuaeF50qRo=
 P:apk-tools-dev
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:344322
-I:793773
+S:344330
+I:793765
 T:Alpine Package Keeper - package manager for alpine (development files)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-D:apk-tools=2.14.14-r0 pc:openssl pc:zlib pkgconfig
-p:pc:apk=2.14.14
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+D:apk-tools=2.14.15-r0 pc:openssl pc:zlib pkgconfig
+p:pc:apk=2.14.15
 
-C:Q1FkAV8miOqNkRZ0MHZTCOj5vfq68=
+C:Q1d+JnMN/14Oo8yYM3wVtllmwBGnY=
 P:apk-tools-doc
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:24530
-I:21056
+S:24521
+I:21058
 T:Alpine Package Keeper - package manager for alpine (documentation)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-i:docs apk-tools=2.14.14-r0
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+i:docs apk-tools=2.14.15-r0
 
-C:Q1mDYingvafolWWG0ngCyrZG5BgNE=
+C:Q1gNq35uWwaSJwsw8p7a3R2EulnC0=
 P:apk-tools-static
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:1967730
+S:1967733
 I:4767840
 T:Alpine Package Keeper - static binary
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-p:cmd:apk.static=2.14.14-r0
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+p:cmd:apk.static=2.14.15-r0
 
-C:Q1g0vk4ptnpzzj8nxxMu9cUa3TivM=
+C:Q1Fn+xuezgJ5IfbOsiA+8pLsylYZs=
 P:apk-tools-zsh-completion
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:5365
+S:5370
 I:11681
 T:Zsh completions for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-i:apk-tools=2.14.14-r0 zsh
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+i:apk-tools=2.14.15-r0 zsh
 
 C:Q1LfTe/+dNNKAnWtX2wBaqmntPqvE=
 P:apkbuild-cpan
@@ -21803,51 +21803,51 @@ t:1788121044
 c:bbf676b4e14ca8d8cb5614d16b2f7302d0016732
 i:docs gzip=1.13-r1
 
-C:Q1qxKX701fEbECECoH6rhplJ/OoSk=
+C:Q18+govIk7g+CZl1DZSzVNmnYPAa4=
 P:haproxy
-V:3.0.31-r0
+V:3.0.33-r0
 A:x86_64
-S:1681801
-I:3934398
+S:1690552
+I:3951038
 T:A TCP/HTTP reverse proxy for high availability environments
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1795038160
-c:615288143b8dfc19af206679c6c268506f4d3507
+t:1797581498
+c:43467cea11dbafc4a3a6f82bed2335592f0134f4
 D:/bin/sh so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:liblua-5.4.so.0 so:libpcre2-8.so.0 so:libssl.so.3 so:libz.so.1
-p:cmd:haproxy=3.0.31-r0
+p:cmd:haproxy=3.0.33-r0
 
-C:Q1v+Ia0oAeXnDBbYozIah0dWZ6hwc=
+C:Q12hRE2WOu+ShJBPvYYSN+T5CY/uM=
 P:haproxy-doc
-V:3.0.31-r0
+V:3.0.33-r0
 A:x86_64
-S:558151
-I:2072201
+S:559172
+I:2075462
 T:A TCP/HTTP reverse proxy for high availability environments (documentation)
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1795038160
-c:615288143b8dfc19af206679c6c268506f4d3507
-i:docs haproxy=3.0.31-r0
+t:1797581498
+c:43467cea11dbafc4a3a6f82bed2335592f0134f4
+i:docs haproxy=3.0.33-r0
 
-C:Q1ol8r9WxB+L1FRLj63sl6MP1dfRE=
+C:Q1BVDANtQHymD1wMroH5HI1yGf9XI=
 P:haproxy-openrc
-V:3.0.31-r0
+V:3.0.33-r0
 A:x86_64
-S:2175
+S:2180
 I:1192
 T:A TCP/HTTP reverse proxy for high availability environments (OpenRC init scripts)
 U:https://www.haproxy.org/
 L:GPL-2.0-or-later WITH OpenSSL-Exception
 o:haproxy
 m:Milan P. Stanić <mps@arvanta.net>
-t:1795038160
-c:615288143b8dfc19af206679c6c268506f4d3507
-i:openrc haproxy=3.0.31-r0
+t:1797581498
+c:43467cea11dbafc4a3a6f82bed2335592f0134f4
+i:openrc haproxy=3.0.33-r0
 
 C:Q1B5r56cYta+eHXAWsB2vAobw5R8o=
 P:harfbuzz
@@ -42461,19 +42461,19 @@ t:1725865883
 c:4d20c56bcf59a8707457a6a74f6adb88a367fc8e
 i:lua5.3 lua-alt-getopt=0.8.0-r1
 
-C:Q1lsvIoH5rMd0s5xUvdP2idVVIriI=
+C:Q1zLCVUe4+HcEIoI/iIC/YvElADsA=
 P:lua5.3-apk
-V:2.14.14-r0
+V:2.14.15-r0
 A:x86_64
-S:5537
+S:5544
 I:18344
 T:Lua module for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libapk.so.2.14.0 so:libc.musl-x86_64.so.1
 
 C:Q1ra9r3lDr6UesexJ2Pcc2vdLKM70=

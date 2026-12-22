@@ -4025,86 +4025,86 @@ t:1720102284
 c:2d1f9f414de2521837a7a9c7068217b76e3452ca
 D:apk-tools
 
-C:Q1wAwPe1JvXrvNY1fLDjyVuGoHz9Q=
+C:Q1DSMfU85dIol2CPG0+7v1y9vF91g=
 P:apk-tools
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
-S:125996
+S:125977
 I:269592
 T:Alpine Package Keeper - package manager for alpine
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libssl.so.3 so:libz.so.1
-p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.14-r0
+p:so:libapk.so.2.14.0=2.14.0 cmd:apk=2.14.15-r0
 
-C:Q1sl5IRCAJcbasqXZMDQwYK5zs9tQ=
+C:Q1P5u05XbPzaQbu+Nwr39iq4kxqzw=
 P:apk-tools-dbg
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
-S:371841
-I:832760
+S:371850
+I:832736
 T:Alpine Package Keeper - package manager for alpine (debug symbols)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
 D:musl>=1.2.3_git20230424 ca-certificates-bundle
 
-C:Q14ZoNLyKajK/6RsApxrUQQitJ8mc=
+C:Q14xkFbpdLeMe7S2V0mp/JR4rXJLk=
 P:apk-tools-dev
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
-S:338582
-I:1031325
+S:338601
+I:1031317
 T:Alpine Package Keeper - package manager for alpine (development files)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-D:apk-tools=2.14.14-r0 pc:openssl pc:zlib pkgconfig
-p:pc:apk=2.14.14
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+D:apk-tools=2.14.15-r0 pc:openssl pc:zlib pkgconfig
+p:pc:apk=2.14.15
 
-C:Q1hmvdW5Ep9F6ZiZgyPO15rVpUvTM=
+C:Q1PjncCZuSobWtMKuCVWv5bCh9VWg=
 P:apk-tools-doc
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
-S:24518
-I:21056
+S:24505
+I:21058
 T:Alpine Package Keeper - package manager for alpine (documentation)
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-i:docs apk-tools=2.14.14-r0
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+i:docs apk-tools=2.14.15-r0
 
-C:Q1yLTOkvXJDPorTqsCwreKlb/BXEs=
+C:Q1EWWbTUEO06E7QacZHwUNz7CmYmU=
 P:apk-tools-static
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
-S:2302084
+S:2302140
 I:4419872
 T:Alpine Package Keeper - static binary
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-p:cmd:apk.static=2.14.14-r0
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+p:cmd:apk.static=2.14.15-r0
 
-C:Q1WbvsFOkG60IlAM/kTArmkutgX8k=
+C:Q1swnavExv7PTVl4m6haUWgB08Ucw=
 P:apk-tools-zsh-completion
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
 S:5355
 I:11681
@@ -4113,9 +4113,9 @@ U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
-i:apk-tools=2.14.14-r0 zsh
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
+i:apk-tools=2.14.15-r0 zsh
 
 C:Q13bYzbDGJwHMQ9DI/eXfOZVd0XR0=
 P:apkbuild-cpan
@@ -42430,19 +42430,19 @@ t:1725865883
 c:4d20c56bcf59a8707457a6a74f6adb88a367fc8e
 i:lua5.3 lua-alt-getopt=0.8.0-r1
 
-C:Q1/s3bp8qPUsPassOjfSnYu98zeEI=
+C:Q19N5R/WDCX2XUzYXik7jI6Xlo5HE=
 P:lua5.3-apk
-V:2.14.14-r0
+V:2.14.15-r0
 A:aarch64
-S:6033
+S:6028
 I:67528
 T:Lua module for apk-tools
 U:https://gitlab.alpinelinux.org/alpine/apk-tools
 L:GPL-2.0-only
 o:apk-tools
 m:Natanael Copa <ncopa@alpinelinux.org>
-t:1796984674
-c:c635cdced846f4adf5c414ff5a991d19153783eb
+t:1797925474
+c:d3be505e4c8442a2b52fd91194deaf777e362f64
 D:musl>=1.2.3_git20230424 ca-certificates-bundle so:libapk.so.2.14.0 so:libc.musl-aarch64.so.1
 
 C:Q122tj13JSvKtFAgXn8i7ndtayaIY=
