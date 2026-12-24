@@ -16,7 +16,7 @@ module_info(
 # See docs/module-alpine.md "Maintainer playbook" for the full workflow.
 
 _ALPINE_MIRROR = "https://dl-cdn.alpinelinux.org/alpine"
-_ALPINE_RELEASE = "v3.21"
+_ALPINE_RELEASE = "v3.25"
 _ALPINE_KEYS = [
     # Alpine signs each arch's APKINDEX with a separate key — list both
     # so update-feeds accepts whichever the upstream mirror serves.

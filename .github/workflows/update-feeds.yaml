@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         # One entry per supported Alpine release branch.
-        branch: ["3.21"]
+        branch: ["3.25"]
     steps:
       - name: Checkout ${{ matrix.branch }}
         uses: actions/checkout@v4

@@ -22,7 +22,7 @@
 # bump every alpine_pkg unit's version + sha256 to the new release, and
 # rebuild the toolchain container so its baked apk-tools keyring matches.
 
-_ALPINE_RELEASE = "v3.21"
+_ALPINE_RELEASE = "v3.25"
 _ALPINE_MIRROR  = "https://dl-cdn.alpinelinux.org/alpine"
 
 # Map yoe canonical arches → Alpine arch tokens used in repo URLs.

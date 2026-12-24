@@ -18,7 +18,7 @@
 # module's MODULE.star in the same commit, then rebuild the container so
 # its baked apk-tools keyring matches.
 
-FROM alpine:3.21
+FROM alpine:3.25
 
 # Common packages (all architectures)
 RUN apk add --no-cache \

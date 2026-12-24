@@ -8,7 +8,7 @@ set of Alpine-based images, and a small hand-curated layer of service-enable
 companion units.
 
 The Alpine release pinned in `MODULE.star` and `classes/alpine_pkg.star`
-(`v3.21` at the time of writing) MUST match the `FROM alpine:<release>` line in
+(`v3.25` at the time of writing) MUST match the `FROM alpine:<release>` line in
 `@module-core`'s `toolchain-musl` Dockerfile — packages from this module are
 ABI- and key-coupled to the toolchain libc. See "Bumping the Alpine release".
 
@@ -44,7 +44,7 @@ the checked-in APKINDEX text — not thousands of per-package `.star` files.
 alpine_feed(
     name    = "main",                                # synthetic module: alpine.main
     url     = "https://dl-cdn.alpinelinux.org/alpine",
-    branch  = "v3.21",                               # Alpine release tag
+    branch  = "v3.25",                               # Alpine release tag
     section = "main",                                # repo section
     index   = "feeds/main",                          # dir holding <arch>/APKINDEX
     keys    = _ALPINE_KEYS,
@@ -53,7 +53,7 @@ alpine_feed(
 alpine_feed(
     name    = "community",                           # synthetic module: alpine.community
     url     = "https://dl-cdn.alpinelinux.org/alpine",
-    branch  = "v3.21",
+    branch  = "v3.25",
     section = "community",
     index   = "feeds/community",
     keys    = _ALPINE_KEYS,
@@ -115,7 +115,7 @@ intended workflow:
 yoe update-feeds                # refresh every feed
 git diff feeds/                 # spot-check version bumps, new packages, removals
 git add feeds/
-git commit -m "refresh feeds to Alpine v3.21.x"
+git commit -m "refresh feeds to Alpine v3.25.x"
 git push                        # ships to consumers on next `yoe build`
 ```
 
