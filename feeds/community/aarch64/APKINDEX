@@ -58586,82 +58586,82 @@ t:1788614032
 c:3d0d0a07943486d458b2d14d742b09423186b36c
 i:foot=1.28.0-r0 zsh
 
-C:Q1Hs9M2j08iGWgGgXR+I/+54E+jnY=
+C:Q1OlkPmyE1QJqv0MNdLKTkpVPlfLE=
 P:forgejo
-V:17.0.2-r0
+V:17.0.5-r0
 A:aarch64
-S:43171250
-I:111398230
+S:43220893
+I:111528854
 T:Self-hosted Git service written in Go
 U:https://forgejo.org
 L:GPL-3.0-or-later
 o:forgejo
 m:Achill Gilgenast <achill@achill.org>
-t:1795709394
-c:bf709011454c6dd5708b9672f5bd19bd1c72b6c2
+t:1798064960
+c:37e35b907cd5925938ff3d187dd062eda61688c2
 D:git git-lfs gnupg /bin/sh so:libc.musl-aarch64.so.1
-p:cmd:forgejo=17.0.2-r0
+p:cmd:forgejo=17.0.5-r0
 
-C:Q18lf2KYheiFCTEiExNVOXjV0PKnc=
+C:Q1lDvN+HSTgUlbWcbk5DVhDuRIwUE=
 P:forgejo-lts
-V:15.0.12-r0
+V:15.0.15-r0
 A:aarch64
-S:42174072
-I:107377238
+S:42226857
+I:107507798
 T:Self-hosted Git service written in Go (Long-term stable)
 U:https://forgejo.org
 L:GPL-3.0-or-later
 o:forgejo-lts
 m:Achill Gilgenast <achill@achill.org>
-t:1795709394
-c:22a5c41b24adcb419f1849f4dd15a0e5495af753
+t:1798065018
+c:c279bda24d84d3e5d48a585a93cdaf7313b5bf83
 D:git git-lfs gnupg /bin/sh so:libc.musl-aarch64.so.1
-p:cmd:forgejo=15.0.12-r0
+p:cmd:forgejo=15.0.15-r0
 
-C:Q1i84Tc5B03gSA/OJDtbWb1xl/Y/s=
+C:Q1+DTWt+EL+ghjzdxEsHpZVT3zsQg=
 P:forgejo-lts-openrc
-V:15.0.12-r0
+V:15.0.15-r0
 A:aarch64
-S:1944
+S:1947
 I:635
 T:Self-hosted Git service written in Go (Long-term stable) (OpenRC init scripts)
 U:https://forgejo.org
 L:GPL-3.0-or-later
 o:forgejo-lts
 m:Achill Gilgenast <achill@achill.org>
-t:1795709394
-c:22a5c41b24adcb419f1849f4dd15a0e5495af753
-i:openrc forgejo-lts=15.0.12-r0
+t:1798065018
+c:c279bda24d84d3e5d48a585a93cdaf7313b5bf83
+i:openrc forgejo-lts=15.0.15-r0
 
-C:Q1iUKLEo1ehgOGLpgWCjiyhZSLvlM=
+C:Q1dgKHqXug6Bf+SARX8RkSN8c68sA=
 P:forgejo-lts-systemd
-V:15.0.12-r0
+V:15.0.15-r0
 A:aarch64
-S:2868
+S:2866
 I:2500
 T:Self-hosted Git service written in Go (Long-term stable) (systemd files)
 U:https://forgejo.org
 L:GPL-3.0-or-later
 o:forgejo-lts
 m:Achill Gilgenast <achill@achill.org>
-t:1795709394
-c:22a5c41b24adcb419f1849f4dd15a0e5495af753
-i:systemd forgejo-lts=15.0.12-r0
+t:1798065018
+c:c279bda24d84d3e5d48a585a93cdaf7313b5bf83
+i:systemd forgejo-lts=15.0.15-r0
 
-C:Q1j+rvZQ2gvIyEH1SJU2n6sOf9WWc=
+C:Q1Ke7zFGOH0xBF0igs2h9MZQEXZq0=
 P:forgejo-openrc
-V:17.0.2-r0
+V:17.0.5-r0
 A:aarch64
-S:1925
+S:1919
 I:635
 T:Self-hosted Git service written in Go (OpenRC init scripts)
 U:https://forgejo.org
 L:GPL-3.0-or-later
 o:forgejo
 m:Achill Gilgenast <achill@achill.org>
-t:1795709394
-c:bf709011454c6dd5708b9672f5bd19bd1c72b6c2
-i:openrc forgejo=17.0.2-r0
+t:1798064960
+c:37e35b907cd5925938ff3d187dd062eda61688c2
+i:openrc forgejo=17.0.5-r0
 
 C:Q12oExK5sFXqlojE8Xcs1T5+FI/Qo=
 P:forgejo-runner
@@ -58709,20 +58709,20 @@ t:1796287049
 c:2d058ae7111f245e1d6f62505f6946fd55d371a7
 i:systemd forgejo-runner=13.3.0-r1
 
-C:Q1RMCp9zMyb6M8qVXXKH7G9hSFmSM=
+C:Q1Wr1n6M7ugwJ7Qs5l/cnfMN818IY=
 P:forgejo-systemd
-V:17.0.2-r0
+V:17.0.5-r0
 A:aarch64
-S:2855
-I:2500
+S:2891
+I:2583
 T:Self-hosted Git service written in Go (systemd files)
 U:https://forgejo.org
 L:GPL-3.0-or-later
 o:forgejo
 m:Achill Gilgenast <achill@achill.org>
-t:1795709394
-c:bf709011454c6dd5708b9672f5bd19bd1c72b6c2
-i:systemd forgejo=17.0.2-r0
+t:1798064960
+c:37e35b907cd5925938ff3d187dd062eda61688c2
+i:systemd forgejo=17.0.5-r0
 
 C:Q1RUBj79WpdLgbfiUgpO6Gv5xQx1Q=
 P:fortune
