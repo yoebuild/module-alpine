@@ -132064,159 +132064,159 @@ c:7aae0b79dfc5ee78593d7e2ead82873ec7b67553
 D:ffmpeg-libavcodec so:libEGL.so.1 so:libGL.so.1 pciutils-libs so:libX11-xcb.so.1 so:libX11.so.6 so:libXcomposite.so.1 so:libXdamage.so.1 so:libXext.so.6 so:libXfixes.so.3 so:libXrandr.so.2 so:libaom.so.3 so:libasound.so.2 so:libatk-1.0.so.0 so:libc.musl-aarch64.so.1 so:libcairo-gobject.so.2 so:libcairo.so.2 so:libdav1d.so.7 so:libdbus-1.so.3 so:libdrm.so.2 so:libevent-2.1.so.7 so:libffi.so.8 so:libfontconfig.so.1 so:libfreetype.so.6 so:libgbm.so.1 so:libgcc_s.so.1 so:libgdk-3.so.0 so:libgdk_pixbuf-2.0.so.0 so:libgio-2.0.so.0 so:libglib-2.0.so.0 so:libgobject-2.0.so.0 so:libgtk-3.so.0 so:libicui18n.so.78 so:libicuuc.so.78 so:libjpeg.so.8 so:libnspr4.so so:libnss3.so so:libnssutil3.so so:libopus.so.0 so:libpango-1.0.so.0 so:libpipewire-0.3.so.0 so:libpixman-1.so.0 so:libplc4.so so:libpng16.so.16 so:libscudo.so so:libsmime3.so so:libssl3.so so:libstdc++.so.6 so:libvpx.so.12 so:libwebp.so.7 so:libwebpdemux.so.2 so:libxcb-shm.so.0 so:libxcb.so.1 so:libz.so.1
 p:cmd:librewolf=160.0_p1-r0 so:librewolf:libgkcodecs.so=0 so:librewolf:liblgpllibs.so=0 so:librewolf:libmozavcodec.so=0 so:librewolf:libmozavutil.so=0 so:librewolf:libmozgtk.so=0 so:librewolf:libmozinference.so=0 so:librewolf:libmozsandbox.so=0 so:librewolf:libmozsqlite3.so=0 so:librewolf:libmozwayland.so=0 so:librewolf:libxul.so=0
 
-C:Q1ZqI6RWt/osjuNPJ74ZxrhjNKPwA=
+C:Q1VKNSybd2suyehrsZ0PM3QvJeZ2k=
 P:librime
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:762320
-I:2036864
+S:680286
+I:1840248
 T:Rime input method engine
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libleveldb.so.1 so:libmarisa.so.0 so:libopencc.so.1.4 so:libstdc++.so.6 so:libyaml-cpp.so.0.9
-p:so:librime.so.1=1.18.0
+p:so:librime.so.1=1.19.0
 
-C:Q153yQHX9B3zA2Ou2NFbu6IzUcQTw=
+C:Q1NxEwIU/ENCBrubCPID8WOJw/hAQ=
 P:librime-dev
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:9484
-I:35184
+S:9834
+I:36315
 T:Rime input method engine (development files)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime-tools=1.18.0-r0 librime=1.18.0-r0 pkgconfig
-p:pc:rime=1.18.0
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime-tools=1.19.0-r0 librime=1.19.0-r0 pkgconfig
+p:pc:rime=1.19.0
 
-C:Q1BGRWFZDvBVEcMsJQKkWOUwgEWdM=
+C:Q1jK4Yzvbo+xFm0bxI+7OVWrn9JHA=
 P:librime-nolog
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:613032
-I:1643560
+S:623924
+I:1709160
 T:Rime input method engine (with logging disabled)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libleveldb.so.1 so:libmarisa.so.0 so:libopencc.so.1.4 so:libstdc++.so.6 so:libyaml-cpp.so.0.9
-p:so:librime.so.1=1.18.0
+p:so:librime.so.1=1.19.0
 
-C:Q1AYGLFvhTbqDxj73geu2QsnNlRF0=
+C:Q1ocfzqiNwAD38wk4k+rbkiYahy88=
 P:librime-plugin-charcode
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:24601
+S:24611
 I:67592
 T:Rime input method engine (charcode plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime=1.18.0-r0 so:libboost_locale.so.1.84.0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime=1.19.0-r0 so:libboost_locale.so.1.84.0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1/Y2NO4wuxZLv0HJyB+/Bk8w5ffE=
+C:Q1uvlm/8Hjf9QP8NqS8iTVOftXbnM=
 P:librime-plugin-lua
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:231226
+S:231433
 I:798000
 T:Rime input method engine (lua plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime=1.18.0-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:liblua-5.4.so.0 so:libopencc.so.1.4 so:librime.so.1 so:libstdc++.so.6
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime=1.19.0-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:liblua-5.4.so.0 so:libopencc.so.1.4 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1Xln7lr05Y8POYDlsZ/6ApLSNk18=
+C:Q1aXylhHWr6ip1URQ/xJ3UdoqFwoY=
 P:librime-plugin-octagram
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:20388
+S:20442
 I:67600
 T:Rime input method engine (octagram plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime=1.18.0-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime=1.19.0-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1KvVM1GgzEUL6JSf0fVfd/nBMce4=
+C:Q1MBeZdgP9RFCyBuFZ92wJL0sHlJw=
 P:librime-plugin-predict
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:42222
+S:42212
 I:133128
 T:Rime input method engine (predict plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime=1.18.0-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libmarisa.so.0 so:librime.so.1 so:libstdc++.so.6
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime=1.19.0-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libmarisa.so.0 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1rdnORBUYvzZ7m1CPS6Zyj7KjRfY=
+C:Q15cZuiUkTx5rODPYzLap+C59x3v8=
 P:librime-plugin-proto
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:10372
+S:10377
 I:67568
 T:Rime input method engine (proto plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime=1.18.0-r0 so:libc.musl-aarch64.so.1 so:libcapnp.so.1.5.0 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime=1.19.0-r0 so:libc.musl-aarch64.so.1 so:libcapnp.so.1.5.0 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q15A6b+iYyc5dMAyHMqYDoRbboI/Q=
+C:Q1hy86V06J5nHmMKYUjrPVyHtlYb8=
 P:librime-plugins
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:1310
+S:1314
 I:0
 T:Rime input method engine (meta package for installing all plugins)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
-D:librime-plugin-charcode=1.18.0-r0 librime-plugin-lua=1.18.0-r0 librime-plugin-octagram=1.18.0-r0 librime-plugin-predict=1.18.0-r0 librime-plugin-proto=1.18.0-r0
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
+D:librime-plugin-charcode=1.19.0-r0 librime-plugin-lua=1.19.0-r0 librime-plugin-octagram=1.19.0-r0 librime-plugin-predict=1.19.0-r0 librime-plugin-proto=1.19.0-r0
 
-C:Q1pB+axZYR9QyBY4DA+pN+l6gPeKU=
+C:Q1hayqOauTr/d9ooF+SgGZ49pn99U=
 P:librime-tools
-V:1.18.0-r0
+V:1.19.0-r0
 A:aarch64
-S:29195
+S:29510
 I:270424
 T:Rime input method engine (tools)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1795668348
-c:a1e14a4d86660461a324d04d06656262f9ef70cb
+t:1798223063
+c:62d3348bd861a4c1b712799a830d485b33657803
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
-p:cmd:rime_deployer=1.18.0-r0 cmd:rime_dict_manager=1.18.0-r0 cmd:rime_patch=1.18.0-r0 cmd:rime_table_decompiler=1.18.0-r0
+p:cmd:rime_deployer=1.19.0-r0 cmd:rime_dict_manager=1.19.0-r0 cmd:rime_patch=1.19.0-r0 cmd:rime_table_decompiler=1.19.0-r0
 
 C:Q1pvOIomy/nPAeLTbXhHuMP4VlLfI=
 P:librist
@@ -158138,50 +158138,50 @@ t:1746823694
 c:6bd45b53fb316dc01bda59f5feaf1e127eb64f22
 i:docs mpc=0.35-r0
 
-C:Q1+k6fwkcmbnctGGSQz+gFOuWJzgI=
+C:Q1aab118XPTb2I9zNaL5KqfTa3yfA=
 P:mpd
-V:0.25.2-r0
+V:0.25.3-r0
 A:aarch64
-S:653125
+S:653647
 I:1550670
 T:Music daemon that plays MP3, FLAC, Ogg Vorbis files and Audio CDs
 U:https://musicpd.org/
 L:GPL-2.0-or-later
 o:mpd
 m:macmpi <spam@ipik.org>
-t:1796996712
-c:205adb40b5bade769e534488da91230697435151
+t:1798219824
+c:8aa6519b2c0c5d6bcd890973add05bd497cb6904
 D:/bin/sh so:libFLAC.so.14 so:libao.so.4 so:libasound.so.2 so:libavahi-client.so.3 so:libavahi-common.so.3 so:libavcodec.so.63 so:libavfilter.so.12 so:libavformat.so.63 so:libavutil.so.61 so:libbz2.so.1 so:libc.musl-aarch64.so.1 so:libcdio.so.19 so:libcdio_cdda.so.2 so:libcdio_paranoia.so.2 so:libcurl.so.4 so:libdbus-1.so.3 so:libexpat.so.1 so:libfaad.so.2 so:libfmt.so.12 so:libgcc_s.so.1 so:libicui18n.so.78 so:libicuuc.so.78 so:libid3tag.so.0 so:libiso9660.so.12 so:libjack.so.0 so:libmad.so.0 so:libmodplug.so.1 so:libmp3lame.so.0 so:libmpdclient.so.2 so:libnfs.so.17 so:libogg.so.0 so:libopus.so.0 so:libpcre2-8.so.0 so:libpipewire-0.3.so.0 so:libpulse.so.0 so:libsamplerate.so.0 so:libshout.so.3 so:libsmbclient.so.0 so:libsoxr.so.0 so:libsqlite3.so.0 so:libstdc++.so.6 so:libvorbis.so.0 so:libvorbisenc.so.2 so:libwavpack.so.1 so:libz.so.1
-p:cmd:mpd=0.25.2-r0
+p:cmd:mpd=0.25.3-r0
 
-C:Q1D37hm3pWVwIzSe9k7f//fiZiNWc=
+C:Q1wsK7y9tYBQY4nBJWvKDuoycRYQk=
 P:mpd-dbg
-V:0.25.2-r0
+V:0.25.3-r0
 A:aarch64
-S:20515731
-I:48654960
+S:20496745
+I:48626000
 T:Music daemon that plays MP3, FLAC, Ogg Vorbis files and Audio CDs (debug symbols)
 U:https://musicpd.org/
 L:GPL-2.0-or-later
 o:mpd
 m:macmpi <spam@ipik.org>
-t:1796996712
-c:205adb40b5bade769e534488da91230697435151
+t:1798219824
+c:8aa6519b2c0c5d6bcd890973add05bd497cb6904
 
-C:Q1VYjgo/gRKQGnUNZaxE5TQT/sNAI=
+C:Q1j9BWhQWAuDURd6y9AJ/YV/BYT/c=
 P:mpd-doc
-V:0.25.2-r0
+V:0.25.3-r0
 A:aarch64
-S:3021073
-I:4504788
+S:3021020
+I:4505510
 T:Music daemon that plays MP3, FLAC, Ogg Vorbis files and Audio CDs (documentation)
 U:https://musicpd.org/
 L:GPL-2.0-or-later
 o:mpd
 m:macmpi <spam@ipik.org>
-t:1796996712
-c:205adb40b5bade769e534488da91230697435151
-i:docs mpd=0.25.2-r0
+t:1798219824
+c:8aa6519b2c0c5d6bcd890973add05bd497cb6904
+i:docs mpd=0.25.3-r0
 
 C:Q1PoYuYgoEt9zUT96gHtzEBLpalAc=
 P:mpd-mpris
@@ -158199,20 +158199,20 @@ c:85eb4891a904ee56a9eb5f0280e7472413c89446
 D:so:libc.musl-aarch64.so.1
 p:cmd:mpd-mpris=0.4.1-r22
 
-C:Q1+Js+DRLx6wRaATwGUWepmSFa/Yo=
+C:Q1K2fFoUu6lgDpucElSsBnTx8L8Hk=
 P:mpd-openrc
-V:0.25.2-r0
+V:0.25.3-r0
 A:aarch64
-S:2430
+S:2424
 I:1180
 T:Music daemon that plays MP3, FLAC, Ogg Vorbis files and Audio CDs (OpenRC init scripts)
 U:https://musicpd.org/
 L:GPL-2.0-or-later
 o:mpd
 m:macmpi <spam@ipik.org>
-t:1796996712
-c:205adb40b5bade769e534488da91230697435151
-i:openrc mpd=0.25.2-r0
+t:1798219824
+c:8aa6519b2c0c5d6bcd890973add05bd497cb6904
+i:openrc mpd=0.25.3-r0
 
 C:Q17yWzeQD1YK6mp7o0Glq98YWVBJY=
 P:mpdris2-rs
@@ -213215,36 +213215,36 @@ c:89375377a7265f94a8f2a3c48fa1b2e0f69420f1
 D:python3~3.14
 i:picard=3.0.6-r0 pyc
 
-C:Q1TkU6CuX29BCXLxrylvSnqh8rp8k=
+C:Q1DgCYmAolPayv1icrmGb2igktlug=
 P:picat
-V:4.0-r0
+V:4.0.1-r0
 A:aarch64
-S:1440654
-I:5646322
+S:1440581
+I:5646226
 T:Logic-based multi-paradigm programming language
 U:https://picat-lang.org/
 L:MPL-2.0
 o:picat
 m:mio <miyopan@e.email>
-t:1795802332
-c:ba720ae0cf79f326ffab338757dcb2d063127508
+t:1798216165
+c:3ee948d1e1d7dde3d5a9d19d18c5e277b9f95bd2
 D:so:libc.musl-aarch64.so.1 so:libstdc++.so.6
-p:cmd:picat=4.0-r0
+p:cmd:picat=4.0.1-r0
 
-C:Q1Axp0D1N+qofZ5Y6ewCmAma9Lc0c=
+C:Q1UldlTtFj4feinCrD1O8dIyWiPU4=
 P:picat-doc
-V:4.0-r0
+V:4.0.1-r0
 A:aarch64
-S:1510468
-I:4174235
+S:1511778
+I:4178142
 T:Logic-based multi-paradigm programming language (documentation)
 U:https://picat-lang.org/
 L:MPL-2.0
 o:picat
 m:mio <miyopan@e.email>
-t:1795802332
-c:ba720ae0cf79f326ffab338757dcb2d063127508
-i:docs picat=4.0-r0
+t:1798216165
+c:3ee948d1e1d7dde3d5a9d19d18c5e277b9f95bd2
+i:docs picat=4.0.1-r0
 
 C:Q1VousO/iblg4BhhsUluDfvUQ251o=
 P:picocom
