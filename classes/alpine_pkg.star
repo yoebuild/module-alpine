@@ -29,6 +29,7 @@ _ALPINE_MIRROR  = "https://dl-cdn.alpinelinux.org/alpine"
 _ARCH_MAP = {
     "x86_64":  "x86_64",
     "arm64":   "aarch64",
+    "armv7":   "armv7",
     "riscv64": "riscv64",
 }
 

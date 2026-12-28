@@ -41,6 +41,10 @@ unit(
                 "alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub",
                 "$DESTDIR/usr/share/yoe/upstream-keys/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub",
             ),
+            install_file(
+                "alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub",
+                "$DESTDIR/usr/share/yoe/upstream-keys/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub",
+            ),
         ]),
     ],
 )

@@ -18,10 +18,11 @@ module_info(
 _ALPINE_MIRROR = "https://dl-cdn.alpinelinux.org/alpine"
 _ALPINE_RELEASE = "v3.25"
 _ALPINE_KEYS = [
-    # Alpine signs each arch's APKINDEX with a separate key — list both
+    # Alpine signs each arch's APKINDEX with a separate key — list each
     # so update-feeds accepts whichever the upstream mirror serves.
     "keys/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub", # x86_64
     "keys/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub", # aarch64
+    "keys/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub", # armv7
 ]
 
 alpine_feed(

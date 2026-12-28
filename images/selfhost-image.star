@@ -19,6 +19,9 @@ base_files(
     ],
 )
 
+# Alpine packages qemu-system-x86_64 for x86_64 and aarch64, not armv7.
+_qemu = ["qemu-system-x86_64"] if ctx.arch in ["x86_64", "arm64"] else []
+
 image(
     name = "selfhost-image",
     distro = "alpine",
@@ -34,6 +37,6 @@ image(
         # build-host additions
         "yoe", "go", "git", "bubblewrap",
         "docker", "docker-init",
-        "grow-rootfs", "qemu-system-x86_64"
-    ],
+        "grow-rootfs",
+    ] + _qemu,
 )
