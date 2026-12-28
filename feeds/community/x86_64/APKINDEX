@@ -80874,22 +80874,22 @@ t:1789737796
 c:2373d9dc7c105db3b62695ba74144c40a050f7eb
 i:systemd gvfs=1.62.0-r0
 
-C:Q1oTAM5+YRCAFw/RwhA6UFO8I5M0o=
+C:Q1uSdTuqUxXxfxJAvPrnS+B0/gP3s=
 P:gvim
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:1971900
-I:3780057
+S:1976218
+I:3788185
 T:Improved vi-style text editor (GTK3 GUI)
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
 k:1
-D:vim-common=9.2.1547-r0 xxd=9.2.1547-r0 so:libICE.so.6 so:libSM.so.6 so:libX11.so.6 so:libXt.so.6 so:libc.musl-x86_64.so.1 so:libcairo.so.2 so:libgdk-3.so.0 so:libgdk_pixbuf-2.0.so.0 so:libgio-2.0.so.0 so:libglib-2.0.so.0 so:libgobject-2.0.so.0 so:libgtk-3.so.0 so:libncursesw.so.6 so:libpango-1.0.so.0 so:libpangocairo-1.0.so.0 so:libpixman-1.so.0 so:libwayland-client.so.0
-p:vim=9.2.1547-r0 cmd:eview=9.2.1547-r0 cmd:evim=9.2.1547-r0 cmd:ex=9.2.1547-r0 cmd:gview=9.2.1547-r0 cmd:gvim=9.2.1547-r0 cmd:gvimdiff=9.2.1547-r0 cmd:gvimtutor=9.2.1547-r0 cmd:rgview=9.2.1547-r0 cmd:rgvim=9.2.1547-r0 cmd:rview=9.2.1547-r0 cmd:rvim=9.2.1547-r0 cmd:view=9.2.1547-r0 cmd:vim=9.2.1547-r0
+D:vim-common=9.2.1611-r0 xxd=9.2.1611-r0 so:libICE.so.6 so:libSM.so.6 so:libX11.so.6 so:libXt.so.6 so:libc.musl-x86_64.so.1 so:libcairo.so.2 so:libgdk-3.so.0 so:libgdk_pixbuf-2.0.so.0 so:libgio-2.0.so.0 so:libglib-2.0.so.0 so:libgobject-2.0.so.0 so:libgtk-3.so.0 so:libncursesw.so.6 so:libpango-1.0.so.0 so:libpangocairo-1.0.so.0 so:libpixman-1.so.0 so:libwayland-client.so.0
+p:vim=9.2.1611-r0 cmd:eview=9.2.1611-r0 cmd:evim=9.2.1611-r0 cmd:ex=9.2.1611-r0 cmd:gview=9.2.1611-r0 cmd:gvim=9.2.1611-r0 cmd:gvimdiff=9.2.1611-r0 cmd:gvimtutor=9.2.1611-r0 cmd:rgview=9.2.1611-r0 cmd:rgvim=9.2.1611-r0 cmd:rview=9.2.1611-r0 cmd:rvim=9.2.1611-r0 cmd:view=9.2.1611-r0 cmd:vim=9.2.1611-r0
 
 C:Q1PTlPUt+KKDTLYn49OJRsg4AeMrg=
 P:gvim-classic
@@ -112533,36 +112533,36 @@ c:daa57f993fa5bcd4e67b3a95715c4e522b1d60d5
 D:so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libglib-2.0.so.0 so:liblensfun.so.1 so:libpng16.so.16 so:libstdc++.so.6
 p:cmd:g-lensfun-update-data=0.3.4-r2 cmd:lensfun-add-adapter=0.3.4-r2 cmd:lensfun-update-data=0.3.4-r2 cmd:lenstool=0.3.4-r2
 
-C:Q1aOP/PBvlerZZvgsDtjrSedDEbYk=
+C:Q177KVBtUAoTK9EmfIqhXWvrIP/6o=
 P:leocad
-V:26.09-r0
+V:26.12-r0
 A:x86_64
-S:144290858
-I:149105658
+S:137304005
+I:142753840
 T:CAD application for creating virtual LEGO models
 U:https://www.leocad.org/
 L:GPL-2.0-or-later
 o:leocad
 m:mio <miyopan@e.email>
-t:1789917573
-c:6a66fd842d71c97eb61b2405d02ac6dd1d26cf67
+t:1798422982
+c:3ecf92e631e3f5f851b4ac142cfb7bb8c793ded1
 D:so:libQt6Concurrent.so.6 so:libQt6Core.so.6 so:libQt6Gui.so.6 so:libQt6Network.so.6 so:libQt6OpenGL.so.6 so:libQt6OpenGLWidgets.so.6 so:libQt6PrintSupport.so.6 so:libQt6Widgets.so.6 so:libQt6Xml.so.6 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6 so:libz.so.1
-p:cmd:leocad=26.09-r0
+p:cmd:leocad=26.12-r0
 
-C:Q17idwWjjGOmrbqBWFuBtT63GORn8=
+C:Q1kQGl6qfK+H7Lh/lwmX7rBJxxdic=
 P:leocad-doc
-V:26.09-r0
+V:26.12-r0
 A:x86_64
-S:13112
-I:23423
+S:14191
+I:24824
 T:CAD application for creating virtual LEGO models (documentation)
 U:https://www.leocad.org/
 L:GPL-2.0-or-later
 o:leocad
 m:mio <miyopan@e.email>
-t:1789917573
-c:6a66fd842d71c97eb61b2405d02ac6dd1d26cf67
-i:docs leocad=26.09-r0
+t:1798422982
+c:3ecf92e631e3f5f851b4ac142cfb7bb8c793ded1
+i:docs leocad=26.12-r0
 
 C:Q1Qh6OZ8a24SQnbTurZc0SdwA23bc=
 P:leptonica
@@ -327368,22 +327368,22 @@ t:1785956411
 c:8313716c0d78b51953d5464897cd2693d2d049f8
 i:docs vile=9.8z_p2-r1
 
-C:Q15j6K8UFcsdgOeOKYVBPTdhDzcHA=
+C:Q1d89XXjvOcyj0EGK7CHIpO/1r2YA=
 P:vim
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:1837685
-I:3517392
+S:1840862
+I:3521424
 T:Improved vi-style text editor
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
 k:10
-D:vim-common=9.2.1547-r0 xxd=9.2.1547-r0 so:libc.musl-x86_64.so.1 so:libncursesw.so.6 so:libpixman-1.so.0
-p:cmd:ex=9.2.1547-r0 cmd:rview=9.2.1547-r0 cmd:rvim=9.2.1547-r0 cmd:view=9.2.1547-r0 cmd:vim=9.2.1547-r0
+D:vim-common=9.2.1611-r0 xxd=9.2.1611-r0 so:libc.musl-x86_64.so.1 so:libncursesw.so.6 so:libpixman-1.so.0
+p:cmd:ex=9.2.1611-r0 cmd:rview=9.2.1611-r0 cmd:rvim=9.2.1611-r0 cmd:view=9.2.1611-r0 cmd:vim=9.2.1611-r0
 
 C:Q15ey1IpgekUfmVLaWvE45hr2cCSY=
 P:vim-classic
@@ -327463,34 +327463,34 @@ c:fc4c40f6cdfc5378c7ac8d55d2c08b0d5baa35cc
 D:so:libc.musl-x86_64.so.1
 p:xxd=0 cmd:xxd=8.3.1-r1
 
-C:Q1fw1WiCIxMzHfP18Ap2Wv/PyLktA=
+C:Q1TuTeJ12r+mIxtbBN8dZq5ExTbqM=
 P:vim-common
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:8509016
-I:28005030
+S:8517888
+I:28026963
 T:Improved vi-style text editor (common files)
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
 
-C:Q1ISDUqC6jy2Q1NDwcQfH8L7zWJxA=
+C:Q1gVBKWSE1S4YdN46DlgExjvprN9E=
 P:vim-doc
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:22605
+S:22606
 I:26335
 T:Improved vi-style text editor (documentation)
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
-i:docs vim=9.2.1547-r0
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
+i:docs vim=9.2.1611-r0
 
 C:Q1hkNUoekL5jqtcTVgufi7VBhyaMQ=
 P:vim-editorconfig
@@ -327550,21 +327550,21 @@ t:1755762870
 c:542ab6493c7d2e9be59770adefab5c0b01c00590
 D:vim
 
-C:Q1EZDmjeBwR/0XZTz36U4+NoG0+gE=
+C:Q1GUdmPQfS+lkTuYHOf+TsvtAPbpo=
 P:vim-tutor
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:507979
+S:507983
 I:1694946
 T:Improved vi-style text editor (interactive tutorial)
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
-D:vim=9.2.1547-r0
-p:cmd:vimtutor=9.2.1547-r0
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
+D:vim=9.2.1611-r0
+p:cmd:vimtutor=9.2.1611-r0
 
 C:Q16riLzCoutmqRfg7O756CcWKHvbE=
 P:vimb
@@ -327595,21 +327595,21 @@ t:1794293763
 c:e153d3d951fa43aafcbe768bfa3dfbc278112f9a
 i:docs vimb=4.0.0-r1
 
-C:Q1tozbrGetN17m+I+aj6tl3yGQVMo=
+C:Q19kQoZM26Qp5Sb/zMbLs2+aH0tBQ=
 P:vimdiff
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:1578
+S:1577
 I:1
 T:Improved vi-style text editor (diff view mode)
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
-D:diffutils vim=9.2.1547-r0
-p:cmd:vimdiff=9.2.1547-r0
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
+D:diffutils vim=9.2.1611-r0
+p:cmd:vimdiff=9.2.1611-r0
 
 C:Q10U9J1N0EyUiv6CFFPD7KJf9qCU0=
 P:vimiv
@@ -342686,21 +342686,21 @@ t:1681061028
 c:55a9d95d44c8c4830342df61685d7f3f97a5b4e6
 i:docs xwininfo=1.1.6-r0
 
-C:Q1gVy9tfEzehqIzBrIsAYl0HGEigc=
+C:Q1qvncWlG8Vw9kVO+a3REmSJLG1Mw=
 P:xxd
-V:9.2.1547-r0
+V:9.2.1611-r0
 A:x86_64
-S:9808
+S:9802
 I:18464
 T:Tool to make (or reverse) a hex dump
 U:https://www.vim.org/
 L:Vim
 o:vim
 m:mio <miyopan@e.email>
-t:1797642719
-c:fcf33d8190bf2250c250b723a056ef6e940fd191
+t:1798417650
+c:f2c6df7d0cb6b2c112366d10a8453764ac8ac7ac
 D:so:libc.musl-x86_64.so.1
-p:cmd:xxd=9.2.1547-r0
+p:cmd:xxd=9.2.1611-r0
 
 C:Q1BQBZDIVSdaTIPN0Pl4QtyAi2Onw=
 P:yabasic
@@ -346462,51 +346462,51 @@ t:1795602488
 c:138f6be37f133897a187cd6f428cdf66ffaa8711
 i:docs zig=0.17.1-r0
 
-C:Q1sUaHhxFu2b9wSG8z3KKJ6bxhuFI=
+C:Q19PsIzbfs5ArIMMCsDcHpX0SmQuk=
 P:zigbee2mqtt
-V:2.14.1-r1
+V:2.14.4-r0
 A:x86_64
-S:11414589
-I:39069221
+S:11684680
+I:40300136
 T:Zigbee to MQTT bridge
 U:https://www.zigbee2mqtt.io/
 L:GPL-3.0-only AND MIT AND ISC AND BSD-3-Clause AND BlueOak-1.0.0 AND Python-2.0
 o:zigbee2mqtt
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1796064614
-c:571a23d58ede4f1455c1c7e7515decf040c1ecdb
+t:1798393250
+c:f504456541e8551e2f156f4ec749313df6319b67
 D:nodejs /bin/sh so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libstdc++.so.6
-p:cmd:zigbee2mqtt=2.14.1-r1
+p:cmd:zigbee2mqtt=2.14.4-r0
 
-C:Q13ezJiNJoqvZk6lE1Bs6FW3040XE=
+C:Q1lZ3ZJ8K5ZNeQTBBbRbqZQYwaAVw=
 P:zigbee2mqtt-dbg
-V:2.14.1-r1
+V:2.14.4-r0
 A:x86_64
-S:1929565
-I:13753628
+S:1940090
+I:14091883
 T:Zigbee to MQTT bridge (.map files for debugging)
 U:https://www.zigbee2mqtt.io/
 L:GPL-3.0-only AND MIT AND ISC AND BSD-3-Clause AND BlueOak-1.0.0 AND Python-2.0
 o:zigbee2mqtt
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1796064614
-c:571a23d58ede4f1455c1c7e7515decf040c1ecdb
-D:zigbee2mqtt=2.14.1-r1
+t:1798393250
+c:f504456541e8551e2f156f4ec749313df6319b67
+D:zigbee2mqtt=2.14.4-r0
 
-C:Q1YIxJHGZJjZKVesA8CVfXDY0JbSQ=
+C:Q1oze1Acl2viza+jVynah9GsQIN7I=
 P:zigbee2mqtt-openrc
-V:2.14.1-r1
+V:2.14.4-r0
 A:x86_64
-S:2755
+S:2750
 I:2032
 T:Zigbee to MQTT bridge (OpenRC init scripts)
 U:https://www.zigbee2mqtt.io/
 L:GPL-3.0-only AND MIT AND ISC AND BSD-3-Clause AND BlueOak-1.0.0 AND Python-2.0
 o:zigbee2mqtt
 m:Jakub Jirutka <jakub@jirutka.cz>
-t:1796064614
-c:571a23d58ede4f1455c1c7e7515decf040c1ecdb
-i:openrc zigbee2mqtt=2.14.1-r1
+t:1798393250
+c:f504456541e8551e2f156f4ec749313df6319b67
+i:openrc zigbee2mqtt=2.14.4-r0
 
 C:Q1KtZZiusiPwTayyQ19Nm2Ov0zj4k=
 P:zim
