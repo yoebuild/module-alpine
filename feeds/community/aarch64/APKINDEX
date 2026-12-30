@@ -69404,52 +69404,52 @@ c:26aa0cb4c1873ea6284bec3e47dbfc036c98505a
 D:python3~3.14
 i:gnome-browser-connector=42.1-r6 pyc
 
-C:Q1eGX3275FOnMIbcs1sYFSdVkGQqg=
+C:Q1q5AwG91J6XoBtBVl3NfBITFDJwk=
 P:gnome-builder
-V:50.0-r1
+V:50.0-r2
 A:aarch64
-S:2675334
+S:2675379
 I:10937992
 T:Develop software for GNOME
 U:https://apps.gnome.org/Builder
 L:GPL-3.0-or-later
 o:gnome-builder
 m:team/gnome <newbyte@postmarketos.org>
-t:1794070156
-c:7864a3fb07e3f87d4f19a08566d2eac4cd996386
+t:1798569489
+c:47814ed38495a04388fc6c7845c428804879c19d
 D:flatpak-builder py3-lxml py3-gobject3 so:libadwaita-1.so.0 so:libc.musl-aarch64.so.1 so:libcairo.so.2 so:libclang.so.23.1 so:libcmark.so.0.31.2 so:libdex-1.so.1 so:libeditorconfig.so.0 so:libflatpak.so.0 so:libgdk_pixbuf-2.0.so.0 so:libgio-2.0.so.0 so:libgirepository-2.0.so.0 so:libgit2-glib-1.0.so.0 so:libgit2.so.1.9 so:libglib-2.0.so.0 so:libgobject-2.0.so.0 so:libgom-1.0.so.0 so:libgtk-4.so.1 so:libgtksourceview-5.so.0 so:libintl.so.8 so:libjson-glib-1.0.so.0 so:libjsonrpc-glib-1.0.so.1 so:libpanel-1.so.1 so:libpango-1.0.so.0 so:libpeas-2.so.0 so:libportal-gtk4.so.1 so:libportal.so.1 so:libsoup-3.0.so.0 so:libspelling-1.so.2 so:libtemplate_glib-1.0.so.0 so:libvte-2.91-gtk4.so.0 so:libwebkitgtk-6.0.so.4 so:libxml2.so.2 so:libyaml-0.so.2
-p:cmd:gnome-builder=50.0-r1
+p:cmd:gnome-builder=50.0-r2
 
-C:Q1GEfviO95wTyK7V0+FtGrbhrchmo=
+C:Q1tNS1fUysA+TQhJYsuTinrTmanb4=
 P:gnome-builder-dev
-V:50.0-r1
+V:50.0-r2
 A:aarch64
-S:121952
+S:121940
 I:1031139
 T:Develop software for GNOME (development files)
 U:https://apps.gnome.org/Builder
 L:GPL-3.0-or-later
 o:gnome-builder
 m:team/gnome <newbyte@postmarketos.org>
-t:1794070156
-c:7864a3fb07e3f87d4f19a08566d2eac4cd996386
+t:1798569489
+c:47814ed38495a04388fc6c7845c428804879c19d
 D:pc:gio-2.0 pc:gio-unix-2.0 pc:gtk4 pc:gtksourceview-5 pc:libpeas-2 pc:template-glib-1.0 pc:vte-2.91-gtk4 pc:webkitgtk-6.0 pkgconfig
 p:pc:gnome-builder-50.0=50.0
 
-C:Q1cGgwekqGlh0lIDk/FptbGyUhDsM=
+C:Q1sQBGW/5wa4P+zJu8wWL5i0GjS18=
 P:gnome-builder-lang
-V:50.0-r1
+V:50.0-r2
 A:aarch64
-S:2058190
+S:2058302
 I:5787358
 T:Languages for package gnome-builder
 U:https://apps.gnome.org/Builder
 L:GPL-3.0-or-later
 o:gnome-builder
 m:team/gnome <newbyte@postmarketos.org>
-t:1794070156
-c:7864a3fb07e3f87d4f19a08566d2eac4cd996386
-i:gnome-builder=50.0-r1 lang
+t:1798569489
+c:47814ed38495a04388fc6c7845c428804879c19d
+i:gnome-builder=50.0-r2 lang
 
 C:Q1LRMZU9iB9xcnUf1CTe0pCwk+i30=
 P:gnome-calculator
