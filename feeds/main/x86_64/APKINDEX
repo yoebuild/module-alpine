@@ -85349,21 +85349,21 @@ c:b88f47732da41328dbfb110d3e555a0e14228716
 D:spirv-headers spirv-tools=1.4.357.0-r0 pkgconfig
 p:pc:SPIRV-Tools-shared=2026.3.1 pc:SPIRV-Tools=2026.3.1
 
-C:Q1Q5cMhvlAYIOvZL/Tez127ocx3Q8=
+C:Q1J98WX8ac4tlQXsYFGi9YVWl2RnM=
 P:sqlite
-V:3.54.1-r1
+V:3.54.1-r2
 A:x86_64
-S:1121042
+S:1121186
 I:2114144
 T:C library that implements an SQL database engine
 U:https://www.sqlite.org/
 L:blessing
 o:sqlite
 m:Jingyun Hua <huajingyun@loongson.cn>
-t:1797408005
-c:ddb607fc6a9760030870a64faf14e207f5aa8b4c
+t:1798611842
+c:eb623da36d9671a3ad661a25d452ce217787c614
 D:so:libc.musl-x86_64.so.1 so:libreadline.so.8
-p:cmd:sqlite3=3.54.1-r1
+p:cmd:sqlite3=3.54.1-r2
 
 C:Q1TSy8XqL0X65Ow14QeOfjK5A6GIc=
 P:sqlite-analyzer
@@ -85381,25 +85381,25 @@ c:6c10451f5f48362f66d6fe5856f57ec56249aca3
 D:so:libc.musl-x86_64.so.1 so:libsqlite3.so.0 so:libtcl8.6.so
 p:cmd:sqlite3_analyzer=3.54.1-r0
 
-C:Q1s/ADrxTWF8L9VrXRUMIdj4pqYN0=
+C:Q1c5+LsJF+K05VYcP3AEzLe68iCKI=
 P:sqlite-dev
-V:3.54.1-r1
+V:3.54.1-r2
 A:x86_64
-S:188038
+S:188042
 I:735537
 T:C library that implements an SQL database engine (development files)
 U:https://www.sqlite.org/
 L:blessing
 o:sqlite
 m:Jingyun Hua <huajingyun@loongson.cn>
-t:1797408005
-c:ddb607fc6a9760030870a64faf14e207f5aa8b4c
-D:sqlite=3.54.1-r1 sqlite-libs=3.54.1-r1 pkgconfig
+t:1798611842
+c:eb623da36d9671a3ad661a25d452ce217787c614
+D:sqlite=3.54.1-r2 sqlite-libs=3.54.1-r2 pkgconfig
 p:pc:sqlite3=3.54.1
 
-C:Q1AalncS9YKavQJamHyiU1fDP42yI=
+C:Q1um3FCMUg3nN5kE4GZzEmJ2TERrU=
 P:sqlite-doc
-V:3.54.1-r1
+V:3.54.1-r2
 A:x86_64
 S:6060
 I:6226
@@ -85408,39 +85408,39 @@ U:https://www.sqlite.org/
 L:blessing
 o:sqlite
 m:Jingyun Hua <huajingyun@loongson.cn>
-t:1797408005
-c:ddb607fc6a9760030870a64faf14e207f5aa8b4c
-i:docs sqlite=3.54.1-r1
+t:1798611842
+c:eb623da36d9671a3ad661a25d452ce217787c614
+i:docs sqlite=3.54.1-r2
 
-C:Q15LPCagr7Jg8ZFyTwQ2ytnlWh4Yo=
+C:Q1PGl4/MvlSCT9FDNvDFtA43AEJMA=
 P:sqlite-libs
-V:3.54.1-r1
+V:3.54.1-r2
 A:x86_64
-S:891637
+S:892017
 I:1664912
 T:C library that implements an SQL database engine (libraries)
 U:https://www.sqlite.org/
 L:blessing
 o:sqlite
 m:Jingyun Hua <huajingyun@loongson.cn>
-t:1797408005
-c:ddb607fc6a9760030870a64faf14e207f5aa8b4c
+t:1798611842
+c:eb623da36d9671a3ad661a25d452ce217787c614
 D:so:libc.musl-x86_64.so.1
 p:so:libsqlite3.so.0=3.54.1
 
-C:Q19CYH9m6v4AFSxU6lSpO/QoWdfYo=
+C:Q1rN5FjvVL19KNg/nfEnQca8WbCPI=
 P:sqlite-static
-V:3.54.1-r1
+V:3.54.1-r2
 A:x86_64
-S:954131
-I:2265176
+S:954534
+I:2265808
 T:C library that implements an SQL database engine (static library)
 U:https://www.sqlite.org/
 L:blessing
 o:sqlite
 m:Jingyun Hua <huajingyun@loongson.cn>
-t:1797408005
-c:ddb607fc6a9760030870a64faf14e207f5aa8b4c
+t:1798611842
+c:eb623da36d9671a3ad661a25d452ce217787c614
 D:sqlite-dev
 
 C:Q1Vy+TD7MR7ZIpNBmPsiz1xX2O0bE=
@@ -88696,36 +88696,36 @@ c:4f6ed7f425fe318657921d65bc052624835ac0c2
 D:!tcl-doc !tk-doc
 i:docs tk9=9.1.0-r0 !tk-doc
 
-C:Q18tvU1PpaRaUDD8ciKaJn4OzvJE4=
+C:Q1PNna4ampTumPmSlHl/+szHV1L0E=
 P:tmux
-V:3.8a-r0
+V:3.8b-r0
 A:x86_64
-S:471278
+S:471661
 I:1050568
 T:Tool to control multiple terminals from a single terminal
 U:https://tmux.github.io
 L:ISC
 o:tmux
 m:mio <miyopan@e.email>
-t:1796837851
-c:fbfb924d875660d63077f987f94ff884a2e83ed2
+t:1798647859
+c:3c0d526cace40dc9d0c7a39011aa077d17f7a1b5
 D:ncurses-terminfo-base so:libc.musl-x86_64.so.1 so:libevent_core-2.1.so.7 so:libncursesw.so.6
-p:cmd:tmux=3.8a-r0
+p:cmd:tmux=3.8b-r0
 
-C:Q16ejZYvu0zjt5hlKo1yE5Ju51j8g=
+C:Q1l+A33jj/4zPOu9+klvrT6NU8Xiw=
 P:tmux-doc
-V:3.8a-r0
+V:3.8b-r0
 A:x86_64
-S:130904
-I:248466
+S:131128
+I:249372
 T:Tool to control multiple terminals from a single terminal (documentation)
 U:https://tmux.github.io
 L:ISC
 o:tmux
 m:mio <miyopan@e.email>
-t:1796837851
-c:fbfb924d875660d63077f987f94ff884a2e83ed2
-i:docs tmux=3.8a-r0
+t:1798647859
+c:3c0d526cace40dc9d0c7a39011aa077d17f7a1b5
+i:docs tmux=3.8b-r0
 
 C:Q1+sqi0AUwibFrUMvSX8MkddtllKc=
 P:tmux-zsh-completion

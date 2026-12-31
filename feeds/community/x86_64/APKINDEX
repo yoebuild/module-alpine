@@ -32759,36 +32759,36 @@ c:0b8949ed2ca34d118935e3b8e8c106b70491b15c
 D:so:libargon2.so.1 so:libbz2.so.1 so:libc.musl-x86_64.so.1 so:libcurl.so.4 so:libgcc_s.so.1 so:libgcrypt.so.20 so:libgpgme.so.45 so:liblz4.so.1 so:liblzma.so.5 so:liblzo2.so.2 so:librhash.so.1 so:librsync.so.2 so:libssh.so.4 so:libstdc++.so.6 so:libthreadar.so.1000 so:libz.so.1 so:libzstd.so.1
 p:so:libdar64.so.7000=7000.0.5
 
-C:Q1PvYgMGYRbKpR7OKkxWuyPS6xckw=
+C:Q1fyxZJF7kF19AAqJBWsgbIMBf6EM=
 P:darcs
-V:2.18.5-r2
+V:2.18.6-r0
 A:x86_64
-S:8794838
+S:8794905
 I:36014240
 T:Patch-based revision control system
 U:https://darcs.net/
 L:GPL-2.0-or-later
 o:darcs
 m:mio <miyopan@e.email>
-t:1794090612
-c:7bc8a8f9aafb773a366002a734b30ee85026c7e3
+t:1798689837
+c:a7b5cdc749657c54d1c851a834b158fa5bc8c6c2
 D:so:libc.musl-x86_64.so.1 so:libffi.so.8 so:libgmp.so.10 so:libncursesw.so.6 so:libz.so.1
-p:cmd:darcs=2.18.5-r2
+p:cmd:darcs=2.18.6-r0
 
-C:Q1JgzBzivTScqXeKr2ik1bQGXUxHs=
+C:Q1GhVyDi3c2f/4Lbc2cT46Un+j3RA=
 P:darcs-doc
-V:2.18.5-r2
+V:2.18.6-r0
 A:x86_64
-S:29232
+S:29242
 I:27413
 T:Patch-based revision control system (documentation)
 U:https://darcs.net/
 L:GPL-2.0-or-later
 o:darcs
 m:mio <miyopan@e.email>
-t:1794090612
-c:7bc8a8f9aafb773a366002a734b30ee85026c7e3
-i:docs darcs=2.18.5-r2
+t:1798689837
+c:a7b5cdc749657c54d1c851a834b158fa5bc8c6c2
+i:docs darcs=2.18.6-r0
 
 C:Q1207gQ/iqusvJa922cqidw1iSVLk=
 P:darkice
@@ -111403,50 +111403,50 @@ m:Bart Ribbers <bribbers@disroot.org>
 t:1796288582
 c:0f26f79e9231d3dbf48130975a2d1ab17aa4ab08
 
-C:Q1xDgWmqCTtjO8SUC/27PC5LCSQHc=
+C:Q1kquv3aZViiVEHJHU3MZj4UG4Znw=
 P:lagrange
-V:2.0.6-r0
+V:2.0.7-r0
 A:x86_64
-S:4761137
-I:7200435
+S:4765007
+I:7205377
 T:Beautiful Gemini client
 U:https://gmi.skyjake.fi/lagrange
 L:BSD-2-Clause
 o:lagrange
 m:mio <miyopan@e.email>
-t:1797710108
-c:e61ffe68546011d853894efbb801d040d55dfd58
+t:1798647688
+c:39a18e4b85ed29d5cb87b80db157573c90217eaf
 D:so:libSDL3.so.0 so:libc.musl-x86_64.so.1 so:libcrypto.so.3 so:libfontconfig.so.1 so:libfreetype.so.6 so:libfribidi.so.0 so:libharfbuzz-raster.so.0 so:libharfbuzz.so.0 so:libmpg123.so.0 so:libncursesw.so.6 so:libopusfile.so.0 so:libpcre2-8.so.0 so:libssl.so.3 so:libunistring.so.5 so:libwebpdecoder.so.3 so:libz.so.1
-p:cmd:clagrange=2.0.6-r0 cmd:gmget=2.0.6-r0 cmd:lagrange=2.0.6-r0
+p:cmd:clagrange=2.0.7-r0 cmd:gmget=2.0.7-r0 cmd:lagrange=2.0.7-r0
 
-C:Q1hvWjBg9j47kSfo/44fWJaQ7ZCM4=
+C:Q1OUnrAZAF1nWlFUncEoh3fJ246WM=
 P:lagrange-dbg
-V:2.0.6-r0
+V:2.0.7-r0
 A:x86_64
-S:8998312
-I:19810632
+S:9011220
+I:19832016
 T:Beautiful Gemini client (debug symbols)
 U:https://gmi.skyjake.fi/lagrange
 L:BSD-2-Clause
 o:lagrange
 m:mio <miyopan@e.email>
-t:1797710108
-c:e61ffe68546011d853894efbb801d040d55dfd58
+t:1798647688
+c:39a18e4b85ed29d5cb87b80db157573c90217eaf
 
-C:Q13nEVLnpf+WH9rempGiWFQWVwb+U=
+C:Q1BJIDnFakYZPZCPJWlHW72HT/w1U=
 P:lagrange-doc
-V:2.0.6-r0
+V:2.0.7-r0
 A:x86_64
-S:4092
+S:4086
 I:2316
 T:Beautiful Gemini client (documentation)
 U:https://gmi.skyjake.fi/lagrange
 L:BSD-2-Clause
 o:lagrange
 m:mio <miyopan@e.email>
-t:1797710108
-c:e61ffe68546011d853894efbb801d040d55dfd58
-i:docs lagrange=2.0.6-r0
+t:1798647688
+c:39a18e4b85ed29d5cb87b80db157573c90217eaf
+i:docs lagrange=2.0.7-r0
 
 C:Q1R/nvheCeBpcl08So3CDmsXYBTBg=
 P:laminar
@@ -132888,25 +132888,25 @@ m:Hugo Osvaldo Barrera <hugo@whynothugo.nl>
 t:1794455881
 c:7aae0b79dfc5ee78593d7e2ead82873ec7b67553
 
-C:Q18Eh+LyibVlbQK4PxzULDhjalKvU=
+C:Q1V0yaHI0NpNluUxZTmFc9lTjqgfM=
 P:librime
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:692790
+S:693025
 I:1762552
 T:Rime input method engine
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
 D:so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libleveldb.so.1 so:libmarisa.so.0 so:libopencc.so.1.4 so:libstdc++.so.6 so:libyaml-cpp.so.0.9
-p:so:librime.so.1=1.19.0
+p:so:librime.so.1=1.19.1
 
-C:Q1ntCXUCilnB1trATq/Owhfw9rERw=
+C:Q12HuHsofHUcGl4BjzD2+QQZmk41c=
 P:librime-dev
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
 S:9861
 I:36315
@@ -132915,60 +132915,60 @@ U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime-tools=1.19.0-r0 librime=1.19.0-r0 pkgconfig
-p:pc:rime=1.19.0
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime-tools=1.19.1-r0 librime=1.19.1-r0 pkgconfig
+p:pc:rime=1.19.1
 
-C:Q1coeYeTDboXHeQ+qmMsTThUPt/S4=
+C:Q1xh9SkKIFGxbU/4kEfUg0l9JMwjc=
 P:librime-nolog
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:629913
+S:630068
 I:1627312
 T:Rime input method engine (with logging disabled)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
 D:so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libleveldb.so.1 so:libmarisa.so.0 so:libopencc.so.1.4 so:libstdc++.so.6 so:libyaml-cpp.so.0.9
-p:so:librime.so.1=1.19.0
+p:so:librime.so.1=1.19.1
 
-C:Q1xf9eWDCfWb3elblv0ZBkMU3Llfc=
+C:Q18poKTOpc8uYCkD6TSrGkczajkpM=
 P:librime-plugin-charcode
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:23470
+S:23467
 I:59344
 T:Rime input method engine (charcode plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime=1.19.0-r0 so:libboost_locale.so.1.84.0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime=1.19.1-r0 so:libboost_locale.so.1.84.0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1Lf0+mZ3+OkWgb0ZZeXzbeWGr3Bo=
+C:Q1UW2XZzv/sVD60cS2nen8QNEMOPY=
 P:librime-plugin-lua
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:240306
+S:240450
 I:716088
 T:Rime input method engine (lua plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime=1.19.0-r0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:liblua-5.4.so.0 so:libopencc.so.1.4 so:librime.so.1 so:libstdc++.so.6
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime=1.19.1-r0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:liblua-5.4.so.0 so:libopencc.so.1.4 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1JNaUCE2EbCxXL7JOWHQTqP2q6bk=
+C:Q1YfHkRmNXPGhTjOQASXesQoAg6aE=
 P:librime-plugin-octagram
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
 S:19695
 I:47072
@@ -132977,70 +132977,70 @@ U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime=1.19.0-r0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime=1.19.1-r0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1YwwT1531cvhsznUnF1VA0MS4ZJ4=
+C:Q1Pz90eRTrhgnID6mt3Ym68BBuapo=
 P:librime-plugin-predict
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:41446
+S:41447
 I:104400
 T:Rime input method engine (predict plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime=1.19.0-r0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libmarisa.so.0 so:librime.so.1 so:libstdc++.so.6
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime=1.19.1-r0 so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:libmarisa.so.0 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1fcBORzuIXmhQHCpLWYBhcwJwieI=
+C:Q1tJzRXNSIMS1gUvvjFADPdm6YnC4=
 P:librime-plugin-proto
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:9748
+S:9744
 I:30648
 T:Rime input method engine (proto plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime=1.19.0-r0 so:libc.musl-x86_64.so.1 so:libcapnp.so.1.5.0 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime=1.19.1-r0 so:libc.musl-x86_64.so.1 so:libcapnp.so.1.5.0 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1t4zQWoTGPM8MHvaVAtqbmE6tiF0=
+C:Q1E4N0KzucqLnyv7yfTlMOnKYtmFs=
 P:librime-plugins
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:1334
+S:1337
 I:0
 T:Rime input method engine (meta package for installing all plugins)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
-D:librime-plugin-charcode=1.19.0-r0 librime-plugin-lua=1.19.0-r0 librime-plugin-octagram=1.19.0-r0 librime-plugin-predict=1.19.0-r0 librime-plugin-proto=1.19.0-r0
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
+D:librime-plugin-charcode=1.19.1-r0 librime-plugin-lua=1.19.1-r0 librime-plugin-octagram=1.19.1-r0 librime-plugin-predict=1.19.1-r0 librime-plugin-proto=1.19.1-r0
 
-C:Q11gEU3TKBE/ccSHj6DvEenD81G6o=
+C:Q1aZg2cIohkIo4fw7JZnO7d9fNTxM=
 P:librime-tools
-V:1.19.0-r0
+V:1.19.1-r0
 A:x86_64
-S:22909
+S:22905
 I:86424
 T:Rime input method engine (tools)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798223063
-c:62d3348bd861a4c1b712799a830d485b33657803
+t:1798650418
+c:4897fad0779570e3b32e0df803b89082e66bae13
 D:so:libc.musl-x86_64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
-p:cmd:rime_deployer=1.19.0-r0 cmd:rime_dict_manager=1.19.0-r0 cmd:rime_patch=1.19.0-r0 cmd:rime_table_decompiler=1.19.0-r0
+p:cmd:rime_deployer=1.19.1-r0 cmd:rime_dict_manager=1.19.1-r0 cmd:rime_patch=1.19.1-r0 cmd:rime_table_decompiler=1.19.1-r0
 
 C:Q1wM2Sg4HAyMu7VoJnDgft98CB+F4=
 P:librist
