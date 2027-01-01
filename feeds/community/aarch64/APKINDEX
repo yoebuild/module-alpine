@@ -79864,66 +79864,66 @@ t:1792758365
 c:85eb4891a904ee56a9eb5f0280e7472413c89446
 i:gum=0.16.2-r12 zsh
 
-C:Q1VeejIjflGAZ+t/E5/k2fcZjuC7A=
+C:Q1oWd//VOm1bm9cGF7dzlwveG0j/U=
 P:gumbo-parser
-V:0.14.1-r1
+V:0.14.2-r0
 A:aarch64
-S:75319
+S:75553
 I:330712
 T:HTML5 parsing library in pure C99
 U:https://codeberg.org/gumbo-parser/gumbo-parser
 L:Apache-2.0
 o:gumbo-parser
 m:mio <miyopan@e.email>
-t:1796136804
-c:75c62e8e6405b6664f220b895cedd6372f69f022
+t:1798765731
+c:a41ce23d340e638de27bc8b204d2fa159d11973b
 D:so:libc.musl-aarch64.so.1
-p:so:libgumbo.so.4=4.0.1
+p:so:libgumbo.so.4=4.0.2
 
-C:Q1Vn2NOf0Lqo7dySzG3AL65tSamd8=
+C:Q1pe7tCsRI677qjML6U2aauEWsJBA=
 P:gumbo-parser-dev
-V:0.14.1-r1
+V:0.14.2-r0
 A:aarch64
-S:11151
+S:11154
 I:27023
 T:HTML5 parsing library in pure C99 (development files)
 U:https://codeberg.org/gumbo-parser/gumbo-parser
 L:Apache-2.0
 o:gumbo-parser
 m:mio <miyopan@e.email>
-t:1796136804
-c:75c62e8e6405b6664f220b895cedd6372f69f022
-D:gumbo-parser=0.14.1-r1 pkgconfig
-p:pc:gumbo=0.14.1
+t:1798765731
+c:a41ce23d340e638de27bc8b204d2fa159d11973b
+D:gumbo-parser=0.14.2-r0 pkgconfig
+p:pc:gumbo=0.14.2
 
-C:Q14oPz+NLrR4hJErmCc9LN1AlC5Gk=
+C:Q1QazYbBHqKv58z46L+cUSrscq8WA=
 P:gumbo-parser-doc
-V:0.14.1-r1
+V:0.14.2-r0
 A:aarch64
-S:7524
+S:7532
 I:15354
 T:HTML5 parsing library in pure C99 (documentation)
 U:https://codeberg.org/gumbo-parser/gumbo-parser
 L:Apache-2.0
 o:gumbo-parser
 m:mio <miyopan@e.email>
-t:1796136804
-c:75c62e8e6405b6664f220b895cedd6372f69f022
-i:docs gumbo-parser=0.14.1-r1
+t:1798765731
+c:a41ce23d340e638de27bc8b204d2fa159d11973b
+i:docs gumbo-parser=0.14.2-r0
 
-C:Q1uyJIy6vPvYv9mHjY7lDNnC6i5Sk=
+C:Q1ge8pS7qRZvzgpZXBvpzQsx3aVXY=
 P:gumbo-parser-static
-V:0.14.1-r1
+V:0.14.2-r0
 A:aarch64
-S:90211
-I:396838
+S:90450
+I:397326
 T:HTML5 parsing library in pure C99 (static library)
 U:https://codeberg.org/gumbo-parser/gumbo-parser
 L:Apache-2.0
 o:gumbo-parser
 m:mio <miyopan@e.email>
-t:1796136804
-c:75c62e8e6405b6664f220b895cedd6372f69f022
+t:1798765731
+c:a41ce23d340e638de27bc8b204d2fa159d11973b
 D:gumbo-parser-dev
 
 C:Q1iIkAvuTUBU9sWc09Tl462VTaR6M=
@@ -132064,159 +132064,159 @@ c:7aae0b79dfc5ee78593d7e2ead82873ec7b67553
 D:ffmpeg-libavcodec so:libEGL.so.1 so:libGL.so.1 pciutils-libs so:libX11-xcb.so.1 so:libX11.so.6 so:libXcomposite.so.1 so:libXdamage.so.1 so:libXext.so.6 so:libXfixes.so.3 so:libXrandr.so.2 so:libaom.so.3 so:libasound.so.2 so:libatk-1.0.so.0 so:libc.musl-aarch64.so.1 so:libcairo-gobject.so.2 so:libcairo.so.2 so:libdav1d.so.7 so:libdbus-1.so.3 so:libdrm.so.2 so:libevent-2.1.so.7 so:libffi.so.8 so:libfontconfig.so.1 so:libfreetype.so.6 so:libgbm.so.1 so:libgcc_s.so.1 so:libgdk-3.so.0 so:libgdk_pixbuf-2.0.so.0 so:libgio-2.0.so.0 so:libglib-2.0.so.0 so:libgobject-2.0.so.0 so:libgtk-3.so.0 so:libicui18n.so.78 so:libicuuc.so.78 so:libjpeg.so.8 so:libnspr4.so so:libnss3.so so:libnssutil3.so so:libopus.so.0 so:libpango-1.0.so.0 so:libpipewire-0.3.so.0 so:libpixman-1.so.0 so:libplc4.so so:libpng16.so.16 so:libscudo.so so:libsmime3.so so:libssl3.so so:libstdc++.so.6 so:libvpx.so.12 so:libwebp.so.7 so:libwebpdemux.so.2 so:libxcb-shm.so.0 so:libxcb.so.1 so:libz.so.1
 p:cmd:librewolf=160.0_p1-r0 so:librewolf:libgkcodecs.so=0 so:librewolf:liblgpllibs.so=0 so:librewolf:libmozavcodec.so=0 so:librewolf:libmozavutil.so=0 so:librewolf:libmozgtk.so=0 so:librewolf:libmozinference.so=0 so:librewolf:libmozsandbox.so=0 so:librewolf:libmozsqlite3.so=0 so:librewolf:libmozwayland.so=0 so:librewolf:libxul.so=0
 
-C:Q1w9Rv1iiuEDCvCwrl1Q4ahYAoS/w=
+C:Q19u0Ab/uDOT8myuKWWI6priuOZaE=
 P:librime
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:680508
+S:679855
 I:1840248
 T:Rime input method engine
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libleveldb.so.1 so:libmarisa.so.0 so:libopencc.so.1.4 so:libstdc++.so.6 so:libyaml-cpp.so.0.9
-p:so:librime.so.1=1.19.1
+p:so:librime.so.1=1.19.2
 
-C:Q1tzZDp/uMTMVyAe84Vf66qfpphBM=
+C:Q1wpxE3M5DLGFjAJESUlj/Gk2p4AY=
 P:librime-dev
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:9834
+S:9833
 I:36315
 T:Rime input method engine (development files)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime-tools=1.19.1-r0 librime=1.19.1-r0 pkgconfig
-p:pc:rime=1.19.1
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime-tools=1.19.2-r0 librime=1.19.2-r0 pkgconfig
+p:pc:rime=1.19.2
 
-C:Q1RJZtbxadZRXr/5j5psY9rS/mN40=
+C:Q1ooQGvnGXWJBFJUrgSduVFRoZbDs=
 P:librime-nolog
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:623834
+S:624122
 I:1709160
 T:Rime input method engine (with logging disabled)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libleveldb.so.1 so:libmarisa.so.0 so:libopencc.so.1.4 so:libstdc++.so.6 so:libyaml-cpp.so.0.9
-p:so:librime.so.1=1.19.1
+p:so:librime.so.1=1.19.2
 
-C:Q1MZDt9+4kxqD15SNqxDdgkg49YWk=
+C:Q1Day2Xvl/ZUYVVmCiy9ONdfBx5TQ=
 P:librime-plugin-charcode
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:24615
+S:24609
 I:67592
 T:Rime input method engine (charcode plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime=1.19.1-r0 so:libboost_locale.so.1.84.0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime=1.19.2-r0 so:libboost_locale.so.1.84.0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1e/g9giPhGhChNRkVmLi1rQXpk+g=
+C:Q1zHnlHF14e57N/noDmgtLn613vGk=
 P:librime-plugin-lua
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:231546
+S:231542
 I:798000
 T:Rime input method engine (lua plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime=1.19.1-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:liblua-5.4.so.0 so:libopencc.so.1.4 so:librime.so.1 so:libstdc++.so.6
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime=1.19.2-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:liblua-5.4.so.0 so:libopencc.so.1.4 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1sWaZz3chZ/nvn2V2ZqM73n5UoHU=
+C:Q1G+llY/MczLv1fAwFYwS73SjTQtU=
 P:librime-plugin-octagram
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:20442
+S:20439
 I:67600
 T:Rime input method engine (octagram plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime=1.19.1-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime=1.19.2-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1c673//W1+Hs9abxUWvwtU0usJFU=
+C:Q1GgzKAYEJjHAw82J36fbOA+zQBdg=
 P:librime-plugin-predict
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:42223
+S:42213
 I:133128
 T:Rime input method engine (predict plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime=1.19.1-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libmarisa.so.0 so:librime.so.1 so:libstdc++.so.6
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime=1.19.2-r0 so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:libmarisa.so.0 so:librime.so.1 so:libstdc++.so.6
 
-C:Q14NvU9ye3pQmHz7Na2AVE5Y3BNhU=
+C:Q1kB1Hu9mg17ZuV1UyM/eNyXeopVE=
 P:librime-plugin-proto
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:10375
+S:10377
 I:67568
 T:Rime input method engine (proto plugin)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime=1.19.1-r0 so:libc.musl-aarch64.so.1 so:libcapnp.so.1.5.0 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime=1.19.2-r0 so:libc.musl-aarch64.so.1 so:libcapnp.so.1.5.0 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
 
-C:Q1EaskbIqpppufPSYaLLPv6ZfhdWA=
+C:Q1yKYFBZlUogETQJcdNl2U2lG5peo=
 P:librime-plugins
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:1313
+S:1311
 I:0
 T:Rime input method engine (meta package for installing all plugins)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
-D:librime-plugin-charcode=1.19.1-r0 librime-plugin-lua=1.19.1-r0 librime-plugin-octagram=1.19.1-r0 librime-plugin-predict=1.19.1-r0 librime-plugin-proto=1.19.1-r0
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
+D:librime-plugin-charcode=1.19.2-r0 librime-plugin-lua=1.19.2-r0 librime-plugin-octagram=1.19.2-r0 librime-plugin-predict=1.19.2-r0 librime-plugin-proto=1.19.2-r0
 
-C:Q1vwK8Q8/8Lc7cD6npQ0hDN1fEGrE=
+C:Q1Wj/EbkcH7H2zzn1DScQygth8HF0=
 P:librime-tools
-V:1.19.1-r0
+V:1.19.2-r0
 A:aarch64
-S:29504
+S:29491
 I:270424
 T:Rime input method engine (tools)
 U:https://github.com/rime/librime
 L:BSD-3-Clause
 o:librime
 m:mio <miyopan@e.email>
-t:1798650418
-c:4897fad0779570e3b32e0df803b89082e66bae13
+t:1798770624
+c:f4896f0c6152c0ff12c2c38480a769148e388e8c
 D:so:libc.musl-aarch64.so.1 so:libgcc_s.so.1 so:librime.so.1 so:libstdc++.so.6
-p:cmd:rime_deployer=1.19.1-r0 cmd:rime_dict_manager=1.19.1-r0 cmd:rime_patch=1.19.1-r0 cmd:rime_table_decompiler=1.19.1-r0
+p:cmd:rime_deployer=1.19.2-r0 cmd:rime_dict_manager=1.19.2-r0 cmd:rime_patch=1.19.2-r0 cmd:rime_table_decompiler=1.19.2-r0
 
 C:Q1pvOIomy/nPAeLTbXhHuMP4VlLfI=
 P:librist
@@ -164253,36 +164253,36 @@ t:1794687645
 c:9add7654389f33e365da912e7dd436f85bb53ac6
 i:newsflash=6.0.2-r0 lang
 
-C:Q1gYEDZEWrAFw+wQpJEnpZBLKp7BA=
+C:Q1FVIZVYaCPmuC7UhO3XU9xCA5rvI=
 P:newsraft
-V:0.38-r0
+V:0.39-r0
 A:aarch64
-S:102443
-I:258264
+S:99459
+I:247163
 T:Feed reader with text-based user interface
 U:https://codeberg.org/newsraft/newsraft
 L:ISC
 o:newsraft
 m:mio <miyopan@e.email>
-t:1790860400
-c:60a39f5408a75e01ed87b9b5c8703b09cd4a4f32
+t:1798766589
+c:b47dba56081c3a279ece94e4f0fbea7bfe373d3c
 D:so:libc.musl-aarch64.so.1 so:libcurl.so.4 so:libexpat.so.1 so:libgumbo.so.4 so:libsqlite3.so.0
-p:cmd:newsraft=0.38-r0
+p:cmd:newsraft=0.39-r0
 
-C:Q1B6Ma8UlYHa10v6ZIAJbZCIFaerc=
+C:Q1hYNeh+rdvlfIhNOKl1tplmqcxxc=
 P:newsraft-doc
-V:0.38-r0
+V:0.39-r0
 A:aarch64
-S:12797
-I:11121
+S:12845
+I:11187
 T:Feed reader with text-based user interface (documentation)
 U:https://codeberg.org/newsraft/newsraft
 L:ISC
 o:newsraft
 m:mio <miyopan@e.email>
-t:1790860400
-c:60a39f5408a75e01ed87b9b5c8703b09cd4a4f32
-i:docs newsraft=0.38-r0
+t:1798766589
+c:b47dba56081c3a279ece94e4f0fbea7bfe373d3c
+i:docs newsraft=0.39-r0
 
 C:Q1MggQm727H0jYHdDZeyz9W7J2uDU=
 P:nextcloud-client
@@ -329479,81 +329479,81 @@ c:fccf5700d4ec6975659b2802b6c89c0ef6d40f63
 D:python3~3.14
 i:websockify=0.13.0-r2 pyc
 
-C:Q1UE6RYuS3OM8mymWP255gQhsJDJs=
+C:Q1286ZOhvDn/fBYibCcyvRsP0ggPg=
 P:weechat
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:1496901
-I:4142966
+S:1516274
+I:4143190
 T:Fast, light, extensible ncurses-based chat client
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
 D:so:libc.musl-aarch64.so.1 so:libcjson.so.1 so:libcurl.so.4 so:libgcrypt.so.20 so:libgnutls.so.30 so:libintl.so.8 so:libncursesw.so.6 so:libz.so.1 so:libzstd.so.1
-p:cmd:weechat-curses=4.10.6-r0 cmd:weechat-headless=4.10.6-r0 cmd:weechat=4.10.6-r0
+p:cmd:weechat-curses=4.10.7-r0 cmd:weechat-headless=4.10.7-r0 cmd:weechat=4.10.7-r0
 
-C:Q1oWTVT3WKO8NZyGquwJNkecIZfYo=
+C:Q1crCuDjSA7TaxVefy4mdCdTQO/Lk=
 P:weechat-dev
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:20571
+S:20561
 I:151334
 T:Fast, light, extensible ncurses-based chat client (development files)
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
 D:aspell-dev cjson-dev curl-dev gettext-dev gnutls-dev libgcrypt-dev lua5.3-dev ncurses-dev perl-dev python3-dev zlib-dev zstd-dev pkgconfig
-p:pc:weechat=4.10.6
+p:pc:weechat=4.10.7
 
-C:Q1qDTkGCMcI+8FA6k2jPOSFAbZN+k=
+C:Q1Quz8Vv0MqYDp+bfE9kWthRL8fao=
 P:weechat-doc
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:60900
-I:57361
+S:60882
+I:57385
 T:Fast, light, extensible ncurses-based chat client (documentation)
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
-i:docs weechat=4.10.6-r0
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
+i:docs weechat=4.10.7-r0
 
-C:Q1IgxdLnljD9QTvfXvBUoxaXusBrc=
+C:Q14Bgmxb2lL4v2H61lq+zPabZGOdw=
 P:weechat-lang
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:1255503
-I:4086949
+S:1255573
+I:4087141
 T:Languages for package weechat
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
-i:weechat=4.10.6-r0 lang
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
+i:weechat=4.10.7-r0 lang
 
-C:Q1eejJCQlqm22V3UncXN0fEiCr9+U=
+C:Q1THAZ8FtycLMXsUHipJZ2aSb1UGc=
 P:weechat-lua
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:52774
+S:52885
 I:199584
 T:WeeChat lua plugin
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
 D:weechat so:libc.musl-aarch64.so.1 so:liblua-5.3.so.0
 
 C:Q1biNtSCzpBYdTzyfsxq06+AT/Qs8=
@@ -329588,51 +329588,51 @@ c:d5d1901eb56ba81f3879a13470021d21bfeb6442
 D:python3~3.14
 i:weechat-matrix=0.3.0_git20230723-r7 pyc
 
-C:Q17WeXtqRNc+B0OqRhXkzPBCsnkO8=
+C:Q1s5+xKwT8vnI/E8eWTBC8LFPjDnc=
 P:weechat-perl
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:69541
+S:69987
 I:330624
 T:WeeChat perl plugin
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
 D:weechat perl-pod-parser so:libc.musl-aarch64.so.1 so:libperl.so
 
-C:Q1VfEWTTLKCkyadjPorU1rLvQTu9s=
+C:Q1s656VHeyA4SquITtUph0zTltWEo=
 P:weechat-python
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:56685
+S:57218
 I:272448
 T:WeeChat python plugin
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
 D:weechat so:libc.musl-aarch64.so.1 so:libpython3.14.so.1.0
 
-C:Q1bFHJQeePVtBeOmKlrXjLC8k3K+I=
+C:Q1xrFgijSE51OHTcEk7qYFNuyOcXc=
 P:weechat-spell
-V:4.10.6-r0
+V:4.10.7-r0
 A:aarch64
-S:20317
+S:20312
 I:69192
 T:WeeChat spell plugin
 U:https://weechat.org
 L:GPL-3.0-or-later
 o:weechat
 m:Julien Voisin <julien.voisin@dustri.org>
-t:1797181130
-c:dc2d47aa7dc84ba460149c28fcbbd6a3b4e707ad
+t:1798773236
+c:ee525bf2651af0cd5b7307cad1b6629f5cb60ee5
 D:weechat so:libaspell.so.15 so:libc.musl-aarch64.so.1
-p:weechat-aspell=4.10.6-r0
+p:weechat-aspell=4.10.7-r0
 
 C:Q1ZNtB+dzwyf8X1vPRlQdNcDzqv50=
 P:weex
